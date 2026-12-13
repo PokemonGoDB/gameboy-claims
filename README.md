@@ -14,10 +14,11 @@ there within ten minutes.
 | Game | System | Who | Language | Status | Since | Last update | English patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Ganbare Goemon - Tengutou no Gyakushuu** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
+| **Lodoss-tou Senki - Eiyuu Kishiden GB** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Trade & Battle Card Hero** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 
-3 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+4 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 842 Japanese-only games on the list: 639 have no English patch, 27 only an unfinished one, 140 a complete English patch, and 36 are already in English.
 <!-- board:end -->
