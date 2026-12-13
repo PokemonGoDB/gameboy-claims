@@ -46,6 +46,23 @@ English under another name (Pocket Monsters, Hoshi no Kirby, Makai Toushi Sa-Ga)
 [tools/README.md](tools/README.md) says how the list was made and what it may have missed. If you find a game
 that should not be here, or a patch the list does not know about, fix the line (or open an issue).
 
+### Games that came out in English under another name
+
+They are not on the list, but a few are easy to mistake for Japan-only games, so `titles.json` keeps them under
+`released_in_english` with the English title and a source. `claim.py check` answers `ALREADY IN ENGLISH` for
+them. For example, Takara's Nettou fighters:
+
+| Japanese game | Came out in English as | Where |
+| --- | --- | --- |
+| Nettou Samurai Spirits | Samurai Shodown | USA and Europe, 1994 ([source](https://www.game-boy-database.com/game-X4-1694-USA.html)) |
+| Nettou The King of Fighters '95 | The King of Fighters '95 | USA and Europe |
+| Nettou The King of Fighters '96 | The King of Fighters: Heat of Battle | Europe |
+| Nettou Toushinden | Battle Arena Toshinden | USA and Europe |
+| Nettou World Heroes 2 Jet | World Heroes 2 Jet | USA and Europe |
+
+Their sequels and siblings Nettou Samurai Spirits - Zankurou Musouken, Nettou Garou Densetsu 2 and Nettou Real Bout
+Garou Densetsu Special were Japan-only and are on the list.
+
 ## Using it
 
 Get the one file you need (Python 3.8 or newer, no packages):

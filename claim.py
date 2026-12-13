@@ -208,6 +208,9 @@ class Titles:
                 self.by_crc[crc.upper()] = game
             self.by_norm[norm(game)] = game
             self.row.setdefault(game, row)
+        # Japanese games that came out in English under another name: not on the list, kept so a search for one
+        # explains why instead of finding nothing.
+        self.released = self.data.get("released_in_english", [])
 
     def system_of(self, game):
         return " / ".join(self.system.get(game, ["?"]))
@@ -221,8 +224,36 @@ class Titles:
                    for r in rows for p in r.get("patches", [])]
         return kind, patches
 
+    def released_as(self, query):
+        """The released_in_english entry this query names (by full name, words or CRC32), or None."""
+        q = query.strip().upper()
+        want = norm(base(query)) or norm(query)
+        words = want.split()
+        hits = [r for r in self.released
+                if q in [c.upper() for c in r.get("crc", [])] or norm(r["game"]) == want
+                or norm(r.get("as", "")) == want]
+        if not hits and words:
+            hits = [r for r in self.released if all(w in norm(r["game"]) for w in words)]
+        return hits[0] if len(hits) == 1 else None
+
     def find(self, query):
         """Return (game, None) or (None, why)."""
+        game, why = self._find(query)
+        rel = self.released_as(query)
+        want = norm(base(query)) or norm(query)
+        exact_rel = rel and (want in (norm(rel["game"]), norm(rel.get("as", "")))
+                             or query.strip().upper() in [c.upper() for c in rel.get("crc", [])])
+        if game and not (exact_rel and norm(game) != want):
+            return game, None
+        if game and not exact_rel:
+            rel = None
+        game = None if rel else game
+        if rel:
+            why = "%s came out in English as %s (%s), so it is not on the list. Source: %s" % (
+                rel["game"], rel.get("as", "?"), rel.get("released", "?"), rel.get("source", "?"))
+        return game, why
+
+    def _find(self, query):
         if re.fullmatch(r"[0-9A-Fa-f]{8}", query.strip()):
             game = self.by_crc.get(query.strip().upper())
             return (game, None) if game else (None, "no title has the CRC32 %s" % query.upper())
@@ -300,6 +331,9 @@ def patch_text(p):
 def need_game(titles, query):
     game, why = titles.find(query)
     if not game:
+        if why.split(" came out in English as ")[0] in [r["game"] for r in titles.released]:
+            print("ALREADY IN ENGLISH: " + why)
+            sys.exit(2)
         die(why, 64)
     return game
 
