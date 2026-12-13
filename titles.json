@@ -829,7 +829,7 @@
 {"game": "Wizardry III - Diamond no Kishi", "system": "gbc", "crc": ["D44D3596"], "english": "native", "patches": [{"by": "Opus", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/54/"}]},
 {"game": "World Ice Hockey", "system": "gb", "crc": ["4E345023"], "english": "native", "patches": []},
 {"game": "X", "system": "gb", "crc": ["75E1D268"], "english": "patch", "patches": [{"by": "Anthropogon", "version": "", "status": "complete", "url": "https://retrogametalk.com/repo/gameboy-roms/x-japan/"}]},
-{"game": "Yakouchuu GB", "system": "gbc", "crc": ["E0A06018"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0"}]},
+{"game": "Yakouchuu GB", "system": "gbc", "crc": ["E0A06018", "AA05DAF1"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0"}]},
 {"game": "Yakuman", "system": "gb", "crc": ["3134EA60", "90CB60C1"], "english": "patch", "patches": [{"by": "Marvo", "version": "1.2", "status": "complete", "url": "https://www.romhacking.net/translations/6349/"}]},
 {"game": "Yomihon Yumegoyomi - Tenjin Kaisen 2", "system": "gb", "crc": ["211C4611"], "english": "none", "patches": []},
 {"game": "Yu Yu Hakusho", "system": "gb", "crc": ["7103B4AC"], "english": "none", "patches": []},
