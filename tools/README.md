@@ -35,6 +35,10 @@ which the sweep took for an English release; they were never released in English
 that collection). Fifteen patches were added or updated, and Othello Millennium and Nobunaga no Yabou - Game Boy Ban 2
 were marked as unfinished, as Romhacking.net lists them.
 
+**6. Against RetroGameTalk's repo (December 2026):** its 60 English-patched Game Boy and Game Boy Color entries were
+compared with this list, which added Bakuten Shoot Beyblade and Ferret Monogatari (machine translations) and marked X
+complete.
+
 **What it may have missed:** translations released only on personal sites, Discord or GitHub that no search
 turned up, and Japanese games released in English under a name neither No-Intro nor Retool links. Fix the line
 in `titles.json` when you find one.
