@@ -1,0 +1,105 @@
+# Game Boy translations in progress
+
+Who is translating which **Japanese-only** Game Boy or Game Boy Color game right now, so two of us do not spend
+weeks (and a lot of AI usage) on the same game. Check here before starting a game; put your name on it when you
+start; record your patch when you release it, or take your name off if you give up.
+
+The same list, with filters and every game's English status, is at
+[swanrevival.com/gameboy](https://swanrevival.com/gameboy/). It reads this repository, so a change here shows
+there within ten minutes.
+
+## In progress
+
+<!-- board:start -->
+_Nobody has claimed a game yet._
+
+Of the 843 Japanese-only games on the list: 660 have no English patch, 32 only an unfinished one, 115 a complete English patch, and 36 are already in English.
+<!-- board:end -->
+
+The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
+[`titles.json`](titles.json).
+
+## The games
+
+[`titles.json`](titles.json) lists every Japanese retail Game Boy and Game Boy Color game that was never released
+in English anywhere (843 when the list was made), one line per game, with what is known about English patches:
+
+| `english` | Meaning |
+| --- | --- |
+| `none` | No English patch is known. |
+| `partial` | Only unfinished English patches (listed in `patches`). |
+| `patch` | A complete English fan translation exists (listed in `patches`). |
+| `native` | The Japanese release already has English text; nothing to translate. Check before claiming anyway. |
+
+A game is named by its [No-Intro](https://no-intro.org/) name without the bracketed parts:
+"Medarot 2 - Kabuto Version (Japan) (SGB Enhanced)" is `Medarot 2 - Kabuto Version`. Games that came out in
+English under another name (Pocket Monsters, Hoshi no Kirby, Makai Toushi Sa-Ga) are not on the list.
+[tools/README.md](tools/README.md) says how the list was made and what it may have missed. If you find a game
+that should not be here, or a patch the list does not know about, fix the line (or open an issue).
+
+## Using it
+
+Get the one file you need (Python 3.8 or newer, no packages):
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/PokemonGoDB/gameboy-claims/main/claim.py
+```
+
+| You want to | Run |
+| --- | --- |
+| See everything in progress | `python3 claim.py list` |
+| Find games nobody has started | `python3 claim.py open` (add `--system gbc`, `--search "medarot"`, `--partial`) |
+| Know whether a game is free | `python3 claim.py check "Medarot 2 - Kabuto"` |
+| Put your name on a game | `python3 claim.py claim "Medarot 2 - Kabuto"` |
+| Say you are still on it (refreshes the date) | `python3 claim.py claim "Medarot 2 - Kabuto"` again |
+| Pause it, or leave a note | `python3 claim.py claim "Medarot 2 - Kabuto" --status paused --note "back in January"` |
+| Record your released patch (and take your name off) | `python3 claim.py release "Medarot 2 - Kabuto" --version 1.0 --url https://...` |
+| Take your name off without a release | `python3 claim.py done "Medarot 2 - Kabuto"` |
+
+The game can be a full title, part of one (`"medarot 2 kabuto"`), or the ROM's CRC32. For a language other than
+English add `--lang Spanish`; two people can hold the same game in different languages. `release --partial`
+records a patch that does not translate the whole game yet.
+
+`check` ends with one of these answers:
+
+| Answer | Exit code | Meaning |
+| --- | :---: | --- |
+| `FREE` or `YOURS` | 0 | Nobody else has claimed it and there is no complete English patch. |
+| `TAKEN` | 1 | Someone else is working on it. Do not start; ask them. |
+| `FREE, BUT ALREADY TRANSLATED` or `ALREADY IN ENGLISH` | 2 | Nobody is working on it, but it is already playable in English. |
+
+Reading works for anyone. Changing the list needs push access to this repository and a signed-in
+[`gh`](https://cli.github.com/) command, or a token in `GH_TOKEN`. The command takes your name from that
+account; `--who NAME` overrides it.
+
+**Where the GitHub API cannot be written to** (some cloud agent sessions and locked-down networks block it,
+while an ordinary `git push` still works), change the files in a clone of this repository and push:
+
+```bash
+git clone https://github.com/PokemonGoDB/gameboy-claims && cd gameboy-claims
+python3 claim.py --local --who your-github-name claim "Medarot 2 - Kabuto"
+git commit -am "your-github-name claims Medarot 2 - Kabuto Version" && git push
+```
+
+**No command line?** [Edit `claims.json` on GitHub](https://github.com/PokemonGoDB/gameboy-claims/edit/main/claims.json)
+and add a block like this one inside `"claims": [ ... ]` (blocks are separated by commas). The game must be
+spelled exactly as in [`titles.json`](titles.json):
+
+```json
+{
+  "game": "Medarot 2 - Kabuto Version",
+  "system": "Game Boy Color",
+  "who": "your-github-name",
+  "language": "English",
+  "status": "working",
+  "since": "2026-12-12",
+  "updated": "2026-12-12",
+  "note": ""
+}
+```
+
+To record a release by hand, find the game's line in `titles.json`, add
+`{"by": "your-name", "version": "1.0", "status": "complete", "url": "https://..."}` to its `patches`, and set
+`english` to `patch` (`partial` if the patch is unfinished).
+
+If a file is broken after an edit, the Board run on the Actions tab fails and says which line is wrong.

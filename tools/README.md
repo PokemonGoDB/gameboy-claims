@@ -1,0 +1,29 @@
+# How titles.json was made (December 2026)
+
+These scripts are kept so the sweep can be checked or redone. They are not needed to use the claims list, and
+`titles.json` is edited by hand (or by `claim.py release`) from now on.
+
+**1. Every Japanese-only retail game.** From the No-Intro DATs for Game Boy and Game Boy Color in
+[libretro-database](https://github.com/libretro/libretro-database) (`metadat/no-intro/`, version 2026.11.14):
+`parse.py` reads them; `jponly.py` groups each game's releases across regions by name and by
+[Retool's clone lists](https://github.com/unexpectedpanda/retool-clonelists-metadata) (which join renamed
+releases such as Pocket Monsters Aka and Pokémon Red), and keeps the groups whose only retail releases are
+Japanese. Prototypes, demos, betas, unlicensed, aftermarket and pirate releases are left out. A Japanese
+release marked `(En)` is `native`. Cartridge serials were tried as a join key and dropped: the serial data has
+collisions between unrelated games.
+
+**2. Known English patches.** `match.py` crosses the list against Romhacking.net's English Game Boy
+translations (its catalog as archived by the Wayback Machine, 2018-2024, about 110 of its 151 entries) and the
+"[T-En] Collection" of English-translated ROMs (its Game Boy and Game Boy Color directory listings as archived
+in 2026). `manual-map.json` maps the translations filed under English titles to the No-Intro names ("-" marks
+a game that was released in English, so is not on the list). `generate.py` writes the result.
+
+**3. Checked by hand afterwards:** two false positives removed (Game Boy Gallery, released in Europe;
+Bomberman GB 2, released in the US as Bomberman GB), and patches released outside Romhacking.net or after
+mid-2024 added from web searches.
+
+**What it may have missed:** translations released only on personal sites, Discord or GitHub that no search
+turned up, and Japanese games released in English under a name neither No-Intro nor Retool links. Fix the line
+in `titles.json` when you find one.
+
+To rerun: put the DATs in `tools/dl/` and the intermediate files in `tools/work/` (both ignored by git).
