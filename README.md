@@ -23,7 +23,7 @@ there within ten minutes.
 
 7 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 842 Japanese-only games on the list: 634 have no English patch, 27 only an unfinished one, 145 a complete English patch, and 36 are already in English.
+Of the 842 Japanese-only games on the list: 633 have no English patch, 27 only an unfinished one, 146 a complete English patch, and 36 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
