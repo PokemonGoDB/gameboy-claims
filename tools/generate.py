@@ -1,12 +1,21 @@
 import json,re,collections
-W=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'work/')
-J=json.load(open(W+'matched.json'))
-EXCLUDE={('gb','Game Boy Gallery'),('gb','Bomberman GB 2'),('gb','Bitamina Oukoku Monogatari'),('gb','Ganbare Goemon - Sarawareta Ebisumaru'),('gb','Soreyuke!! Kid'),('gb','Bugs Bunny Collection'),('gb','Bomberman Collection'),('gb','Selection I & II - Erabareshi Mono & Ankoku no Fuuin'),('gb','Taito Variety Pack')}
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+work = HERE / 'work'
+J = json.loads((work / 'matched.json').read_text(encoding='utf-8'))
+# Preserve reviewed metadata, patches and additional supported CRCs on reruns.
+catalog = json.loads((HERE.parent / 'titles.json').read_text(encoding='utf-8'))
+existing = {(t['system'], t['game']): t for t in catalog['titles']}
 def vnum(v):
     m=re.match(r'(\d+)(?:\.(\d+))?',v or ''); return (int(m.group(1)),int(m.group(2) or 0)) if m else None
-out=[]
+out=list(existing.values())
 for e in J:
-    if (e['system'],e['game']) in EXCLUDE: continue
+    old = existing.get((e['system'], e['game']))
+    if old:
+        for crc in e['crc']:
+            if crc not in old['crc']:
+                old['crc'].append(crc)
+        continue
     pats={}
     for t in e.get('tr',[]):
         by=t['by'].strip(); k=re.sub(r'[^a-z0-9]','',by.lower())
@@ -24,6 +33,6 @@ for e in J:
     english='native' if e['english'] else ('patch' if any(p['status']=='complete' for p in pats) else 'partial' if pats else 'none')
     out.append({'game':e['game'],'system':e['system'],'crc':sorted(set(e['crc'])),'english':english,'patches':pats})
 out.sort(key=lambda r:(r['game'].lower(),r['system']))
-json.dump(out,open(W+'titles-final.json','w'),ensure_ascii=False,indent=1)
+(work / 'titles-final.json').write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf-8')
 c=collections.Counter((r['system'],r['english']) for r in out)
 print(len(out),sorted(c.items()))

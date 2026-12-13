@@ -3,12 +3,40 @@
 These scripts are kept so the sweep can be checked or redone. They are not needed to use the claims list, and
 `titles.json` is edited by hand (or by `claim.py release`) from now on.
 
+## Checking current catalogs
+
+Compare one system at a time with the corresponding [No-Intro DAT](https://github.com/libretro/libretro-database/tree/master/metadat/no-intro)
+and [Retool clone list](https://github.com/unexpectedpanda/retool-clonelists-metadata/tree/main/clonelists).
+From the root of this repository, using local copies of those files:
+
+```sh
+python3 tools/jponly.py --system gb --dat gb.dat --clones gb.json
+python3 tools/jponly.py --system gbc --dat gbc.dat --clones gbc.json
+python3 tools/jponly.py --system gba --dat gba.dat --clones gba.json --titles ../gameboy-advance-claims/titles.json
+```
+
+These commands print candidates, changed revisions, missing games and regional matches without writing to either catalog.
+For a routine refresh, add `--previous-dat old.dat` to limit the regional matches to new Japanese CRCs.
+Use `--review` to see all matches again, especially after updating a clone list. A "possible match" still needs
+a content check. Different ports can share a title, and an English edition can omit a story, mode or guide.
+Add confirmed editions to the appropriate `titles.json` with their Japanese CRCs. Keep true localizations
+off the list. Reviewed titles override heuristic matches, and an entry in both lists is an error.
+
+To generate a draft for any of the three systems, add `--draft new.json`. This creates a new file,
+retaining existing rows and patch data while appending candidate games and new CRCs. Review these additions
+before copying individual entries into the maintained list. A new candidate starts without known patches.
+Regional matches are printed for review and never added automatically.
+
+Run `python3 -m unittest discover -s tools` for the matching tests. The original no-argument GB/GBC pipeline
+below is useful for reconstructing the old sweep. Its final draft retains reviewed patches and notes.
+
+## Original sweep
+
 **1. Every Japanese-only retail game.** From the No-Intro DATs for Game Boy and Game Boy Color in
 [libretro-database](https://github.com/libretro/libretro-database) (`metadat/no-intro/`, version 2026.11.14):
 `parse.py` reads them; `jponly.py` groups each game's releases across regions by name and by
 [Retool's clone lists](https://github.com/unexpectedpanda/retool-clonelists-metadata) (which join renamed
-releases such as Pocket Monsters Aka and Pokémon Red), and keeps the groups whose only retail releases are
-Japanese. Prototypes, demos, betas, unlicensed, aftermarket and pirate releases are left out. A Japanese
+releases such as Pocket Monsters Aka and Pokémon Red), and now checks those groups separately for each system. Prototypes, demos, betas, unlicensed, aftermarket and pirate releases are left out. A Japanese
 release marked `(En)` is `native`. Cartridge serials were tried as a join key and dropped: the serial data has
 collisions between unrelated games.
 

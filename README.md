@@ -22,7 +22,7 @@ there within ten minutes.
 
 6 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 842 Japanese-only games on the list: 629 have no English patch, 29 only an unfinished one, 148 a complete English patch, and 36 are already in English.
+Of the 850 Japanese-only games on the list: 634 have no English patch, 29 only an unfinished one, 149 a complete English patch, and 38 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
@@ -30,8 +30,8 @@ The table is redrawn about a minute after every change to [`claims.json`](claims
 
 ## The games
 
-[`titles.json`](titles.json) lists every Japanese retail Game Boy and Game Boy Color game that was never released
-in English anywhere (842 after checking against Romhacking.net), one line per game, with what is known about English patches:
+[`titles.json`](titles.json) tracks Japanese retail Game Boy and Game Boy Color games and editions with
+content missing from overseas releases. It records known English patches for each game.
 
 | `english` | Meaning |
 | --- | --- |
@@ -42,7 +42,7 @@ in English anywhere (842 after checking against Romhacking.net), one line per ga
 
 A game is named by its [No-Intro](https://no-intro.org/) name without the bracketed parts:
 "Medarot 2 - Kabuto Version (Japan) (SGB Enhanced)" is `Medarot 2 - Kabuto Version`. Games that came out in
-English under another name (Pocket Monsters, Hoshi no Kirby, Makai Toushi Sa-Ga) are not on the list.
+English under another name (Hoshi no Kirby, Makai Toushi Sa-Ga) are not on the list.
 [tools/README.md](tools/README.md) says how the list was made and what it may have missed. If you find a game
 that should not be here, or a patch the list does not know about, fix the line (or open an issue).
 

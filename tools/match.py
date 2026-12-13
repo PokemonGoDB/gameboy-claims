@@ -26,7 +26,9 @@ for t in trans:
     if tgt: hits=[e for e in J if e['game']==tgt]
     else:
         hits=bykey.get(loose(t['title']),[])
-    if not hits: unmatched.append(t); continue
+    if t['sys']:
+        hits = [e for e in hits if e['system'] == t['sys']]
+    if len(hits) != 1: unmatched.append(t); continue
     for e in hits: e.setdefault('tr',[]).append(t)
 json.dump(J,open(W+'matched.json','w'),ensure_ascii=False,indent=1)
 print('translations',len(trans),'unmatched',len(unmatched),'games with tr',sum(1 for e in J if e.get('tr')))
