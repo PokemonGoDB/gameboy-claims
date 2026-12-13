@@ -39,6 +39,9 @@ were marked as unfinished, as Romhacking.net lists them.
 compared with this list, which added Bakuten Shoot Beyblade and Ferret Monogatari (machine translations) and marked X
 complete.
 
+**Links:** a patch with no page of its own links the game's RetroGameTalk page, or Romhacking.net when that's where it
+was found. Nine found only in the T-En ROM collection have no link.
+
 **What it may have missed:** translations released only on personal sites, Discord or GitHub that no search
 turned up, and Japanese games released in English under a name neither No-Intro nor Retool links. Fix the line
 in `titles.json` when you find one.
