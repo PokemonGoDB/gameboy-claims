@@ -42,7 +42,8 @@ complete.
 **7. Community corrections (December 2026):** Bakuten Shoot Beyblade is back to no English patch (the Project Beigoma
 machine translation added in step 6 is for a different game); all three Yu-Gi-Oh! Duel Monsters 4 versions got
 nyuutsu's translation (Romhacking.net 7700); and the Wizardry Gaiden games got notes (recoloring patch wanted; the
-Gaiden II and III translations are reported weak, so they are retranslation candidates).
+Gaiden II and III translations are reported weak, so they are retranslation candidates). Medarot 4's Cash Medal Chameleon patch (a dated build, 20250205) is
+unfinished, so both versions are partial.
 
 **Links:** a patch with no page of its own links the game's RetroGameTalk page, or Romhacking.net when that's where it
 was found. Nine found only in the T-En ROM collection have no link.
