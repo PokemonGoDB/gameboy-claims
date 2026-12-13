@@ -14,16 +14,15 @@ there within ten minutes.
 | Game | System | Who | Language | Status | Since | Last update | English patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **DT - Lords of Genomes** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
-| **Kinnikuman - The Dream Match** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Qui Qui** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Sanrio Timenet - Kako Hen** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Super Chinese Fighter GB** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Trade & Battle Card Hero** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 
-7 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+6 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 842 Japanese-only games on the list: 631 have no English patch, 29 only an unfinished one, 146 a complete English patch, and 36 are already in English.
+Of the 842 Japanese-only games on the list: 630 have no English patch, 29 only an unfinished one, 147 a complete English patch, and 36 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
