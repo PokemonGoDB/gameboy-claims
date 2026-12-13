@@ -1,6 +1,6 @@
 # Game Boy translations in progress
 
-Who is translating which **Japanese-only** Game Boy or Game Boy Color game right now, so two of us do not spend
+Who is translating which Game Boy or Game Boy Color game right now, so two of us do not spend
 weeks (and a lot of AI usage) on the same game. Check here before starting a game; put your name on it when you
 start; record your patch when you release it, or take your name off if you give up.
 
@@ -22,7 +22,7 @@ there within ten minutes.
 
 6 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 850 Japanese-only games on the list: 634 have no English patch, 29 only an unfinished one, 149 a complete English patch, and 38 are already in English.
+Of the 851 games on the list: 635 have no English patch, 29 only an unfinished one, 149 a complete English patch, and 38 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
@@ -31,7 +31,9 @@ The table is redrawn about a minute after every change to [`claims.json`](claims
 ## The games
 
 [`titles.json`](titles.json) tracks Japanese retail Game Boy and Game Boy Color games and editions with
-content missing from overseas releases. It records known English patches for each game.
+content missing from overseas releases. One exception is Waixing's unlicensed Chinese adaptation
+of Final Fantasy VIII, listed as `Tezhong budui A jihua - Final Fantasy VIII` (CRC32 `C13653C5`).
+The list records known English patches for each game.
 
 | `english` | Meaning |
 | --- | --- |

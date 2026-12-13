@@ -594,7 +594,7 @@ def cmd_render(args):
     for row in titles.rows:
         counts[row.get("english", "none")] += 1
     lines.append("")
-    lines.append("Of the %d Japanese-only games on the list: %d have no English patch, %d only an unfinished one, "
+    lines.append("Of the %d games on the list: %d have no English patch, %d only an unfinished one, "
                  "%d a complete English patch, and %d are already in English." % (
                      len(titles.rows), counts["none"], counts["partial"], counts["patch"], counts["native"]))
     path = os.path.join(HERE, "README.md")
