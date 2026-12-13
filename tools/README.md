@@ -29,6 +29,12 @@ Ebisumaru (in Konami GB Collection Vol.3), Soreyuke!! Kid (remade as Bugs Bunny:
 compilations Bugs Bunny Collection, Bomberman Collection, Selection I & II and Taito Variety Pack. Compilations
 where only some games came out in English stay on the list.
 
+**5. Against Romhacking.net's Game Boy list (December 2026):** its 202 English entries were compared with this list.
+Six Yu-Gi-Oh! games had been left out because the 2025 Early Days Collection re-released them as "(World)" in No-Intro,
+which the sweep took for an English release; they were never released in English and are back (`jponly.py` now skips
+that collection). Fifteen patches were added or updated, and Othello Millennium and Nobunaga no Yabou - Game Boy Ban 2
+were marked as unfinished, as Romhacking.net lists them.
+
 **What it may have missed:** translations released only on personal sites, Discord or GitHub that no search
 turned up, and Japanese games released in English under a name neither No-Intro nor Retool links. Fix the line
 in `titles.json` when you find one.

@@ -1,7 +1,8 @@
 import re, json, collections
 W=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'work/'); D=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'dl/')
 allg=json.load(open(W+'all.json'))
-BAD=re.compile(r'\((Proto|Beta|Demo|Sample|Unl|Aftermarket|Pirate|Kiosk|Program|Test Program|Enhancement Chip|Possible Proto|Alt Proto)[^)]*\)|\[BIOS\]|BIOS', re.I)
+# The 2025 Yu-Gi-Oh! Early Days Collection re-released the Japanese games as "(World)": not English releases.
+BAD=re.compile(r'\((Early Days Collection|Proto|Beta|Demo|Sample|Unl|Aftermarket|Pirate|Kiosk|Program|Test Program|Enhancement Chip|Possible Proto|Alt Proto)[^)]*\)|\[BIOS\]|BIOS', re.I)
 ENG_REG={'USA','Europe','World','Australia','UK','Canada','USA / Europe','USA / Australia','Europe / Australia'}
 def key(name): return re.sub(r'\s*\([^)]*\)','',name).strip()
 def norm(t):

@@ -62,6 +62,21 @@
   ["Choro Q - Hyper Customable GB", "Beboobeep", "v0", "partial", "https://github.com/Beboobeep/ChoroQ-Hyper-Customable-GBC-English-Translation"],
   ["Akazukin Chacha", "andrewjose", "0.1 alpha", "partial", "https://github.com/andrewjose/akazukin-chacha-gb-english-translation/releases"],
   ["Uchuu Senkan Yamato", "shadwolf-labs", "1.0", "complete", "https://github.com/shadwolf-labs/yamato-gb-en/releases"],
-  ["Super B-Daman - Fighting Phoenix", "MorriganAensland-Hill", "0.1", "partial", "https://github.com/MorriganAensland-Hill/B-DamanENG/releases"]
+  ["Super B-Daman - Fighting Phoenix", "MorriganAensland-Hill", "0.1", "partial", "https://github.com/MorriganAensland-Hill/B-DamanENG/releases"],
+  ["Honkaku Hanafuda GB", "nyuutsu", "", "complete", ""],
+  ["Sakura Taisen GB 2 - Thunderbolt Sakusen", "DonTraducciones", "", "complete", ""],
+  ["Downtown Special - Kunio-kun no Jidaigeki Da yo Zenin Shuugou!", "Squirrel", "", "complete", ""],
+  ["Urusei Yatsura - Miss Tomobiki o Sagase!", "pearly-sama", "DX", "complete", ""],
+  ["Gonta no Okiraku Daibouken", "4l3j4ndr0", "", "complete", ""],
+  ["Doraemon - Taiketsu HimitsuDougu!!", "JamesClark1989", "", "complete", "https://github.com/JamesClark1989/game_translations/tree/main/doraemon-taiketsu-himitsu-dougu"],
+  ["Kikansha Thomas - Sodor-tou no Nakama-tachi", "zbesst", "", "complete", ""],
+  ["Kettou Transformers Beast Wars - Beast Senshi Saikyou Ketteisen", "blackhowling2020", "machine translation", "complete", "https://github.com/blackhowling2020/kettou-beast-wars-gbc-english"],
+  ["Yu Yu Hakusho Dai-3-dan - Makai no Tobira Hen", "blackhowling2020", "", "complete", "https://github.com/blackhowling2020/yu-yu-hakusho-makai-no-tobira-english"],
+  ["Dragon Ball Z - Gokuu Gekitouden", "Tsathiago", "", "complete", "https://github.com/thiagotsda/dbz-geki-gb"],
+  ["Loppi Puzzle Magazine - Kangaeru Puzzle Dai-3-gou", "vulpes-vulpeos", "", "complete", ""],
+  ["Koto Battle - Tengai no Moribito", "pzapzap", "", "complete", "https://cdromance.com/translations/koto-battle-tengai-no-moribito-english-translation"],
+  ["Arle no Bouken - Mahou no Jewel", "Jazz", "2.1", "complete", "https://www.romhacking.net/translations/3468/"],
+  ["Super Chinese Fighter EX", "Some Good Shit Translations", "0.99", "complete", ""],
+  ["Othello Millennium", "Dark Tetsuya", "001", "partial", ""]
  ]
 }
