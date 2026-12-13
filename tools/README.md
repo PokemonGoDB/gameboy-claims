@@ -39,6 +39,11 @@ were marked as unfinished, as Romhacking.net lists them.
 compared with this list, which added Bakuten Shoot Beyblade and Ferret Monogatari (machine translations) and marked X
 complete.
 
+**7. Community corrections (December 2026):** Bakuten Shoot Beyblade is back to no English patch (the Project Beigoma
+machine translation added in step 6 is for a different game); all three Yu-Gi-Oh! Duel Monsters 4 versions got
+nyuutsu's translation (Romhacking.net 7700); and the Wizardry Gaiden games got notes (recoloring patch wanted; the
+Gaiden II and III translations are reported weak, so they are retranslation candidates).
+
 **Links:** a patch with no page of its own links the game's RetroGameTalk page, or Romhacking.net when that's where it
 was found. Nine found only in the T-En ROM collection have no link.
 
