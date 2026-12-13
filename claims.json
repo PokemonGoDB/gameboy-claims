@@ -2,6 +2,16 @@
   "schema": 1,
   "claims": [
     {
+      "game": "DT - Lords of Genomes",
+      "system": "Game Boy Color",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-13",
+      "updated": "2026-12-13",
+      "note": ""
+    },
+    {
       "game": "Ganbare Goemon - Tengutou no Gyakushuu",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
