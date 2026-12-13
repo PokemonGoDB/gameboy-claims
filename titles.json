@@ -311,7 +311,7 @@
 {"game": "Hitori de Dekirumon! - Cooking Densetsu", "system": "gb", "crc": ["59DB5E75"], "english": "none", "patches": []},
 {"game": "Hon Shougi", "system": "gb", "crc": ["6C407EED"], "english": "none", "patches": []},
 {"game": "Hong Kong", "system": "gb", "crc": ["5AD83D68"], "english": "none", "patches": []},
-{"game": "Honkaku Hanafuda GB", "system": "gbc", "crc": ["05DCBD55"], "english": "patch", "patches": [{"by": "nyuutsu", "version": "", "status": "complete", "url": "https://www.romhacking.net/"}]},
+{"game": "Honkaku Hanafuda GB", "system": "gbc", "crc": ["05DCBD55"], "english": "patch", "patches": [{"by": "nyuutsu", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "Honkaku Shougi - Shougi Ou", "system": "gbc", "crc": ["3A96E868"], "english": "none", "patches": []},
 {"game": "Honkaku Taisen Shougi Ayumu", "system": "gbc", "crc": ["89140949"], "english": "none", "patches": []},
 {"game": "Honkaku Yonin Uchi Mahjong - Mahjong Ou", "system": "gbc", "crc": ["8ED4BBBA"], "english": "none", "patches": []},
