@@ -1,7 +1,7 @@
 import json,re,collections
 W=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'work/')
 J=json.load(open(W+'matched.json'))
-EXCLUDE={('gb','Game Boy Gallery'),('gb','Bomberman GB 2')}
+EXCLUDE={('gb','Game Boy Gallery'),('gb','Bomberman GB 2'),('gb','Bitamina Oukoku Monogatari'),('gb','Ganbare Goemon - Sarawareta Ebisumaru'),('gb','Soreyuke!! Kid'),('gb','Bugs Bunny Collection'),('gb','Bomberman Collection'),('gb','Selection I & II - Erabareshi Mono & Ankoku no Fuuin'),('gb','Taito Variety Pack')}
 def vnum(v):
     m=re.match(r'(\d+)(?:\.(\d+))?',v or ''); return (int(m.group(1)),int(m.group(2) or 0)) if m else None
 out=[]

@@ -13,7 +13,7 @@ there within ten minutes.
 <!-- board:start -->
 _Nobody has claimed a game yet._
 
-Of the 843 Japanese-only games on the list: 660 have no English patch, 32 only an unfinished one, 115 a complete English patch, and 36 are already in English.
+Of the 836 Japanese-only games on the list: 643 have no English patch, 35 only an unfinished one, 122 a complete English patch, and 36 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
@@ -22,7 +22,7 @@ The table is redrawn about a minute after every change to [`claims.json`](claims
 ## The games
 
 [`titles.json`](titles.json) lists every Japanese retail Game Boy and Game Boy Color game that was never released
-in English anywhere (843 when the list was made), one line per game, with what is known about English patches:
+in English anywhere (836 after the second check), one line per game, with what is known about English patches:
 
 | `english` | Meaning |
 | --- | --- |

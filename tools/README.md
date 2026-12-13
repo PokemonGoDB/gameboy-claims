@@ -20,7 +20,14 @@ a game that was released in English, so is not on the list). `generate.py` write
 
 **3. Checked by hand afterwards:** two false positives removed (Game Boy Gallery, released in Europe;
 Bomberman GB 2, released in the US as Bomberman GB), and patches released outside Romhacking.net or after
-mid-2024 added from web searches.
+mid-2024 added from web searches (`additions.json`, merged by `apply_additions.py`).
+
+**4. A second check, game by game:** romhack.ing, Romhack Plaza, CDRomance's Game Boy lists and GitHub were searched for
+each game without a complete patch, which added a dozen patches. Seven games came out in English, alone or as the
+games inside a compilation, and were removed: Bitamina Oukoku Monogatari (Great Greed), Ganbare Goemon - Sarawareta
+Ebisumaru (in Konami GB Collection Vol.3), Soreyuke!! Kid (remade as Bugs Bunny: Crazy Castle 3), and the
+compilations Bugs Bunny Collection, Bomberman Collection, Selection I & II and Taito Variety Pack. Compilations
+where only some games came out in English stay on the list.
 
 **What it may have missed:** translations released only on personal sites, Discord or GitHub that no search
 turned up, and Japanese games released in English under a name neither No-Intro nor Retool links. Fix the line
