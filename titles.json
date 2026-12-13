@@ -2,11 +2,11 @@
 "about": "Japanese-only retail Game Boy and Game Boy Color games (no release in English anywhere), one entry per game. game is the No-Intro name without its bracketed parts. english: none = no English patch known, partial = only unfinished patches, patch = a complete English fan translation exists, native = the Japanese release is already in English. released_in_english lists Japanese games that came out in English under another name (not on the list; kept so claim.py can say so). See tools/README.md for how the list was made.",
 "updated": "2026-12-13",
 "released_in_english": [
-{"game": "Nettou Samurai Spirits", "system": "gb", "crc": ["4A306276", "C94850CC"], "as": "Samurai Shodown", "released": "USA and Europe, 1994, by Takara", "source": "https://www.game-boy-database.com/game-X4-1694-USA.html"},
-{"game": "Nettou The King of Fighters '95", "system": "gb", "crc": ["8712F17B"], "as": "The King of Fighters '95", "released": "USA and Europe", "source": "No-Intro: \"King of Fighters '95, The (USA)\", \"(Europe)\""},
-{"game": "Nettou The King of Fighters '96", "system": "gb", "crc": ["FECDAE42"], "as": "The King of Fighters: Heat of Battle", "released": "Europe", "source": "No-Intro: \"King of Fighters, The - Heat of Battle (Europe)\""},
-{"game": "Nettou Toushinden", "system": "gb", "crc": ["DDE161A5", "D5A6B132"], "as": "Battle Arena Toshinden", "released": "USA and Europe", "source": "No-Intro: \"Battle Arena Toshinden (USA)\", \"(Europe)\""},
-{"game": "Nettou World Heroes 2 Jet", "system": "gb", "crc": ["0A12F53C", "7C5FFE52"], "as": "World Heroes 2 Jet", "released": "USA and Europe", "source": "No-Intro: \"World Heroes 2 Jet (USA, Europe)\""}
+{"game": "Nettou Samurai Spirits", "system": "gb", "crc": ["4A306276", "C94850CC"], "as": "Samurai Shodown", "regions": ["USA", "Europe"], "year": "1994", "source": "https://www.game-boy-database.com/game-X4-1694-USA.html"},
+{"game": "Nettou The King of Fighters '95", "system": "gb", "crc": ["8712F17B"], "as": "The King of Fighters '95", "regions": ["USA", "Europe"], "source": "No-Intro: \"King of Fighters '95, The (USA)\", \"(Europe)\""},
+{"game": "Nettou The King of Fighters '96", "system": "gb", "crc": ["FECDAE42"], "as": "The King of Fighters: Heat of Battle", "regions": ["Europe"], "source": "No-Intro: \"King of Fighters, The - Heat of Battle (Europe)\""},
+{"game": "Nettou Toushinden", "system": "gb", "crc": ["DDE161A5", "D5A6B132"], "as": "Battle Arena Toshinden", "regions": ["USA", "Europe"], "source": "No-Intro: \"Battle Arena Toshinden (USA)\", \"(Europe)\""},
+{"game": "Nettou World Heroes 2 Jet", "system": "gb", "crc": ["0A12F53C", "7C5FFE52"], "as": "World Heroes 2 Jet", "regions": ["USA", "Europe"], "source": "No-Intro: \"World Heroes 2 Jet (USA, Europe)\""}
 ],
 "titles": [
 {"game": "3 Choume no Tama - Tama and Friends - 3 Choume Obake Panic!!", "system": "gb", "crc": ["B61CD120"], "english": "none", "patches": []},

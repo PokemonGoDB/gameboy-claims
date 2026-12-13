@@ -250,7 +250,8 @@ class Titles:
         game = None if rel else game
         if rel:
             why = "%s came out in English as %s (%s), so it is not on the list. Source: %s" % (
-                rel["game"], rel.get("as", "?"), rel.get("released", "?"), rel.get("source", "?"))
+                rel["game"], rel.get("as", "?"), " and ".join(rel.get("regions", [])) + (
+                    ", " + rel["year"] if rel.get("year") else ""), rel.get("source", "?"))
         return game, why
 
     def _find(self, query):
