@@ -15,13 +15,14 @@ there within ten minutes.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
 | **DT - Lords of Genomes** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
+| **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | English translation in progress |
 | **Qui Qui** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Sanrio Timenet - Kako Hen** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Super Chinese Fighter GB** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Trade & Battle Card Hero** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Versus Hero - Kakutou Ou e no Michi** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 
-7 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+8 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 851 games on the list: 633 have no English patch, 30 only an unfinished one, 150 a complete English patch, and 38 are already in English.
 <!-- board:end -->
