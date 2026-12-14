@@ -55,7 +55,7 @@
 {"game": "Beatmania GB 2 - Gotcha Mix", "system": "gbc", "crc": ["59BEB372"], "english": "none", "patches": []},
 {"game": "Beyblade - Fighting Tournament", "system": "gbc", "crc": ["1EC9DB95"], "english": "none", "patches": []},
 {"game": "Bikkuri Nekketsu Shin Kiroku! - Dokodemo Kin Medal", "system": "gb", "crc": ["86D11D10"], "english": "none", "patches": []},
-{"game": "Bikkuriman 2000 - Charging Card GB", "system": "gbc", "crc": ["5BE2517C"], "english": "none", "patches": []},
+{"game": "Bikkuriman 2000 - Charging Card GB", "system": "gbc", "crc": ["5BE2517C"], "english": "partial", "patches": [{"by": "AdamIssa1995", "version": "0.9 beta", "status": "partial", "url": "https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta"}]},
 {"game": "Bishoujo Senshi Sailor Moon", "system": "gb", "crc": ["C2763E73"], "english": "patch", "patches": [{"by": "TangoBunny", "version": "1.1.1", "status": "complete", "url": "https://github.com/TangoBunny/GB-Sailor-Moon-English"}, {"by": "EsperKnight & Some Good Shit Translations", "version": "0.95", "status": "partial", "url": "https://www.romhacking.net/"}, {"by": "Some Good Shit Translations, EsperKnight", "version": "0.95", "status": "partial", "url": "https://www.romhacking.net/translations/43/"}]},
 {"game": "Bishoujo Senshi Sailor Moon R", "system": "gb", "crc": ["EA759875"], "english": "none", "patches": []},
 {"game": "Black Onyx, The", "system": "gbc", "crc": ["582FE338"], "english": "none", "patches": []},
