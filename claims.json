@@ -2,6 +2,16 @@
   "schema": 1,
   "claims": [
     {
+      "game": "Bikkuriman 2000 - Charging Card GB",
+      "system": "Game Boy Color",
+      "who": "AdamIssa1995",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-14",
+      "updated": "2026-12-14",
+      "note": ""
+    },
+    {
       "game": "DT - Lords of Genomes",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
