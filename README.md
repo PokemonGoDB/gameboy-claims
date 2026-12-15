@@ -18,11 +18,10 @@ there within ten minutes.
 | **Pia Carrot e Youkoso!! 2.2** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-14 | 2026-12-14 | none |  |
 | **Trade & Battle Card Hero** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-10-25 | 2026-12-15 | none | Fan translation in progress: github.com/GrouchoGlasses42/card-hero-gbc |
 | **Trade & Battle Card Hero** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-15 | none | Finished, release on hold until GrouchoGlasses42 releases first |
-| **Versus Hero - Kakutou Ou e no Michi** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 
-6 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+5 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 641 have no English patch, 31 only an unfinished one, 158 a complete English patch, and 38 are already in English.
+Of the 868 games on the list: 640 have no English patch, 31 only an unfinished one, 159 a complete English patch, and 38 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
