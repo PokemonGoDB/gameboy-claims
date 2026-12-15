@@ -344,7 +344,7 @@
 {"game": "Janshirou II - Sekai Saikyou no Janshi", "system": "gb", "crc": ["2812036B"], "english": "none", "patches": []},
 {"game": "Jantaku Boy", "system": "gb", "crc": ["04DAA03B"], "english": "none", "patches": []},
 {"game": "Jet de Go! - Let's Go by Airliner", "system": "gbc", "crc": ["20C4CCF6"], "english": "none", "patches": []},
-{"game": "Jibaku-kun - Rei no Itsuki no Kajitsu", "system": "gbc", "crc": ["1900BCC8"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0"}], "prototype": true, "japaneseTitle": "ジバクくん 零の樹の果実", "aka": ["Jibakukun - Zero no Ki no Kajitsu", "Jibaku-kun - Zero no Ki no Kajitsu", "Jibaku-kun: Twelve World Story", "Bucky: The Incredible Kid"]},
+{"game": "Jibaku-kun - Rei no Itsuki no Kajitsu", "system": "gbc", "crc": ["1900BCC8", "73250DD4"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0"}], "prototype": true, "japaneseTitle": "ジバクくん 零の樹の果実", "aka": ["Jibakukun - Zero no Ki no Kajitsu", "Jibaku-kun - Zero no Ki no Kajitsu", "Jibaku-kun: Twelve World Story", "Bucky: The Incredible Kid"]},
 {"game": "Jikuu Senki Mu", "system": "gb", "crc": ["435C4697"], "english": "none", "patches": []},
 {"game": "Jinsei Game", "system": "gb", "crc": ["09F53D55"], "english": "none", "patches": []},
 {"game": "Jinsei Game - Tomodachi Takusan Tsukurou yo!", "system": "gbc", "crc": ["C8D46E99"], "english": "none", "patches": []},
