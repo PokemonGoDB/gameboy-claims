@@ -804,7 +804,7 @@
 {"game": "Totsugeki! Papparatai", "system": "gbc", "crc": ["0AEAE8FB"], "english": "none", "patches": []},
 {"game": "Tottemo! Lucky Man - Lucky Cookie Minna Daisuki!!", "system": "gb", "crc": ["8F9E28AD"], "english": "none", "patches": []},
 {"game": "Tottoko Hamutarou - Tomodachi Daisakusen Dechu", "system": "gbc", "crc": ["19EB4516", "D549E074"], "english": "none", "patches": []},
-{"game": "Trade & Battle Card Hero", "system": "gbc", "crc": ["B18CBA2A", "D98A877D"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/card-hero-v1.0"}]},
+{"game": "Trade & Battle Card Hero", "system": "gbc", "crc": ["B18CBA2A", "D98A877D"], "english": "none", "patches": []},
 {"game": "Trump Boy", "system": "gb", "crc": ["FD16AC45"], "english": "none", "patches": []},
 {"game": "Trump Boy II", "system": "gb", "crc": ["39157849"], "english": "none", "patches": []},
 {"game": "Trump Collection GB", "system": "gb", "crc": ["8341BE0F"], "english": "none", "patches": []},
