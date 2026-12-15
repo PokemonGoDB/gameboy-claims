@@ -30,26 +30,6 @@
       "since": "2026-12-15",
       "updated": "2026-12-15",
       "note": ""
-    },
-    {
-      "game": "Trade & Battle Card Hero",
-      "system": "Game Boy Color",
-      "who": "GrouchoGlasses42",
-      "language": "English",
-      "status": "working",
-      "since": "2026-10-25",
-      "updated": "2026-12-15",
-      "note": "Fan translation in progress: github.com/GrouchoGlasses42/card-hero-gbc"
-    },
-    {
-      "game": "Trade & Battle Card Hero",
-      "system": "Game Boy Color",
-      "who": "PokemonGoDB",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-13",
-      "updated": "2026-12-15",
-      "note": "Finished, release on hold until GrouchoGlasses42 releases first"
     }
   ]
 }
