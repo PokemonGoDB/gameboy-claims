@@ -21,13 +21,12 @@ there within ten minutes.
 | **Pia Carrot e Youkoso!! 2.2** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-14 | 2026-12-14 | none |  |
 | **Qui Qui** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Sanrio Timenet - Kako Hen** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
-| **Super Chinese Fighter GB** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Trade & Battle Card Hero** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Versus Hero - Kakutou Ou e no Michi** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 
-11 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+10 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 647 have no English patch, 31 only an unfinished one, 152 a complete English patch, and 38 are already in English.
+Of the 868 games on the list: 646 have no English patch, 31 only an unfinished one, 153 a complete English patch, and 38 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
