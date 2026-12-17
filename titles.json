@@ -59,7 +59,7 @@
 {"game": "Billiard Club", "system": "gbc", "crc": ["210C4137"], "english": "none", "patches": [], "prototype": true, "japaneseTitle": "ビリヤードクラブ"},
 {"game": "Bishoujo Senshi Sailor Moon", "system": "gb", "crc": ["C2763E73"], "english": "patch", "patches": [{"by": "TangoBunny", "version": "1.1.1", "status": "complete", "url": "https://github.com/TangoBunny/GB-Sailor-Moon-English"}, {"by": "EsperKnight & Some Good Shit Translations", "version": "0.95", "status": "partial", "url": "https://www.romhacking.net/"}, {"by": "Some Good Shit Translations, EsperKnight", "version": "0.95", "status": "partial", "url": "https://www.romhacking.net/translations/43/"}]},
 {"game": "Bishoujo Senshi Sailor Moon R", "system": "gb", "crc": ["EA759875"], "english": "none", "patches": []},
-{"game": "Black Onyx, The", "system": "gbc", "crc": ["582FE338"], "english": "none", "patches": []},
+{"game": "Black Onyx, The", "system": "gbc", "crc": ["582FE338"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9"}]},
 {"game": "Block Kuzushi GB", "system": "gb", "crc": ["54B67501"], "english": "patch", "patches": [{"by": "PentarouZero", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/819/"}]},
 {"game": "Blodia", "system": "gb", "crc": ["51FF6E53"], "english": "native", "patches": []},
 {"game": "Boku no Camp-jou", "system": "gbc", "crc": ["C87120B5"], "english": "none", "patches": []},
