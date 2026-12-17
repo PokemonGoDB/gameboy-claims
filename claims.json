@@ -30,6 +30,36 @@
       "since": "2026-12-15",
       "updated": "2026-12-15",
       "note": ""
+    },
+    {
+      "game": "Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou!",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-17",
+      "updated": "2026-12-17",
+      "note": ""
+    },
+    {
+      "game": "Monster Traveler",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-17",
+      "updated": "2026-12-17",
+      "note": ""
+    },
+    {
+      "game": "Dungeon Land",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-17",
+      "updated": "2026-12-17",
+      "note": ""
     }
   ]
 }
