@@ -115,7 +115,7 @@
 {"game": "Dai-2-ji Super Robot Taisen G", "system": "gb", "crc": ["DF8B2B20"], "english": "none", "patches": []},
 {"game": "Daikaijuu Monogatari - Poyon no Dungeon Room", "system": "gbc", "crc": ["2F368DA6"], "english": "none", "patches": []},
 {"game": "Daikaijuu Monogatari - Poyon no Dungeon Room 2", "system": "gbc", "crc": ["5E312730"], "english": "none", "patches": []},
-{"game": "Daikaijuu Monogatari - The Miracle of the Zone", "system": "gb", "crc": ["26D2D5C2"], "english": "none", "patches": []},
+{"game": "Daikaijuu Monogatari - The Miracle of the Zone", "system": "gb", "crc": ["26D2D5C2"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9"}]},
 {"game": "Daikaijuu Monogatari - The Miracle of the Zone II", "system": "gbc", "crc": ["692D6794"], "english": "none", "patches": []},
 {"game": "Daiku no Gen-san - Kachikachi no Tonkachi ga Kachi", "system": "gbc", "crc": ["E2071293"], "english": "patch", "patches": [{"by": "PentarouZero", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/753/"}]},
 {"game": "Daiku no Gen-san - Robot Teikoku no Yabou", "system": "gb", "crc": ["70819E03"], "english": "none", "patches": []},
