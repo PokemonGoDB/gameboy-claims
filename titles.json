@@ -205,7 +205,7 @@
 {"game": "Game Boy Wars 2", "system": "gbc", "crc": ["C69DC37B"], "english": "partial", "patches": [{"by": "TransBRC", "version": "1.02", "status": "partial", "url": "https://www.romhacking.net/translations/23/"}]},
 {"game": "Game Boy Wars 3", "system": "gbc", "crc": ["30C26262"], "english": "partial", "patches": [{"by": "aka translations", "version": "0.10", "status": "partial", "url": "https://www.romhacking.net/translations/940/"}, {"by": "Master Knight DH", "version": "0.55", "status": "partial", "url": "https://www.romhacking.net/translations/1513/"}]},
 {"game": "Game Boy Wars Turbo", "system": "gb", "crc": ["94563424"], "english": "partial", "patches": [{"by": "TransBRC", "version": "0.91", "status": "partial", "url": "https://www.romhacking.net/translations/24/"}]},
-{"game": "Game Boy Wars Turbo - Famitsu Version", "system": "gb", "crc": ["86D04BFB"], "english": "none", "patches": []},
+{"game": "Game Boy Wars Turbo - Famitsu Version", "system": "gb", "crc": ["86D04BFB"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9"}]},
 {"game": "Game Conveni 21", "system": "gbc", "crc": ["994314B3"], "english": "none", "patches": []},
 {"game": "Game de Hakken!! Tamagotchi - Osutchi to Mesutchi", "system": "gb", "crc": ["9694D69D"], "english": "none", "patches": []},
 {"game": "Game de Hakken!! Tamagotchi 2", "system": "gb", "crc": ["19889C43"], "english": "none", "patches": []},
