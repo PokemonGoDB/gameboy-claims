@@ -19,9 +19,10 @@ there within ten minutes.
 | **Monster Maker** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-18 | 2026-12-18 | none |  |
 | **Monster Maker 2 - Uru no Hiken** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-18 | 2026-12-18 | none |  |
 | **Oni V - Oni wo Tsugumono** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-18 | 2026-12-18 | none |  |
+| **Perfect Choro Q** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-18 | 2026-12-18 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-7 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+8 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 628 have no English patch, 29 only an unfinished one, 173 a complete English patch, and 38 are already in English.
 <!-- board:end -->
