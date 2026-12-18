@@ -508,7 +508,7 @@
 {"game": "Momotarou Densetsu Gaiden", "system": "gb", "crc": ["BA5611EF"], "english": "none", "patches": []},
 {"game": "Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki", "system": "gb", "crc": ["218265B3"], "english": "none", "patches": []},
 {"game": "Money Idol Exchanger", "system": "gb", "crc": ["800226A9"], "english": "none", "patches": []},
-{"game": "Monster Maker", "system": "gb", "crc": ["725EE86C"], "english": "none", "patches": []},
+{"game": "Monster Maker", "system": "gb", "crc": ["725EE86C"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9"}]},
 {"game": "Monster Maker - Barcode Saga", "system": "gb", "crc": ["56BA6A71"], "english": "none", "patches": []},
 {"game": "Monster Maker 2 - Uru no Hiken", "system": "gb", "crc": ["66E708FC"], "english": "none", "patches": []},
 {"game": "Monster Race", "system": "gb", "crc": ["C191BD66"], "english": "none", "patches": []},
