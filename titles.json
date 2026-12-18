@@ -320,7 +320,7 @@
 {"game": "Honmei Boy", "system": "gb", "crc": ["0D255D59"], "english": "none", "patches": []},
 {"game": "Honoo no Toukyuuji - Dodge Danpei", "system": "gb", "crc": ["BA595897"], "english": "none", "patches": []},
 {"game": "Hunter x Hunter - Hunter no Keifu", "system": "gbc", "crc": ["A1361642"], "english": "none", "patches": []},
-{"game": "Hunter x Hunter - Kindan no Hihou", "system": "gbc", "crc": ["D23C6A75"], "english": "none", "patches": []},
+{"game": "Hunter x Hunter - Kindan no Hihou", "system": "gbc", "crc": ["D23C6A75"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9"}]},
 {"game": "Hyper Black Bass '95", "system": "gb", "crc": ["32A81A49"], "english": "native", "patches": []},
 {"game": "Ide Yousuke no Mahjong Kyoushitsu GB", "system": "gbc", "crc": ["61DF88CA"], "english": "none", "patches": []},
 {"game": "Ikari no Yousai 2", "system": "gb", "crc": ["6D4FD9AA"], "english": "patch", "patches": [{"by": "Stardust Crusaders", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/1613/"}]},
