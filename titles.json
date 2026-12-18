@@ -514,7 +514,7 @@
 {"game": "Monster Race", "system": "gb", "crc": ["C191BD66"], "english": "none", "patches": []},
 {"game": "Monster Race 2", "system": "gbc", "crc": ["B985F0D8"], "english": "none", "patches": []},
 {"game": "Monster Race Okawari", "system": "gb", "crc": ["BD3039E5"], "english": "none", "patches": []},
-{"game": "Monster Traveler", "system": "gbc", "crc": ["F60A376E"], "english": "none", "patches": []},
+{"game": "Monster Traveler", "system": "gbc", "crc": ["F60A376E"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9"}]},
 {"game": "Monster Truck", "system": "gb", "crc": ["ABF9B517"], "english": "native", "patches": []},
 {"game": "Mr. Go no Baken Tekichuu Jutsu", "system": "gb", "crc": ["EADAF1E7"], "english": "none", "patches": []},
 {"game": "Muteki Ou Tri-Zenon", "system": "gbc", "crc": ["0BAB7A61"], "english": "none", "patches": []},
