@@ -137,7 +137,7 @@
 {"game": "Dino Breeder 4", "system": "gbc", "crc": ["B0106777"], "english": "none", "patches": []},
 {"game": "Dirty Racing", "system": "gb", "crc": ["43AF45B1"], "english": "none", "patches": []},
 {"game": "Dodge Boy", "system": "gb", "crc": ["F58DC358"], "english": "none", "patches": []},
-{"game": "Dokapon! - Millennium Quest", "system": "gbc", "crc": ["4FE9E966"], "english": "none", "patches": []},
+{"game": "Dokapon! - Millennium Quest", "system": "gbc", "crc": ["4FE9E966"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9"}]},
 {"game": "Doki x Doki Sasete!!", "system": "gbc", "crc": ["19A73F60"], "english": "none", "patches": []},
 {"game": "Dokidoki Densetsu - Mahoujin Guruguru", "system": "gbc", "crc": ["83E47A1A"], "english": "patch", "patches": [{"by": "4l3j4ndr0", "version": "1.0", "status": "complete", "url": "https://cdromance.com/translations/dokidoki-densetsu-mahoujin-guruguru-english-translation"}]},
 {"game": "Donkey Kong GB - Dinky Kong & Dixie Kong", "system": "gbc", "crc": ["28D7E8D3"], "english": "patch", "patches": [{"by": "Blaziken257", "version": "1.2", "status": "complete", "url": "https://www.romhacking.net/translations/1757/"}]},
