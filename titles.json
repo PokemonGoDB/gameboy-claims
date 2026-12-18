@@ -713,7 +713,7 @@
 {"game": "SD Sengokuden 2 - Tenka Touitsu Hen", "system": "gb", "crc": ["5B7C6FAA"], "english": "none", "patches": []},
 {"game": "SD Sengokuden 3 - Chijou Saikyou Hen", "system": "gb", "crc": ["7C61426C"], "english": "none", "patches": []},
 {"game": "Sei Hai Densetsu", "system": "gbc", "crc": ["8804F856"], "english": "none", "patches": []},
-{"game": "Seisenshi - Saint Paradise - Saikyou no Senshitachi", "system": "gb", "crc": ["D6FE3C56"], "english": "none", "patches": []},
+{"game": "Seisenshi - Saint Paradise - Saikyou no Senshitachi", "system": "gb", "crc": ["D6FE3C56"], "english": "patch", "patches": [{"by": "Tr3ss-26", "version": "1.1", "status": "complete", "url": "https://github.com/Tr3ss-26/saint-paradise-gb-english"}]},
 {"game": "Seme COM Dungeon - Drururuaga", "system": "gbc", "crc": ["0B1B928C"], "english": "none", "patches": []},
 {"game": "Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori", "system": "gbc", "crc": ["23FA5F53"], "english": "none", "patches": []},
 {"game": "Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen", "system": "gbc", "crc": ["EF10272E"], "english": "none", "patches": []},
