@@ -40,6 +40,36 @@
       "since": "2026-12-17",
       "updated": "2026-12-17",
       "note": ""
+    },
+    {
+      "game": "Hunter x Hunter - Kindan no Hihou",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-18",
+      "updated": "2026-12-18",
+      "note": ""
+    },
+    {
+      "game": "Dokapon! - Millennium Quest",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-18",
+      "updated": "2026-12-18",
+      "note": ""
+    },
+    {
+      "game": "Game Boy Wars Turbo - Famitsu Version",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-18",
+      "updated": "2026-12-18",
+      "note": ""
     }
   ]
 }
