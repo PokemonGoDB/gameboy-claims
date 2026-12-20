@@ -188,7 +188,7 @@
 {"game": "Flappy Special", "system": "gb", "crc": ["3B6CDDA4"], "english": "native", "patches": []},
 {"game": "Fleet Commander VS.", "system": "gb", "crc": ["71BF3256"], "english": "none", "patches": []},
 {"game": "Frisky Tom", "system": "gb", "crc": ["0BEF84A1"], "english": "none", "patches": []},
-{"game": "From TV Animation One Piece - Maboroshi no Grand Line Boukenki!", "system": "gbc", "crc": ["A7317BB8"], "english": "none", "patches": []},
+{"game": "From TV Animation One Piece - Maboroshi no Grand Line Boukenki!", "system": "gbc", "crc": ["A7317BB8"], "english": "patch", "patches": [{"by": "GomuGomuNoMeow", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/8430/"}]},
 {"game": "From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou!", "system": "gbc", "crc": ["A4DDE805", "C693AA37"], "english": "patch", "patches": [{"by": "Star Trinket", "version": "9", "status": "complete", "url": "https://retrogametalk.com/repo/gameboy-color-roms/from-tv-animation-one-piece-yume-no-luffy-kaizokudan-tanjou-english-patched/"}]},
 {"game": "From TV Animation Slam Dunk - Gakeppuchi no Kesshou League", "system": "gb", "crc": ["AE478A6F"], "english": "none", "patches": []},
 {"game": "From TV Animation Slam Dunk 2 - Zenkoku e no Tip Off", "system": "gb", "crc": ["CB35900A"], "english": "none", "patches": []},
