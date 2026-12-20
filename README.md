@@ -16,15 +16,14 @@ there within ten minutes.
 | **3-pun Yosou - Umaban Club** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-20 | 2026-12-20 | none |  |
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
 | **Dungeon Savior** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-19 | 2026-12-19 | none | English translation in progress (agy/dungeon-savior) |
-| **Frisky Tom** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | paused | 2026-12-20 | 2026-12-20 | none |  |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
 | **Power Pro Kun Pocket** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-19 | 2026-12-19 | none |  |
 | **Super Chinese Land 1-2-3'** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-19 | 2026-12-20 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-8 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+7 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 621 have no English patch, 29 only an unfinished one, 180 a complete English patch, and 38 are already in English.
+Of the 868 games on the list: 620 have no English patch, 29 only an unfinished one, 180 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
