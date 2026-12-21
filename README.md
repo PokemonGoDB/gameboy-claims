@@ -45,7 +45,7 @@ there within ten minutes.
 | **Robot Poncots - Moon Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Robot Poncots - Star Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Shinseiki Evangelion - Mahjong Hokan Keikaku** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
-| **Super Chinese Land 1-2-3'** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-19 | 2026-12-20 | none |  |
+| **Super Chinese Land 1-2-3'** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-19 | 2026-12-21 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
 34 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
