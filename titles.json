@@ -573,7 +573,7 @@
 {"game": "Oni V - Oni wo Tsugumono", "system": "gb", "crc": ["AF030940"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.2", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9"}]},
 {"game": "Onigashima Pachinkoten", "system": "gb", "crc": ["F54EC8EB"], "english": "none", "patches": []},
 {"game": "Othello Millennium", "system": "gbc", "crc": ["C7800576"], "english": "partial", "patches": [{"by": "Dark Tetsuya", "version": "001", "status": "partial", "url": "https://www.romhacking.net/"}]},
-{"game": "Othello World", "system": "gb", "crc": ["64D13A6D"], "english": "none", "patches": []},
+{"game": "Othello World", "system": "gb", "crc": ["64D13A6D"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0"}]},
 {"game": "Otogibanashi Taisen", "system": "gb", "crc": ["98500521"], "english": "none", "patches": []},
 {"game": "Ou Dorobou Jing - Angel Version", "system": "gbc", "crc": ["D47C0DCF"], "english": "none", "patches": []},
 {"game": "Ou Dorobou Jing - Devil Version", "system": "gbc", "crc": ["2A39A874"], "english": "none", "patches": []},
