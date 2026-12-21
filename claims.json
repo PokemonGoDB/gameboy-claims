@@ -122,6 +122,16 @@
       "note": "0.9.5 beta released, working toward 1.0"
     },
     {
+      "game": "Monster Race",
+      "system": "Game Boy",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-21",
+      "updated": "2026-12-21",
+      "note": ""
+    },
+    {
       "game": "Othello World",
       "system": "Game Boy",
       "who": "PokemonGoDB",
