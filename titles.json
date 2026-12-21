@@ -512,7 +512,7 @@
 {"game": "Monster Maker - Barcode Saga", "system": "gb", "crc": ["56BA6A71"], "english": "none", "patches": []},
 {"game": "Monster Maker 2 - Uru no Hiken", "system": "gb", "crc": ["66E708FC"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9"}]},
 {"game": "Monster Race", "system": "gb", "crc": ["C191BD66"], "english": "none", "patches": []},
-{"game": "Monster Race 2", "system": "gbc", "crc": ["B985F0D8"], "english": "none", "patches": []},
+{"game": "Monster Race 2", "system": "gbc", "crc": ["B985F0D8"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterRace2GBC_0.9"}]},
 {"game": "Monster Race Okawari", "system": "gb", "crc": ["BD3039E5"], "english": "none", "patches": []},
 {"game": "Monster Traveler", "system": "gbc", "crc": ["F60A376E"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9"}]},
 {"game": "Monster Truck", "system": "gb", "crc": ["ABF9B517"], "english": "native", "patches": []},
