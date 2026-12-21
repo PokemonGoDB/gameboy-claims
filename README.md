@@ -20,11 +20,10 @@ there within ten minutes.
 | **Power Pro Kun Pocket** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-19 | 2026-12-19 | none |  |
 | **Super Chinese Land 1-2-3'** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-19 | 2026-12-20 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
-| **Trump Boy** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-20 | 2026-12-20 | none |  |
 
-8 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+7 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 619 have no English patch, 29 only an unfinished one, 181 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 618 have no English patch, 29 only an unfinished one, 182 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
