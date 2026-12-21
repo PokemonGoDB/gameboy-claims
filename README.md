@@ -13,7 +13,7 @@ there within ten minutes.
 <!-- board:start -->
 | Game | System | Who | Language | Status | Since | Last update | English patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **3-pun Yosou - Umaban Club** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-20 | 2026-12-20 | none |  |
+| **3-pun Yosou - Umaban Club** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-20 | 2026-12-21 | none |  |
 | **Aretha II** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Aretha III** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
