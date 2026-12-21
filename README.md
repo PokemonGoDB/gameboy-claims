@@ -31,6 +31,7 @@ there within ten minutes.
 | **Medarot 2 - Parts Collection** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Medarot 3 - Parts Collection - Z kara no Chousenjou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Medarot 5 - Susutake Mura no Tenkousei - Kabuto** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
+| **Medarot 5 - Susutake Mura no Tenkousei - Kuwagata** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
 | **Mogura de Pon!** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none | Translation in progress |
 | **Monster Race** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
@@ -47,7 +48,7 @@ there within ten minutes.
 | **Super Chinese Land 1-2-3'** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-19 | 2026-12-20 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-33 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+34 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 618 have no English patch, 29 only an unfinished one, 182 a complete English patch, and 39 are already in English.
 <!-- board:end -->
