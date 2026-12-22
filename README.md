@@ -18,7 +18,6 @@ there within ten minutes.
 | **Dragon Slayer Gaiden - Nemuri no Oukan** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Gaiamaster Duel - Card Attackers** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Game Boy Wars 2** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | [TransBRC v1.02 (unfinished)](https://www.romhacking.net/translations/23/) |  |
-| **Game Boy Wars 3** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | [aka translations v0.10 (unfinished)](https://www.romhacking.net/translations/940/), [Master Knight DH v0.55 (unfinished)](https://www.romhacking.net/translations/1513/) |  |
 | **Game Boy Wars Turbo** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | [TransBRC v0.91 (unfinished)](https://www.romhacking.net/translations/24/) |  |
 | **GB Harobots** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Jinsei Game Densetsu** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
@@ -38,9 +37,9 @@ there within ten minutes.
 | **Super Chinese Land 1-2-3'** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-19 | 2026-12-21 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-24 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+23 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 608 have no English patch, 29 only an unfinished one, 192 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 608 have no English patch, 28 only an unfinished one, 193 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
