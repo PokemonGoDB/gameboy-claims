@@ -44,7 +44,6 @@ there within ten minutes.
 | **Pocket Stadium** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Puyo Puyo** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Renju Club - Gomoku Narabe** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
-| **Robot Poncots - Comic Bom Bom Special Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **SD Lupin Sansei - Kinko Yaburi Daisakusen** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Shutokou Racing, The** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Shuyaku Sentai Irem Fighter** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
@@ -54,9 +53,9 @@ there within ten minutes.
 | **Trump Boy II** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Trump Collection GB** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 
-40 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+39 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 573 have no English patch, 26 only an unfinished one, 230 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 572 have no English patch, 26 only an unfinished one, 231 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
