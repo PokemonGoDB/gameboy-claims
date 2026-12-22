@@ -15,7 +15,7 @@
 {"game": "Amida", "system": "gb", "crc": ["60128AA8"], "english": "native", "patches": []},
 {"game": "Animal Breeder", "system": "gb", "crc": ["C2EEC22F"], "english": "none", "patches": []},
 {"game": "Animal Breeder 2", "system": "gb", "crc": ["8D573F37"], "english": "none", "patches": []},
-{"game": "Animal Breeder 3", "system": "gbc", "crc": ["C62A4C30"], "english": "none", "patches": []},
+{"game": "Animal Breeder 3", "system": "gbc", "crc": ["C62A4C30"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder3GBC_0.9"}]},
 {"game": "Animal Breeder 4", "system": "gbc", "crc": ["83D838C3"], "english": "none", "patches": []},
 {"game": "Animastar GB", "system": "gbc", "crc": ["B14920F0"], "english": "none", "patches": []},
 {"game": "Another Bible", "system": "gb", "crc": ["4A486435"], "english": "patch", "patches": [{"by": "Aeon Genesis", "version": "1.01", "status": "complete", "url": "https://www.romhacking.net/translations/530/"}]},
