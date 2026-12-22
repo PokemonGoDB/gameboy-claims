@@ -760,7 +760,7 @@
 {"game": "Super Bombliss DX", "system": "gbc", "crc": ["34C8A4A5"], "english": "native", "patches": []},
 {"game": "Super Chinese Fighter EX", "system": "gbc", "crc": ["DCDAA333"], "english": "patch", "patches": [{"by": "Some Good Shit Translations", "version": "0.99", "status": "complete", "url": "https://retrogametalk.com/repo/gameboy-color-roms/super-chinese-fighter-ex-japan/"}]},
 {"game": "Super Chinese Fighter GB", "system": "gb", "crc": ["B526A116"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0"}]},
-{"game": "Super Chinese Land 1-2-3'", "system": "gb", "crc": ["7D1D8FDC"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0"}]},
+{"game": "Super Chinese Land 1-2-3'", "system": "gb", "crc": ["7D1D8FDC"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.1"}]},
 {"game": "Super Chinese Land 3", "system": "gb", "crc": ["E01CAF0B"], "english": "none", "patches": []},
 {"game": "Super Doll Licca-chan - Kisekae Daisakusen", "system": "gbc", "crc": ["DF50473F"], "english": "none", "patches": []},
 {"game": "Super Gals! Kotobuki Ran", "system": "gbc", "crc": ["90379C16"], "english": "none", "patches": []},
