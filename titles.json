@@ -110,7 +110,7 @@
 {"game": "Cult Jump", "system": "gb", "crc": ["943059BA"], "english": "none", "patches": []},
 {"game": "Cult Master - Ultraman ni Miserarete", "system": "gb", "crc": ["C3EB82EF"], "english": "none", "patches": []},
 {"game": "Cyborg Kuro-chan - Devil Fukkatsu", "system": "gbc", "crc": ["392D630F"], "english": "none", "patches": []},
-{"game": "Cyborg Kuro-chan 2 - White Woods no Gyakushuu", "system": "gbc", "crc": ["E86BF12E"], "english": "none", "patches": []},
+{"game": "Cyborg Kuro-chan 2 - White Woods no Gyakushuu", "system": "gbc", "crc": ["E86BF12E"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9"}]},
 {"game": "Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de!", "system": "gbc", "crc": ["F41BB392"], "english": "none", "patches": []},
 {"game": "Dai-2-ji Super Robot Taisen G", "system": "gb", "crc": ["DF8B2B20"], "english": "none", "patches": []},
 {"game": "Daikaijuu Monogatari - Poyon no Dungeon Room", "system": "gbc", "crc": ["2F368DA6"], "english": "none", "patches": []},
