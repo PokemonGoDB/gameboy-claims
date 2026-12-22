@@ -806,7 +806,7 @@
 {"game": "Tottoko Hamutarou - Tomodachi Daisakusen Dechu", "system": "gbc", "crc": ["19EB4516", "D549E074"], "english": "none", "patches": []},
 {"game": "Trade & Battle Card Hero", "system": "gbc", "crc": ["B18CBA2A", "D98A877D"], "english": "patch", "patches": [{"by": "GrouchoGlasses42", "version": "0.9", "status": "complete", "url": "https://github.com/GrouchoGlasses42/card-hero-gbc/releases/tag/v0.9"}], "note": "All single-player text is in English. Use Game Boy Color mode and the Japanese ROM with CRC32 B18CBA2A. Version 0.9 omits link battles and trades.", "note_ja": "1人プレイのテキストはすべて英語です。日本版ROM（CRC32 B18CBA2A）にパッチを当て、ゲームボーイカラーモードで起動してください。v0.9では通信対戦とカード交換はできません。"},
 {"game": "Trump Boy", "system": "gb", "crc": ["FD16AC45"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0-rc1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1"}]},
-{"game": "Trump Boy II", "system": "gb", "crc": ["39157849"], "english": "none", "patches": []},
+{"game": "Trump Boy II", "system": "gb", "crc": ["39157849"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/trump-boy-2/"}]},
 {"game": "Trump Collection GB", "system": "gb", "crc": ["8341BE0F"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0"}]},
 {"game": "Tsumego Series 1 - Fujisawa Hideyuki Meiyo Kisei", "system": "gb", "crc": ["CEEE6A61"], "english": "none", "patches": []},
 {"game": "Tsumeshougi - Hyakuban Shoubu", "system": "gb", "crc": ["43E2A5C0"], "english": "none", "patches": []},
