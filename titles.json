@@ -540,7 +540,7 @@
 {"game": "Navyblue 98", "system": "gb", "crc": ["2CBE5381"], "english": "none", "patches": []},
 {"game": "Nectaris GB", "system": "gb", "crc": ["20BFD7EF"], "english": "patch", "patches": [{"by": "TransBRC", "version": "1.11", "status": "complete", "url": "https://www.romhacking.net/translations/34/"}]},
 {"game": "Nekketsu Koukou Dodgeball-bu - Kyouteki! Dodge Soldier no Maki", "system": "gb", "crc": ["7EAF671A"], "english": "none", "patches": []},
-{"game": "Nekketsu! Beach Volley Da yo Kunio-kun", "system": "gb", "crc": ["ABFB84DF"], "english": "none", "patches": []},
+{"game": "Nekketsu! Beach Volley Da yo Kunio-kun", "system": "gb", "crc": ["ABFB84DF"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0"}]},
 {"game": "Nekojara Monogatari", "system": "gb", "crc": ["3D6D309B"], "english": "patch", "patches": [{"by": "Asbestoast", "version": "1.0", "status": "complete", "url": "https://github.com/Asbestoast/NjmgTool"}]},
 {"game": "Net de Get - Minigame @ 100", "system": "gbc", "crc": ["6E33D509"], "english": "none", "patches": []},
 {"game": "Nettou Garou Densetsu 2 - Aratanaru Tatakai", "system": "gb", "crc": ["AA98687F"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1"}]},
