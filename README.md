@@ -24,9 +24,11 @@ there within ten minutes.
 | **Power Pro Kun Pocket 2** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-22 | none |  |
 | **Robot Poncots - Moon Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **SD Hiryuu no Ken EX** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
+| **Shin Megami Tensei Devil Children - Aka no Sho** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
+| **Shin Megami Tensei Devil Children - Shiro no Sho** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-12 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+14 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 598 have no English patch, 26 only an unfinished one, 205 a complete English patch, and 39 are already in English.
 <!-- board:end -->
