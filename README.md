@@ -33,15 +33,16 @@ there within ten minutes.
 | **Pocket Golf** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Pocket Stadium** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Puyo Puyo** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
+| **SD Gundam Gaiden - Lacroan' Heroes** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Shutokou Racing, The** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Soldam** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
-| **Trump Boy II** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
+| **Uno 2 - Small World** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Uno - Small World** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 
-25 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+26 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 560 have no English patch, 23 only an unfinished one, 246 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 559 have no English patch, 23 only an unfinished one, 247 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
