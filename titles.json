@@ -128,7 +128,7 @@
 {"game": "Data-Navi Pro Yakyuu", "system": "gbc", "crc": ["C958AD75"], "english": "none", "patches": []},
 {"game": "Data-Navi Pro Yakyuu 2", "system": "gbc", "crc": ["96071AD0"], "english": "none", "patches": []},
 {"game": "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite", "system": "gbc", "crc": ["0FD34427"], "english": "none", "patches": []},
-{"game": "Dejiko no Mahjong Party", "system": "gbc", "crc": ["C5501FCE"], "english": "none", "patches": []},
+{"game": "Dejiko no Mahjong Party", "system": "gbc", "crc": ["C5501FCE"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/dejiko-mahjong/"}]},
 {"game": "Densha de Go!", "system": "gbc", "crc": ["14375072"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.0"}]},
 {"game": "Densha de Go! 2", "system": "gbc", "crc": ["B72603FC"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.0"}]},
 {"game": "Dino Breeder", "system": "gb", "crc": ["3F0AAFEC", "5B289AB4"], "english": "none", "patches": []},
