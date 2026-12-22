@@ -615,7 +615,7 @@
 {"game": "Pocket Billiards - Funk the 9 Ball", "system": "gbc", "crc": ["3B46E7C9"], "english": "patch", "patches": [{"by": "PR Translations", "version": "1.00", "status": "complete", "url": "https://www.romhacking.net/translations/857/"}]},
 {"game": "Pocket Color Billiards", "system": "gbc", "crc": ["911007E1"], "english": "none", "patches": []},
 {"game": "Pocket Color Mahjong", "system": "gbc", "crc": ["08DC0AF4"], "english": "none", "patches": []},
-{"game": "Pocket Color Trump", "system": "gbc", "crc": ["C73EB10E"], "english": "none", "patches": []},
+{"game": "Pocket Color Trump", "system": "gbc", "crc": ["C73EB10E"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0"}]},
 {"game": "Pocket Cooking", "system": "gbc", "crc": ["F5AB554D"], "english": "none", "patches": []},
 {"game": "Pocket Densha", "system": "gb", "crc": ["845BB677"], "english": "none", "patches": []},
 {"game": "Pocket Densha 2", "system": "gbc", "crc": ["4D26E880"], "english": "none", "patches": []},
