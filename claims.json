@@ -260,6 +260,16 @@
       "since": "2026-12-22",
       "updated": "2026-12-22",
       "note": ""
+    },
+    {
+      "game": "Trump Collection GB",
+      "system": "Game Boy",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-22",
+      "updated": "2026-12-22",
+      "note": ""
     }
   ]
 }
