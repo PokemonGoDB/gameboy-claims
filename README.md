@@ -18,7 +18,6 @@ there within ten minutes.
 | **Gaiamaster Duel - Card Attackers** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **GB Harobots** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Jinsei Game Densetsu** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
-| **Kidou Senkan Nadesico - Ruri Ruri Mahjong** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none | Translation in progress |
 | **Medarot 3 - Parts Collection - Z kara no Chousenjou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Medarot 5 - Susutake Mura no Tenkousei - Kabuto** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Medarot 5 - Susutake Mura no Tenkousei - Kuwagata** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
@@ -33,9 +32,9 @@ there within ten minutes.
 | **Super Chinese Land 1-2-3'** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-19 | 2026-12-21 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-19 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+18 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 606 have no English patch, 26 only an unfinished one, 197 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 605 have no English patch, 26 only an unfinished one, 198 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
