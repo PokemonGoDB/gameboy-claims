@@ -741,7 +741,7 @@
 {"game": "Shuyaku Sentai Irem Fighter", "system": "gb", "crc": ["ECD61F03"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/irem-fighter-v1.0"}]},
 {"game": "Snobow Champion", "system": "gbc", "crc": ["846FEA2B"], "english": "patch", "patches": [{"by": "Diogo Ribeiro, leina", "version": "", "status": "complete", "url": "https://romhack.ing/database/content/entry/rdNv5JQBNs8FWu0CtXg8/snowboard-champion-english-translation"}]},
 {"game": "Snoopy no Hajimete no Otsukai", "system": "gb", "crc": ["8900A7C0"], "english": "patch", "patches": [{"by": "Zynk Oxhyde", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/2643/"}]},
-{"game": "Soldam", "system": "gb", "crc": ["7C5AEC86"], "english": "none", "patches": []},
+{"game": "Soldam", "system": "gb", "crc": ["7C5AEC86"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soldam-v1.0"}]},
 {"game": "Soreike! Anpanman - 5-tsu no Tou no Ousama", "system": "gbc", "crc": ["C9A25B0C"], "english": "none", "patches": []},
 {"game": "Soreike! Anpanman - Fushigina Nikoniko Album", "system": "gbc", "crc": ["A80EEEAD"], "english": "none", "patches": []},
 {"game": "Soukoban Densetsu - Hikari to Yami no Kuni", "system": "gbc", "crc": ["081D7FCB"], "english": "none", "patches": []},
