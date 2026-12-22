@@ -465,7 +465,7 @@
 {"game": "Medarot - Parts Collection 2", "system": "gb", "crc": ["89F94482"], "english": "none", "patches": []},
 {"game": "Medarot 2 - Kabuto Version", "system": "gbc", "crc": ["BF6BD446"], "english": "none", "patches": []},
 {"game": "Medarot 2 - Kuwagata Version", "system": "gbc", "crc": ["5B8FFD37"], "english": "partial", "patches": [{"by": "Medarotter26", "version": "beta", "status": "partial", "url": "https://github.com/Medarotter26/Medarot-2-ENG-Patch"}]},
-{"game": "Medarot 2 - Parts Collection", "system": "gbc", "crc": ["159673DB"], "english": "none", "patches": []},
+{"game": "Medarot 2 - Parts Collection", "system": "gbc", "crc": ["159673DB"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9"}]},
 {"game": "Medarot 3 - Kabuto Version", "system": "gbc", "crc": ["E655632C"], "english": "partial", "patches": [{"by": "Medabots team", "version": "nightly", "status": "partial", "url": "https://github.com/Medabots/medarot3/releases"}]},
 {"game": "Medarot 3 - Kuwagata Version", "system": "gbc", "crc": ["BC617834"], "english": "partial", "patches": [{"by": "Medabots team", "version": "nightly", "status": "partial", "url": "https://github.com/Medabots/medarot3/releases"}]},
 {"game": "Medarot 3 - Parts Collection - Z kara no Chousenjou", "system": "gbc", "crc": ["EE2D977F"], "english": "none", "patches": []},
