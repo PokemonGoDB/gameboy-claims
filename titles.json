@@ -728,7 +728,7 @@
 {"game": "Shin SD Gundam Gaiden - Knight Gundam Monogatari", "system": "gb", "crc": ["E5A78B9B"], "english": "patch", "patches": [{"by": "mr_sausage", "version": "1.0", "status": "complete", "url": "https://romhackplaza.org/translations/shin-sd-gundam-gaiden-knight-gundam-monogatari-english-translation-game-boy"}]},
 {"game": "Shinri Game 2, The - Oosaka Hen", "system": "gb", "crc": ["47095204"], "english": "none", "patches": []},
 {"game": "Shinri Game, The", "system": "gb", "crc": ["FB2FE362"], "english": "none", "patches": []},
-{"game": "Shinseiki Evangelion - Mahjong Hokan Keikaku", "system": "gbc", "crc": ["5337FF55"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0"}]},
+{"game": "Shinseiki Evangelion - Mahjong Hokan Keikaku", "system": "gbc", "crc": ["5337FF55"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1"}]},
 {"game": "Shinseiki GPX - Cyber Formula", "system": "gb", "crc": ["72B42EA7"], "english": "none", "patches": []},
 {"game": "Shippuu! Iron Leaguer", "system": "gb", "crc": ["8E3C7E15"], "english": "none", "patches": []},
 {"game": "Shisenshou - Match-Mania", "system": "gb", "crc": ["0CDD8B04"], "english": "native", "patches": []},
