@@ -13,7 +13,6 @@ there within ten minutes.
 <!-- board:start -->
 | Game | System | Who | Language | Status | Since | Last update | English patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Animal Breeder 3** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder3GBC_0.9) |  |
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
 | **Columns GB - Tezuka Osamu Characters** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Cross Hunter - Monster Hunter Version** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | none |  |
@@ -42,7 +41,7 @@ there within ten minutes.
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 | **Trump Boy II** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 
-28 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+27 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 561 have no English patch, 25 only an unfinished one, 243 a complete English patch, and 39 are already in English.
 <!-- board:end -->
