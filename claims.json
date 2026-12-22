@@ -2,16 +2,6 @@
   "schema": 1,
   "claims": [
     {
-      "game": "Animal Breeder 3",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-22",
-      "updated": "2026-12-22",
-      "note": ""
-    },
-    {
       "game": "Bikkuriman 2000 - Charging Card GB",
       "system": "Game Boy Color",
       "who": "AdamIssa1995",
