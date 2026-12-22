@@ -684,7 +684,7 @@
 {"game": "Roadster", "system": "gb", "crc": ["04453E78"], "english": "native", "patches": []},
 {"game": "Robot Poncots - Comic Bom Bom Special Version", "system": "gbc", "crc": ["4AA209CD"], "english": "none", "patches": []},
 {"game": "Robot Poncots - Moon Version", "system": "gbc", "crc": ["87A29030"], "english": "none", "patches": []},
-{"game": "Robot Poncots - Star Version", "system": "gbc", "crc": ["B28F32AC"], "english": "none", "patches": []},
+{"game": "Robot Poncots - Star Version", "system": "gbc", "crc": ["B28F32AC"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0"}]},
 {"game": "Robot Ponkots - Sun Version - Comic Bom Bom Special Version", "system": "gb", "crc": ["857B4019"], "english": "none", "patches": []},
 {"game": "Rock'n! Monster!!", "system": "gb", "crc": ["630299C1"], "english": "none", "patches": []},
 {"game": "Rokumon Tengai Mon-Colle-Knight GB", "system": "gbc", "crc": ["E48ADF8D"], "english": "none", "patches": []},
