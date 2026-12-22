@@ -391,7 +391,7 @@
 {"game": "Kenyuu Densetsu Yaiba", "system": "gb", "crc": ["CC19768E"], "english": "none", "patches": []},
 {"game": "Kettou Transformers Beast Wars - Beast Senshi Saikyou Ketteisen", "system": "gbc", "crc": ["72895639"], "english": "patch", "patches": [{"by": "blackhowling2020", "version": "machine translation", "status": "complete", "url": "https://github.com/blackhowling2020/kettou-beast-wars-gbc-english"}, {"by": "Six Feet Under", "version": "0.1", "status": "partial", "url": "https://retrogametalk.com/repo/gameboy-color-roms/ketto-transformers-beast-wars-beast-senshi-saikyo-ketteisen-jpn/"}]},
 {"game": "Kidou Keisatsu Patlabor - Nerawareta Machi 1990", "system": "gb", "crc": ["C7F7F0AC"], "english": "patch", "patches": [{"by": "JamesClark1989", "version": "1.0", "status": "complete", "url": "https://github.com/JamesClark1989/game_translations/tree/main/patlabor-gb"}]},
-{"game": "Kidou Senkan Nadesico - Ruri Ruri Mahjong", "system": "gbc", "crc": ["6427CD7A"], "english": "none", "patches": []},
+{"game": "Kidou Senkan Nadesico - Ruri Ruri Mahjong", "system": "gbc", "crc": ["6427CD7A"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.0"}]},
 {"game": "Kikansha Thomas - Sodor-tou no Nakama-tachi", "system": "gbc", "crc": ["223BB19C"], "english": "patch", "patches": [{"by": "zbesst", "version": "", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "Kikou Keisatsu Metal Jack", "system": "gb", "crc": ["F3CC5E62"], "english": "none", "patches": []},
 {"game": "Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou", "system": "gbc", "crc": ["DE52FFDC"], "english": "none", "patches": []},
