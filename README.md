@@ -23,7 +23,6 @@ there within ten minutes.
 | **GB Harobots** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Jinsei Game Densetsu** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Kidou Senkan Nadesico - Ruri Ruri Mahjong** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none | Translation in progress |
-| **Medarot 2 - Parts Collection** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-21 | 2026-12-21 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9) |  |
 | **Medarot 3 - Parts Collection - Z kara no Chousenjou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Medarot 5 - Susutake Mura no Tenkousei - Kabuto** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 | **Medarot 5 - Susutake Mura no Tenkousei - Kuwagata** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-21 | 2026-12-21 | none |  |
@@ -40,7 +39,7 @@ there within ten minutes.
 | **Super Chinese Land 1-2-3'** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-19 | 2026-12-21 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-26 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+25 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 609 have no English patch, 29 only an unfinished one, 191 a complete English patch, and 39 are already in English.
 <!-- board:end -->
