@@ -48,11 +48,10 @@ there within ten minutes.
 | **Tekkyu Fight! - The Great Battle Gaiden** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 | **Trump Boy II** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
-| **Trump Collection GB** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 
-36 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+35 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 568 have no English patch, 26 only an unfinished one, 235 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 567 have no English patch, 26 only an unfinished one, 236 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
