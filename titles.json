@@ -379,7 +379,7 @@
 {"game": "Karamuchou wa Oosawagi! - Okawari!", "system": "gbc", "crc": ["6C568E06"], "english": "none", "patches": []},
 {"game": "Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi", "system": "gbc", "crc": ["DD948071"], "english": "none", "patches": []},
 {"game": "Kaseki Sousei Reborn", "system": "gb", "crc": ["42E8BA89", "7C94197C"], "english": "none", "patches": []},
-{"game": "Kaseki Sousei Reborn II - Monster Digger", "system": "gbc", "crc": ["BF80C897"], "english": "none", "patches": []},
+{"game": "Kaseki Sousei Reborn II - Monster Digger", "system": "gbc", "crc": ["BF80C897"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9"}]},
 {"game": "Katou Hifumi Kudan - Shougi Kyoushitsu", "system": "gbc", "crc": ["A262269F"], "english": "none", "patches": []},
 {"game": "Kattobi Road", "system": "gb", "crc": ["EFBC23FC"], "english": "none", "patches": []},
 {"game": "Kawaii Pet Shop Monogatari", "system": "gbc", "crc": ["44767443"], "english": "partial", "patches": [{"by": "vulpes-vulpeos", "version": "0.3", "status": "partial", "url": "https://romhack.ing/database/content/entry/T91PBBhvS2yVf-lyHIlZVw/cute-pet-shop-story-english-translation"}]},
