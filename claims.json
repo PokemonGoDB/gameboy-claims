@@ -2,6 +2,16 @@
   "schema": 1,
   "claims": [
     {
+      "game": "Animal Breeder 3",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-22",
+      "updated": "2026-12-22",
+      "note": ""
+    },
+    {
       "game": "Battle Crusher",
       "system": "Game Boy",
       "who": "PokemonGoDB",
@@ -25,6 +35,46 @@
       "game": "Columns GB - Tezuka Osamu Characters",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-22",
+      "updated": "2026-12-22",
+      "note": ""
+    },
+    {
+      "game": "Cross Hunter - Monster Hunter Version",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-22",
+      "updated": "2026-12-22",
+      "note": ""
+    },
+    {
+      "game": "Cross Hunter - Treasure Hunter Version",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-22",
+      "updated": "2026-12-22",
+      "note": ""
+    },
+    {
+      "game": "Cross Hunter - X Hunter Version",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-22",
+      "updated": "2026-12-22",
+      "note": ""
+    },
+    {
+      "game": "Dino Breeder 3 - Gaia Fukkatsu",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
       "language": "English",
       "status": "working",
       "since": "2026-12-22",
@@ -75,16 +125,6 @@
       "game": "Hello Kitty no Beads Factory",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-22",
-      "updated": "2026-12-22",
-      "note": ""
-    },
-    {
-      "game": "Juukou Senki Bullet Battlers",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
       "language": "English",
       "status": "working",
       "since": "2026-12-22",
