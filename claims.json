@@ -2,16 +2,6 @@
   "schema": 1,
   "claims": [
     {
-      "game": "3-pun Yosou - Umaban Club",
-      "system": "Game Boy",
-      "who": "PokemonGoDB",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-20",
-      "updated": "2026-12-21",
-      "note": ""
-    },
-    {
       "game": "Bikkuriman 2000 - Charging Card GB",
       "system": "Game Boy Color",
       "who": "AdamIssa1995",
