@@ -354,7 +354,7 @@
 {"game": "Joryuu Janshi ni Chousen GB - Watashi-tachi ni Chousen Shitene!", "system": "gbc", "crc": ["9FA5CDB5"], "english": "none", "patches": []},
 {"game": "Jungle no Ouja Tar-chan", "system": "gb", "crc": ["96555E9A"], "english": "none", "patches": []},
 {"game": "Jungle Wars", "system": "gb", "crc": ["2AD46AC7"], "english": "patch", "patches": [{"by": "Bastien Gorissen", "version": "20250110", "status": "complete", "url": ""}]},
-{"game": "Juukou Senki Bullet Battlers", "system": "gbc", "crc": ["4039C187"], "english": "none", "patches": []},
+{"game": "Juukou Senki Bullet Battlers", "system": "gbc", "crc": ["4039C187"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9"}]},
 {"game": "K.O. - The Pro Boxing", "system": "gbc", "crc": ["69F08C89"], "english": "none", "patches": []},
 {"game": "Kachiuma Yosou Keiba Kizoku", "system": "gb", "crc": ["A57E1AC1"], "english": "none", "patches": []},
 {"game": "Kachiuma Yosou Keiba Kizoku EX '94", "system": "gb", "crc": ["D4319169"], "english": "none", "patches": []},
