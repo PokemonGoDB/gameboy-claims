@@ -150,6 +150,16 @@
       "since": "2026-12-15",
       "updated": "2026-12-15",
       "note": ""
+    },
+    {
+      "game": "Umi no Nushi Tsuri 2",
+      "system": "Game Boy",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-22",
+      "updated": "2026-12-22",
+      "note": ""
     }
   ]
 }
