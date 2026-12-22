@@ -30,7 +30,7 @@
 {"game": "Ayakashi no Shiro", "system": "gb", "crc": ["DA90F5FC"], "english": "patch", "patches": [{"by": "KingMike's Translations", "version": "1.0 Beta", "status": "complete", "url": "https://www.romhacking.net/translations/3154/"}, {"by": "KingMike's Translations v1.1 Beta", "version": "", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "Azarashi Sentai Inazuma - Dokidoki Daisakusen!", "system": "gbc", "crc": ["98F63BD4"], "english": "none", "patches": []},
 {"game": "B-Daman Bakugaiden - Victory e no Michi", "system": "gbc", "crc": ["DDCE76D6"], "english": "none", "patches": []},
-{"game": "B-Daman Bakugaiden V - Final Mega Tune", "system": "gbc", "crc": ["547A9A69"], "english": "none", "patches": []},
+{"game": "B-Daman Bakugaiden V - Final Mega Tune", "system": "gbc", "crc": ["547A9A69"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9"}]},
 {"game": "Bad Badtz-Maru Robo Battle", "system": "gbc", "crc": ["4DD29B09"], "english": "none", "patches": []},
 {"game": "Bakenou TV '94", "system": "gb", "crc": ["D1C3F371"], "english": "none", "patches": []},
 {"game": "Bakenou V3", "system": "gb", "crc": ["4E2FFFE5"], "english": "none", "patches": []},
