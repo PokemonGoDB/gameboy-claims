@@ -15,9 +15,9 @@ there within ten minutes.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
-| **Cross Hunter - Monster Hunter Version** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | none |  |
-| **Cross Hunter - Treasure Hunter Version** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | none |  |
-| **Cross Hunter - X Hunter Version** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | none |  |
+| **Cross Hunter - Monster Hunter Version** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |  |
+| **Cross Hunter - Treasure Hunter Version** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |  |
+| **Cross Hunter - X Hunter Version** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |  |
 | **Family Jockey** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Genjin Cottsu** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Hello Kitty no Beads Factory** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
@@ -35,7 +35,7 @@ there within ten minutes.
 
 19 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 551 have no English patch, 23 only an unfinished one, 255 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 548 have no English patch, 23 only an unfinished one, 258 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
