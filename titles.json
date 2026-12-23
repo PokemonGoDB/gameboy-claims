@@ -179,7 +179,7 @@
 {"game": "DX Monopoly GB", "system": "gbc", "crc": ["3F1E076C"], "english": "none", "patches": []},
 {"game": "Elie no Atelier GB", "system": "gbc", "crc": ["7967320E"], "english": "patch", "patches": [{"by": "Mayday Translations", "version": "1.0", "status": "complete", "url": "https://retrogametalk.com/repo/gameboy-color-roms/elie-no-atelier-japan/"}]},
 {"game": "Fairy Kitty no Kaiun Jiten - Yousei no Kuni no Uranai Shugyou", "system": "gbc", "crc": ["B59A51C4", "C4D3628F"], "english": "none", "patches": []},
-{"game": "Family Jockey", "system": "gb", "crc": ["D6EF1450"], "english": "none", "patches": []},
+{"game": "Family Jockey", "system": "gb", "crc": ["D6EF1450"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/family-jockey-v1.0"}]},
 {"game": "Family Jockey 2 - Meiba no Kettou", "system": "gb", "crc": ["0325E729"], "english": "none", "patches": []},
 {"game": "Famista 2", "system": "gb", "crc": ["241A6E4C"], "english": "none", "patches": []},
 {"game": "Famista 3", "system": "gb", "crc": ["BDC4CCC3"], "english": "none", "patches": []},
