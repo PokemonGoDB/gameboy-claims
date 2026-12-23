@@ -1,0 +1,32 @@
+{
+  "20529018": {
+    "who": "PokemonGoDB",
+    "credits": [],
+    "sources": {
+      "PokemonGoDB/gameboy-english-patches": 1495372838
+    },
+    "claim_limit": 50
+  },
+  "62209399": {
+    "who": "mariovirgili",
+    "credits": [],
+    "sources": {
+      "mariovirgili/Gameboy-AI_Translation": 1500294009
+    }
+  },
+  "13531441": {
+    "who": "AdamIssa1995",
+    "credits": [],
+    "sources": {
+      "AdamIssa1995/bikkuriman-2000-english": 1495678228,
+      "AdamIssa1995/medarot-cardrobottle-kabuto-english": 1496144097
+    }
+  },
+  "344128205": {
+    "who": "GrouchoGlasses42",
+    "credits": [],
+    "sources": {
+      "GrouchoGlasses42/card-hero-gbc": 1433712330
+    }
+  }
+}

@@ -117,38 +117,41 @@ records a patch that does not translate the whole game yet.
 | `TAKEN` | 1 | Someone else is working on it. Do not start; ask them. |
 | `FREE, BUT ALREADY TRANSLATED` or `ALREADY IN ENGLISH` | 2 | Nobody is working on it, but it is already playable in English. |
 
-Reading works for anyone. Changing the list needs push access to this repository and a signed-in
-[`gh`](https://cli.github.com/) command, or a token in `GH_TOKEN`. The command takes your name from that
-account; `--who NAME` overrides it.
+## Contributor pilot
 
-**Where the GitHub API cannot be written to** (some cloud agent sessions and locked-down networks block it,
-while an ordinary `git push` still works), change the files in a clone of this repository and push:
+Reading is public. [Apply for access](https://github.com/PokemonGoDB/gameboy-claims/issues/new?template=access.yml)
+to manage your own projects. No repository write access is needed.
+Update your copy once with the download above or `git pull --ff-only` in a clean clone.
+Sign in with `gh auth login` or use a token with Issues read and write permission.
+
+Writes open **public GitHub issues**. Keep private details out of notes. The bot processes only the
+original body. Editing or reopening a request will not apply it again. The CLI prints a link and waits
+up to about two minutes. Check that link before retrying.
+A preview that would require review closes automatically. Submit without `--dry-run` to request review.
+Exit codes are 0 for accepted, 1 for taken,
+3 for review, 70 for errors or rejection and 75 for pending. Try a preview without publishing changes:
 
 ```bash
-git clone https://github.com/PokemonGoDB/gameboy-claims && cd gameboy-claims
-python3 claim.py --local --who your-github-name claim "Medarot 2 - Kabuto"
-git commit -am "your-github-name claims Medarot 2 - Kabuto Version" && git push
+python3 claim.py --dry-run claim "Medarot 2 - Kabuto Version"
 ```
 
-**No command line?** [Edit `claims.json` on GitHub](https://github.com/PokemonGoDB/gameboy-claims/edit/main/claims.json)
-and add a block like this one inside `"claims": [ ... ]` (blocks are separated by commas). The game must be
-spelled exactly as in [`titles.json`](titles.json):
+- Claim, refresh, pause and drop your own projects. Use plain text notes. Shared claims
+  (`--anyway`), links in notes and more than ten current claims by default need review.
+- For automatic English releases, hold the English claim or update your own existing credit.
+  Use an approved GitHub repository, a published release URL ending in `/releases/tag/v1.0`
+  and matching `--version 1.0`. Use `--by` only for registered credits. Partial releases
+  also remove your claim, so claim again if work continues.
+- For other sources or exceptions, a maintainer reviews the open issue. Without the CLI,
+  open a regular issue describing your project or correction.
 
-```json
-{
-  "game": "Medarot 2 - Kabuto Version",
-  "system": "Game Boy Color",
-  "who": "your-github-name",
-  "language": "English",
-  "status": "working",
-  "since": "2026-12-12",
-  "updated": "2026-12-12",
-  "note": ""
-}
-```
+### Maintainers
 
-To record a release by hand, find the game's line in `titles.json`, add
-`{"by": "your-name", "version": "1.0", "status": "complete", "url": "https://..."}` to its `patches`, and set
-`english` to `patch` (`partial` if the patch is unfinished).
+Verify the application author and repository ownership. Use `gh api users/LOGIN --jq .id`
+and `gh api repos/OWNER/REPO --jq .id` to obtain numeric IDs. Add the account to
+[contributors.json](contributors.json) with a stable `who`, unique alternative `credits`
+and exact release repository names mapped to IDs. Keep names unique ignoring case.
+The owner has a limit of 50 to accommodate existing projects. Remove the entry to disable automated requests. GitHub write access is separate. Source checks establish provenance, not file safety.
 
-If a file is broken after an edit, the Board run on the Actions tab fails and says which line is wrong.
+For exceptions, apply a reviewed correction manually or register a new source and have the
+contributor resubmit. Closing or editing the issue never authorizes a change. Check the
+board before retrying a failed run. A release and claim removal publish in one commit.
