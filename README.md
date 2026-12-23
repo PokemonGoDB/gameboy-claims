@@ -34,17 +34,15 @@ there within ten minutes.
 | **Ou Dorobou Jing - Angel Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Ou Dorobou Jing - Devil Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Seme COM Dungeon - Drururuaga** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
-| **Space-Net - Cosmo Blue** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
-| **Space-Net - Cosmo Red** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Sylvanian Families 2 - Irozuku Mori no Fantasy** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 | **Twin** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Zok Zok Heroes** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 
-28 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+26 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 521 have no English patch, 21 only an unfinished one, 287 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 519 have no English patch, 21 only an unfinished one, 289 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
