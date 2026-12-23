@@ -297,7 +297,7 @@
 {"game": "Hayaoshi Quiz - Ouza Ketteisen", "system": "gb", "crc": ["60727BF9"], "english": "none", "patches": []},
 {"game": "Heisei Tensai Bakabon", "system": "gb", "crc": ["AC044E9A"], "english": "none", "patches": []},
 {"game": "Hello Kitty - Pocket Camera", "system": "gb", "crc": ["257AD445"], "english": "none", "patches": [], "prototype": true, "japaneseTitle": "ハローキティ ポケットカメラ", "aka": ["Hello Kitty Game Boy Camera"]},
-{"game": "Hello Kitty no Beads Factory", "system": "gbc", "crc": ["12F74CD4"], "english": "none", "patches": []},
+{"game": "Hello Kitty no Beads Factory", "system": "gbc", "crc": ["12F74CD4"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0"}]},
 {"game": "Hello Kitty no Happy House", "system": "gbc", "crc": ["159FE5E7"], "english": "none", "patches": []},
 {"game": "Hello Kitty no Magical Museum", "system": "gbc", "crc": ["F6768930"], "english": "patch", "patches": [{"by": "Doki Doki Translations", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/26/"}]},
 {"game": "Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai", "system": "gbc", "crc": ["45F4159B"], "english": "none", "patches": []},
