@@ -22,7 +22,6 @@ there within ten minutes.
 | **Gem Gem** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Genjin Cottsu** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Hello Kitty no Beads Factory** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
-| **Kitchen Panic** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Luca no Puzzle de Daibouken!** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Medarot 4 - Kabuto Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | Cash Medal Chameleon v20250205 (unfinished) | Full retranslation of both versions, started 2026-12-22 (the Cash Medal Chameleon patch is unfinished) |
 | **Medarot 4 - Kuwagata Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | Cash Medal Chameleon v20250205 (unfinished) | Full retranslation of both versions, started 2026-12-22 (the Cash Medal Chameleon patch is unfinished) |
@@ -35,9 +34,9 @@ there within ten minutes.
 | **Uno 2 - Small World** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Uno - Small World** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 
-21 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+20 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 553 have no English patch, 23 only an unfinished one, 253 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 552 have no English patch, 23 only an unfinished one, 254 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
