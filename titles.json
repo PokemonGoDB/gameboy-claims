@@ -173,7 +173,7 @@
 {"game": "Druaga no Tou", "system": "gb", "crc": ["F924BDB1"], "english": "native", "patches": []},
 {"game": "DT - Lords of Genomes", "system": "gbc", "crc": ["42CEB854"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1"}]},
 {"game": "Dungeon Land", "system": "gb", "crc": ["11BE4B45"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.1", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9"}]},
-{"game": "Dungeon Savior", "system": "gbc", "crc": ["2BCB5F78"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0"}]},
+{"game": "Dungeon Savior", "system": "gbc", "crc": ["2BCB5F78"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0.1"}]},
 {"game": "DX Bakenou Z", "system": "gb", "crc": ["3EF2E823", "FADFD0F6"], "english": "none", "patches": []},
 {"game": "DX Jinsei Game", "system": "gbc", "crc": ["7E15B3DD"], "english": "none", "patches": []},
 {"game": "DX Monopoly GB", "system": "gbc", "crc": ["3F1E076C"], "english": "none", "patches": []},
