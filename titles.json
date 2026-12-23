@@ -813,7 +813,7 @@
 {"game": "Tsumeshougi - Kanki Godan", "system": "gb", "crc": ["D5434C94"], "english": "none", "patches": []},
 {"game": "Tsumeshougi - Mondai Teikyou Shougi Sekai", "system": "gb", "crc": ["6403AF06"], "english": "none", "patches": []},
 {"game": "Tsuri Sensei", "system": "gb", "crc": ["DC324100"], "english": "none", "patches": []},
-{"game": "Tsuri Sensei 2", "system": "gbc", "crc": ["1BE00A6E"], "english": "none", "patches": []},
+{"game": "Tsuri Sensei 2", "system": "gbc", "crc": ["1BE00A6E"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/tsuri-sensei-2/"}]},
 {"game": "Tsuriiko!!", "system": "gbc", "crc": ["6F2CBD1D"], "english": "none", "patches": []},
 {"game": "TV Champion", "system": "gb", "crc": ["18F64779"], "english": "none", "patches": []},
 {"game": "Twin", "system": "gb", "crc": ["2413ACAA"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/twin-v1.0"}]},
