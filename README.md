@@ -27,8 +27,6 @@ there within ten minutes.
 | **Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Kinniku Banzuke GB 2 - Mezase! Muscle Champion** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Masakari Densetsu - Kintarou RPG Hen** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
-| **Medarot 4 - Kabuto Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | Cash Medal Chameleon v20250205 (unfinished) | Full retranslation of both versions, started 2026-12-22 (the Cash Medal Chameleon patch is unfinished) |
-| **Medarot 4 - Kuwagata Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | Cash Medal Chameleon v20250205 (unfinished) | Full retranslation of both versions, started 2026-12-22 (the Cash Medal Chameleon patch is unfinished) |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
 | **Momotarou Densetsu Gaiden** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Oni IV - Kijin no Ketsuzoku** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | [Akujin v0.30 (unfinished)](https://www.romhacking.net/) |  |
@@ -44,9 +42,9 @@ there within ten minutes.
 | **Twin** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Zok Zok Heroes** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 
-30 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+28 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 521 have no English patch, 23 only an unfinished one, 285 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 521 have no English patch, 21 only an unfinished one, 287 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
