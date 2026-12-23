@@ -284,7 +284,7 @@
 {"game": "Gyouten Ningen Batseelor - Doctor Guy no Yabou", "system": "gbc", "crc": ["B17DC263"], "english": "none", "patches": []},
 {"game": "Hajimari no Mori", "system": "gbc", "crc": ["FECC8EE8"], "english": "none", "patches": [], "prototype": true, "japaneseTitle": "はじまりの森", "aka": ["Famicom Bunko: Hajimari no Mori"]},
 {"game": "Hamster Club", "system": "gbc", "crc": ["8A4D86A0"], "english": "none", "patches": []},
-{"game": "Hamster Club - Awasete Chuu", "system": "gbc", "crc": ["D56D68FF"], "english": "none", "patches": []},
+{"game": "Hamster Club - Awasete Chuu", "system": "gbc", "crc": ["D56D68FF"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9"}]},
 {"game": "Hamster Club - Oshiema Chuu", "system": "gbc", "crc": ["79CEEF4E"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9"}]},
 {"game": "Hamster Club 2", "system": "gbc", "crc": ["2FB398F9"], "english": "none", "patches": []},
 {"game": "Hamster Monogatari GB + Magi Ham no Mahou Shoujo", "system": "gbc", "crc": ["ABD59939"], "english": "none", "patches": []},
