@@ -45,7 +45,7 @@
 {"game": "Bass Fishing Tatsujin Techou", "system": "gb", "crc": ["7625E5A5"], "english": "none", "patches": []},
 {"game": "Battle Crusher", "system": "gb", "crc": ["EA4EB1A1"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0"}]},
 {"game": "Battle Dodge Ball", "system": "gb", "crc": ["A99242C0"], "english": "none", "patches": []},
-{"game": "Battle Fishers", "system": "gbc", "crc": ["C99CF3C5"], "english": "none", "patches": []},
+{"game": "Battle Fishers", "system": "gbc", "crc": ["C99CF3C5"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9"}]},
 {"game": "Battle of Kingdom", "system": "gb", "crc": ["35914DEB"], "english": "patch", "patches": [{"by": "Stardust Crusaders", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/3027/"}]},
 {"game": "Battle Pingpong", "system": "gb", "crc": ["7C787BC4"], "english": "native", "patches": []},
 {"game": "Battle Space", "system": "gb", "crc": ["A828FD4F"], "english": "none", "patches": []},
