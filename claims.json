@@ -22,6 +22,16 @@
       "note": "0.9 beta released, working toward 1.0"
     },
     {
+      "game": "Bouken! Dondoko Shima",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-23",
+      "updated": "2026-12-23",
+      "note": ""
+    },
+    {
       "game": "Brave Saga - Shinshou Astaria",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
@@ -39,6 +49,26 @@
       "status": "working",
       "since": "2026-12-22",
       "updated": "2026-12-22",
+      "note": ""
+    },
+    {
+      "game": "Cyborg Kuro-chan - Devil Fukkatsu",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-23",
+      "updated": "2026-12-23",
+      "note": ""
+    },
+    {
+      "game": "GB Karan Koron Gakuen - Hanafuda Mahjong",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-23",
+      "updated": "2026-12-23",
       "note": ""
     },
     {
@@ -82,6 +112,16 @@
       "note": ""
     },
     {
+      "game": "Mahjong Quest",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-23",
+      "updated": "2026-12-23",
+      "note": ""
+    },
+    {
       "game": "Medarot Cardrobottle - Kabuto Version",
       "system": "Game Boy Color",
       "who": "AdamIssa1995",
@@ -90,6 +130,16 @@
       "since": "2026-12-14",
       "updated": "2026-12-14",
       "note": "0.9.5 beta released, working toward 1.0"
+    },
+    {
+      "game": "Soukoban Densetsu - Hikari to Yami no Kuni",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-23",
+      "updated": "2026-12-23",
+      "note": ""
     },
     {
       "game": "Soul Getter - Houkago Bouken RPG",
