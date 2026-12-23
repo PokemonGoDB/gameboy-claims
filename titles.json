@@ -865,7 +865,7 @@
 {"game": "Zen-Nihon Pro Wrestling Jet", "system": "gb", "crc": ["119BCAD5"], "english": "none", "patches": []},
 {"game": "Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!", "system": "gbc", "crc": ["EFAD8B34"], "english": "none", "patches": []},
 {"game": "Zerd no Densetsu", "system": "gb", "crc": ["492EDB36"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0"}]},
-{"game": "Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki", "system": "gb", "crc": ["A197BDB7"], "english": "none", "patches": []},
+{"game": "Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki", "system": "gb", "crc": ["A197BDB7"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-2-v1.0"}]},
 {"game": "Zettai Muteki Raijin-Oh", "system": "gb", "crc": ["7D03727D"], "english": "patch", "patches": [{"by": "PentarouZero", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/742/"}]},
 {"game": "Zoids - Jashin Fukkatsu! Genobreaker Hen", "system": "gbc", "crc": ["96461918", "F36C874D"], "english": "none", "patches": []},
 {"game": "Zoids - Shirogane no Juukishin Liger Zero", "system": "gbc", "crc": ["530705A1"], "english": "patch", "patches": [{"by": "Jazz", "version": "1.0", "status": "complete", "url": "https://github.com/JazzTranslation/Zoids-LigerZero-GBC"}, {"by": "Tsukuru", "version": "0.2", "status": "partial", "url": "https://www.romhacking.net/translations/562/"}]},
