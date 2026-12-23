@@ -34,7 +34,7 @@
 {"game": "Bad Badtz-Maru Robo Battle", "system": "gbc", "crc": ["4DD29B09"], "english": "none", "patches": []},
 {"game": "Bakenou TV '94", "system": "gb", "crc": ["D1C3F371"], "english": "none", "patches": []},
 {"game": "Bakenou V3", "system": "gb", "crc": ["4E2FFFE5"], "english": "none", "patches": []},
-{"game": "Bakuchou Retrieve Master", "system": "gb", "crc": ["8A546DEC"], "english": "none", "patches": []},
+{"game": "Bakuchou Retrieve Master", "system": "gb", "crc": ["8A546DEC"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9"}]},
 {"game": "Bakuchou Retsuden Shou - Hyper Fishing", "system": "gb", "crc": ["AB3477C4"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9"}]},
 {"game": "Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!!", "system": "gbc", "crc": ["5C95D5A2"], "english": "none", "patches": []},
 {"game": "Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu", "system": "gbc", "crc": ["92C8B9B5"], "english": "none", "patches": []},
