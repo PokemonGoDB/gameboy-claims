@@ -744,7 +744,7 @@
 {"game": "Soldam", "system": "gb", "crc": ["7C5AEC86"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soldam-v1.0"}]},
 {"game": "Soreike! Anpanman - 5-tsu no Tou no Ousama", "system": "gbc", "crc": ["C9A25B0C"], "english": "none", "patches": []},
 {"game": "Soreike! Anpanman - Fushigina Nikoniko Album", "system": "gbc", "crc": ["A80EEEAD"], "english": "none", "patches": []},
-{"game": "Soukoban Densetsu - Hikari to Yami no Kuni", "system": "gbc", "crc": ["081D7FCB"], "english": "none", "patches": []},
+{"game": "Soukoban Densetsu - Hikari to Yami no Kuni", "system": "gbc", "crc": ["081D7FCB"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9"}]},
 {"game": "Soul Getter - Houkago Bouken RPG", "system": "gbc", "crc": ["3FFCD45B"], "english": "partial", "patches": [{"by": "Magecraft Translations", "version": "0.10", "status": "partial", "url": "https://www.romhacking.net/"}]},
 {"game": "Space Invaders", "system": "gb", "crc": ["868B57B2"], "english": "native", "patches": [], "note": "The 1990 Japanese cartridge uses English text. The 1994 overseas edition added Super Game Boy features.", "note_ja": "1990年の日本版は英語表記です。1994年の海外版ではスーパーゲームボーイ対応の機能が加わりました。"},
 {"game": "Space-Net - Cosmo Blue", "system": "gbc", "crc": ["F606D369"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.1"}]},
