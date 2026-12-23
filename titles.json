@@ -781,7 +781,7 @@
 {"game": "Suzuki Aguri no F-1 Super Driving", "system": "gb", "crc": ["E82692D9"], "english": "none", "patches": []},
 {"game": "Sweet Ange", "system": "gbc", "crc": ["4BE9B159"], "english": "none", "patches": []},
 {"game": "Sylvanian Families - Otogi no Kuni no Pendant", "system": "gbc", "crc": ["C6FE4497"], "english": "patch", "patches": [{"by": "Ryusui", "version": "1.1b", "status": "complete", "url": "https://www.romhacking.net/translations/1068/"}]},
-{"game": "Sylvanian Families 2 - Irozuku Mori no Fantasy", "system": "gbc", "crc": ["F82D391F"], "english": "none", "patches": []},
+{"game": "Sylvanian Families 2 - Irozuku Mori no Fantasy", "system": "gbc", "crc": ["F82D391F"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9"}]},
 {"game": "Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei", "system": "gbc", "crc": ["ABF32B8B"], "english": "none", "patches": []},
 {"game": "Sylvanian Melodies - Mori no Nakama to Odori Masho!", "system": "gbc", "crc": ["6DD8AC91"], "english": "patch", "patches": [{"by": "Ryusui", "version": "1.0 (IPS Version)", "status": "complete", "url": "https://www.romhacking.net/translations/1260/"}]},
 {"game": "Taikyoku Renju", "system": "gb", "crc": ["62A31DE6"], "english": "native", "patches": []},
