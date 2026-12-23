@@ -438,7 +438,7 @@
 {"game": "Loppi Puzzle Magazine - Kangaeru Puzzle Soukangou", "system": "gbc", "crc": ["094FFD1E", "88CE5C13"], "english": "patch", "patches": [{"by": "vulpes-vulpeos", "version": "1.0", "status": "complete", "url": "https://romhack.ing/database/content/entry/e83Y1TPhTS-FqOZ9lDT_4g/loppi-puzzle-magazine-thinking-puzzles-issue-1-english"}]},
 {"game": "Love Hina Party", "system": "gbc", "crc": ["034D2686"], "english": "none", "patches": []},
 {"game": "Love Hina Pocket", "system": "gbc", "crc": ["1C877ABD", "55DD0BA6"], "english": "none", "patches": []},
-{"game": "Luca no Puzzle de Daibouken!", "system": "gbc", "crc": ["3AEBFAD8"], "english": "none", "patches": []},
+{"game": "Luca no Puzzle de Daibouken!", "system": "gbc", "crc": ["3AEBFAD8"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/luca-puzzle/"}]},
 {"game": "Lunar Lander", "system": "gb", "crc": ["030D2054"], "english": "native", "patches": []},
 {"game": "Mach Go Go Go", "system": "gb", "crc": ["016D230B"], "english": "none", "patches": []},
 {"game": "Macross 7 - Ginga no Heart o Furuwasero!!", "system": "gbc", "crc": ["2B7ABBA4"], "english": "patch", "patches": [{"by": "Ichido, Ugarit", "version": "1.1", "status": "complete", "url": "https://romhackplaza.org/translations/macross-7-ginga-no-heart-o-furuwasero-english-translation-gbc"}]},
