@@ -38,7 +38,7 @@ there within ten minutes.
 | **Konchuu Fighters** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Konchuu Hakase 2** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Koukiatsu Boy** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
-| **Mahjong Quest** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Mahjong Quest** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9) |  |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
 | **Mogu Mogu Gombo - Harukanaru Chou Ryouri Densetsu** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Monster Race Okawari** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
@@ -54,7 +54,7 @@ there within ten minutes.
 
 38 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 497 have no English patch, 19 only an unfinished one, 313 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 496 have no English patch, 19 only an unfinished one, 314 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
