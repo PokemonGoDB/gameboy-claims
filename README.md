@@ -30,13 +30,12 @@ there within ten minutes.
 | **Otogibanashi Taisen** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Ou Dorobou Jing - Angel Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Ou Dorobou Jing - Devil Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
-| **Seme COM Dungeon - Drururuaga** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 | **Twin** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 
-20 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+19 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 514 have no English patch, 20 only an unfinished one, 295 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 513 have no English patch, 20 only an unfinished one, 296 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
