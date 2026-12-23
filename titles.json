@@ -504,7 +504,7 @@
 {"game": "Momotarou Collection 2", "system": "gb", "crc": ["562C8F7F"], "english": "none", "patches": []},
 {"game": "Momotarou Dengeki", "system": "gb", "crc": ["F09B34AB"], "english": "patch", "patches": [{"by": "The Spoony Bard", "version": "0.91", "status": "complete", "url": "https://www.romhacking.net/translations/33/"}]},
 {"game": "Momotarou Dengeki 2", "system": "gb", "crc": ["3C1C5EB4"], "english": "none", "patches": []},
-{"game": "Momotarou Densetsu 1-2", "system": "gbc", "crc": ["DA7FB08F"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.1"}]},
+{"game": "Momotarou Densetsu 1-2", "system": "gbc", "crc": ["DA7FB08F"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.2", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.2"}]},
 {"game": "Momotarou Densetsu Gaiden", "system": "gb", "crc": ["BA5611EF"], "english": "none", "patches": []},
 {"game": "Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki", "system": "gb", "crc": ["218265B3"], "english": "none", "patches": []},
 {"game": "Money Idol Exchanger", "system": "gb", "crc": ["800226A9"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.0"}]},
