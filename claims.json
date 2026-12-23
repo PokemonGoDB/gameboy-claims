@@ -32,6 +32,16 @@
       "note": ""
     },
     {
+      "game": "Game de Hakken!! Tamagotchi 2",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-23",
+      "updated": "2026-12-23",
+      "note": ""
+    },
+    {
       "game": "Hello Kitty no Beads Factory",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
@@ -39,6 +49,16 @@
       "status": "working",
       "since": "2026-12-22",
       "updated": "2026-12-22",
+      "note": ""
+    },
+    {
+      "game": "Kaseki Sousei Reborn",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-23",
+      "updated": "2026-12-23",
       "note": ""
     },
     {
@@ -80,6 +100,16 @@
       "since": "2026-12-14",
       "updated": "2026-12-14",
       "note": "0.9.5 beta released, working toward 1.0"
+    },
+    {
+      "game": "Monster Maker - Barcode Saga",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-23",
+      "updated": "2026-12-23",
+      "note": ""
     },
     {
       "game": "Pocket Golf",
@@ -129,26 +159,6 @@
       "status": "working",
       "since": "2026-12-15",
       "updated": "2026-12-15",
-      "note": ""
-    },
-    {
-      "game": "Uno - Small World",
-      "system": "Game Boy",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-22",
-      "updated": "2026-12-22",
-      "note": ""
-    },
-    {
-      "game": "Uno 2 - Small World",
-      "system": "Game Boy",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-22",
-      "updated": "2026-12-22",
       "note": ""
     }
   ]
