@@ -450,7 +450,7 @@
 {"game": "Magical Taruruuto-kun 2 - Raibaa Zone Panic!!", "system": "gb", "crc": ["0AAD5217"], "english": "none", "patches": []},
 {"game": "Mahjong Joou", "system": "gbc", "crc": ["7D83A5E8"], "english": "none", "patches": []},
 {"game": "Mahjong Quest", "system": "gbc", "crc": ["C870B88F"], "english": "none", "patches": []},
-{"game": "Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken", "system": "gb", "crc": ["2D439D0D"], "english": "none", "patches": []},
+{"game": "Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken", "system": "gb", "crc": ["2D439D0D"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0"}]},
 {"game": "Majokko Mari-chan no Kisekae Monogatari", "system": "gbc", "crc": ["0D16A545", "934F4B0A"], "english": "none", "patches": []},
 {"game": "Makaimura Gaiden - The Demon Darkness", "system": "gb", "crc": ["CFA358DE"], "english": "patch", "patches": [{"by": "bailli", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/1794/"}]},
 {"game": "Marie no Atelier GB", "system": "gbc", "crc": ["6144FC66"], "english": "patch", "patches": [{"by": "Mayday Translations", "version": "1.2", "status": "complete", "url": "https://retrogametalk.com/repo/gameboy-color-roms/marie-no-atelier-gb-english-patched/"}]},
