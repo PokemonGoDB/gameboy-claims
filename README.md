@@ -14,10 +14,10 @@ there within ten minutes.
 | Game | System | Who | Language | Status | Since | Last update | English patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Animastar GB** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Bad Badtz-Maru Robo Battle** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!!** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Barcode Taisen Bardigun** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
-| **Bouken! Dondoko Shima** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9) |  |
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Chachamaru Boukenki 3 - Abyss no Tou** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Chibi Maruko-chan - Okozukai Daisakusen!** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
@@ -25,15 +25,19 @@ there within ten minutes.
 | **Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Daikaijuu Monogatari - Poyon no Dungeon Room** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Daikaijuu Monogatari - Poyon no Dungeon Room 2** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Dino Breeder 4** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Doraemon - Kimi to Pet no Monogatari** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Gakkyuu Ou Yamazaki** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Gensou Maden Saiyuuki - Sabaku no Shijin** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Great Battle Pocket, The** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Gyouten Ningen Batseelor - Doctor Guy no Yabou** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Hitori de Dekirumon! - Cooking Densetsu** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Jisedai Begoma Battle Beyblade** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Kaitei Densetsu!! Treasure World** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Kakurenbo Battle - Monster Tactics** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Konchuu Hakase 2** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Koukiatsu Boy** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Mahjong Joou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
 | **Mogu Mogu Gombo - Harukanaru Chou Ryouri Densetsu** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Monster Race Okawari** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
@@ -46,7 +50,7 @@ there within ten minutes.
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 | **Zoids - Jashin Fukkatsu! Genobreaker Hen** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 
-32 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+36 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 490 have no English patch, 19 only an unfinished one, 320 a complete English patch, and 39 are already in English.
 <!-- board:end -->
