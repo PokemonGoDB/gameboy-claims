@@ -21,9 +21,12 @@ there within ten minutes.
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Granduel - Shinki Dungeon no Hihou** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Guruguru Garakutas** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Hamster Club - Awasete Chuu** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Hamster Club - Oshiema Chuu** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Hunter x Hunter - Hunter no Keifu** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Kakurenbo Battle - Monster Tactics** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Kinniku Banzuke GB 2 - Mezase! Muscle Champion** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Masakari Densetsu - Kintarou RPG Hen** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Medarot 4 - Kabuto Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | Cash Medal Chameleon v20250205 (unfinished) | Full retranslation of both versions, started 2026-12-22 (the Cash Medal Chameleon patch is unfinished) |
 | **Medarot 4 - Kuwagata Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | Cash Medal Chameleon v20250205 (unfinished) | Full retranslation of both versions, started 2026-12-22 (the Cash Medal Chameleon patch is unfinished) |
@@ -39,12 +42,14 @@ there within ten minutes.
 | **Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Space-Net - Cosmo Blue** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Space-Net - Cosmo Red** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Sylvanian Families 2 - Irozuku Mori no Fantasy** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 | **Twin** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Zok Zok Heroes** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 
-30 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+35 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 527 have no English patch, 23 only an unfinished one, 279 a complete English patch, and 39 are already in English.
 <!-- board:end -->
