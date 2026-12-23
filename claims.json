@@ -2,6 +2,16 @@
   "schema": 1,
   "claims": [
     {
+      "game": "Animastar GB",
+      "system": "Game Boy Color",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-23",
+      "updated": "2026-12-23",
+      "note": ""
+    },
+    {
       "game": "B-Daman Bakugaiden - Victory e no Michi",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
