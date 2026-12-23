@@ -28,7 +28,6 @@ there within ten minutes.
 | **Kinniku Banzuke GB 2 - Mezase! Muscle Champion** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Masakari Densetsu - Kintarou RPG Hen** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
-| **Momotarou Densetsu Gaiden** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Oni IV - Kijin no Ketsuzoku** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | [Akujin v0.30 (unfinished)](https://www.romhacking.net/) |  |
 | **Otogibanashi Taisen** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Ou Dorobou Jing - Angel Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
@@ -40,9 +39,9 @@ there within ten minutes.
 | **Twin** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Zok Zok Heroes** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 
-26 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+25 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 519 have no English patch, 21 only an unfinished one, 289 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 518 have no English patch, 21 only an unfinished one, 290 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
