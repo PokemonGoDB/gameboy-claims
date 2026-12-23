@@ -378,7 +378,7 @@
 {"game": "Karamuchou no Daijiken", "system": "gb", "crc": ["FA7EA8A0"], "english": "none", "patches": []},
 {"game": "Karamuchou wa Oosawagi! - Okawari!", "system": "gbc", "crc": ["6C568E06"], "english": "none", "patches": []},
 {"game": "Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi", "system": "gbc", "crc": ["DD948071"], "english": "none", "patches": []},
-{"game": "Kaseki Sousei Reborn", "system": "gb", "crc": ["42E8BA89", "7C94197C"], "english": "none", "patches": []},
+{"game": "Kaseki Sousei Reborn", "system": "gb", "crc": ["42E8BA89", "7C94197C"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9"}]},
 {"game": "Kaseki Sousei Reborn II - Monster Digger", "system": "gbc", "crc": ["BF80C897"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9"}]},
 {"game": "Katou Hifumi Kudan - Shougi Kyoushitsu", "system": "gbc", "crc": ["A262269F"], "english": "none", "patches": []},
 {"game": "Kattobi Road", "system": "gb", "crc": ["EFBC23FC"], "english": "none", "patches": []},
