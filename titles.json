@@ -660,7 +660,7 @@
 {"game": "Purikura Pocket - Fukanzen Joshikousei Manual", "system": "gb", "crc": ["57E9C17D", "ACC589FC"], "english": "none", "patches": []},
 {"game": "Purikura Pocket 2 - Kareshi Kaizou Daisakusen", "system": "gb", "crc": ["D145EA23"], "english": "none", "patches": []},
 {"game": "Purikura Pocket 3 - Talent Debut Daisakusen", "system": "gb", "crc": ["458DD05D", "CEB62411"], "english": "none", "patches": []},
-{"game": "Puyo Puyo", "system": "gb", "crc": ["20E48285", "9E372D13"], "english": "none", "patches": []},
+{"game": "Puyo Puyo", "system": "gb", "crc": ["20E48285", "9E372D13"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/puyo-puyo-v1.0"}]},
 {"game": "Puyo Puyo Gaiden - Puyo Wars", "system": "gbc", "crc": ["67350BC9"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9"}]},
 {"game": "Puzzle de Shoubuyo! - Wootama-chan", "system": "gbc", "crc": ["73ED3042"], "english": "none", "patches": []},
 {"game": "Puzzle Nintama Rantarou GB", "system": "gb", "crc": ["952920BA"], "english": "none", "patches": []},
