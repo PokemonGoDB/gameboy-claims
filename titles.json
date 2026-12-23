@@ -404,7 +404,7 @@
 {"game": "Kinnikuman - The Dream Match", "system": "gb", "crc": ["48C2CD38"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1"}]},
 {"game": "Kisekae Series 2 - Oshare Nikki", "system": "gbc", "crc": ["948F4A96", "E915337C"], "english": "none", "patches": []},
 {"game": "Kisekae Series 3 - Kisekae Hamster", "system": "gbc", "crc": ["A29D862F"], "english": "none", "patches": []},
-{"game": "Kitchen Panic", "system": "gb", "crc": ["909937CB"], "english": "none", "patches": []},
+{"game": "Kitchen Panic", "system": "gb", "crc": ["909937CB"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0"}]},
 {"game": "Kiteretsu Daihyakka - Bouken Ooedo Juraki", "system": "gb", "crc": ["D53548B0"], "english": "none", "patches": []},
 {"game": "Kizuchi da Quiz da Gen-san da!", "system": "gb", "crc": ["74A52399"], "english": "none", "patches": []},
 {"game": "Klax", "system": "gb", "crc": ["B4955889"], "english": "native", "patches": [], "note": "Hudson Soft’s 1990 cartridge has English menus. Mindscape published a different Game Boy port overseas.", "note_ja": "ハドソンの1990年版はメニューが英語です。海外でマインドスケープが発売したゲームボーイ版とは別の移植です。"},
