@@ -42,16 +42,6 @@
       "note": "0.9 beta released, working toward 1.0"
     },
     {
-      "game": "Bouken! Dondoko Shima",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-23",
-      "updated": "2026-12-23",
-      "note": ""
-    },
-    {
       "game": "Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai",
       "system": "Game Boy Color",
       "who": "cyboar",
@@ -319,6 +309,56 @@
       "status": "working",
       "since": "2026-12-23",
       "updated": "2026-12-23",
+      "note": ""
+    },
+    {
+      "game": "Great Battle Pocket, The",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "Kaitei Densetsu!! Treasure World",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "Mahjong Joou",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "Dino Breeder 4",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "Bad Badtz-Maru Robo Battle",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
       "note": ""
     }
   ]
