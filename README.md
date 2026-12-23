@@ -37,11 +37,10 @@ there within ten minutes.
 | **Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 | **Twin** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
-| **Zok Zok Heroes** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 
-25 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+24 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 518 have no English patch, 21 only an unfinished one, 290 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 517 have no English patch, 21 only an unfinished one, 291 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
