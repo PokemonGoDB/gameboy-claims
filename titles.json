@@ -622,7 +622,7 @@
 {"game": "Pocket Family GB", "system": "gb", "crc": ["48993D4F"], "english": "none", "patches": []},
 {"game": "Pocket Family GB 2", "system": "gbc", "crc": ["2A273244"], "english": "none", "patches": []},
 {"game": "Pocket GI Stable", "system": "gbc", "crc": ["C424874E"], "english": "none", "patches": []},
-{"game": "Pocket Golf", "system": "gb", "crc": ["755152BB"], "english": "none", "patches": []},
+{"game": "Pocket Golf", "system": "gb", "crc": ["755152BB"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/pocket-golf/"}]},
 {"game": "Pocket Hanafuda", "system": "gbc", "crc": ["AF0C51B8"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0"}]},
 {"game": "Pocket Kanjirou", "system": "gb", "crc": ["E18AEDAF"], "english": "none", "patches": []},
 {"game": "Pocket King", "system": "gbc", "crc": ["DEE71D44"], "english": "patch", "patches": [{"by": "brian-stovall", "version": "", "status": "complete", "url": "https://github.com/brian-stovall/pocket-king-translation/releases"}, {"by": "Vermiform, Typwn, iisoide", "version": "demo", "status": "partial", "url": "https://github.com/brian-stovall/pocket-king-translation"}]},
