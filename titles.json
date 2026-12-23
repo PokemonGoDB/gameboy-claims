@@ -641,7 +641,7 @@
 {"game": "Pocket Puyo Puyo-n", "system": "gbc", "crc": ["573613D7", "870DB337", "C884037A"], "english": "none", "patches": []},
 {"game": "Pocket Shougi", "system": "gb", "crc": ["2FA1BDE6"], "english": "none", "patches": []},
 {"game": "Pocket Sonar", "system": "gb", "crc": ["D68C9F79"], "english": "none", "patches": []},
-{"game": "Pocket Stadium", "system": "gb", "crc": ["C7BD9228"], "english": "none", "patches": []},
+{"game": "Pocket Stadium", "system": "gb", "crc": ["C7BD9228"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/pocket-stadium/"}]},
 {"game": "Pokemon Card GB 2 - GR Dan Sanjou!", "system": "gbc", "crc": ["6C933A14"], "english": "patch", "patches": [{"by": "Artemis251", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/1736/"}, {"by": "Artemis251 & Jazz", "version": "1.0", "status": "complete", "url": "https://retrogametalk.com/repo/gameboy-color-roms/pokemon-card-2-gr-dan-sanjou-english-patched/"}]},
 {"game": "Pokemon Picross", "system": "gbc", "crc": ["CF647F4B"], "english": "patch", "patches": [{"by": "LeonarthCG", "version": "1.0", "status": "complete", "url": "https://github.com/LeonarthCG/POKEPICROSS_Translation"}], "prototype": true, "japaneseTitle": "ポケモンピクロス", "aka": ["Pokémon Picross"]},
 {"game": "Pokonyan! - Yume no Daibouken", "system": "gb", "crc": ["61C34232"], "english": "none", "patches": []},
