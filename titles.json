@@ -414,7 +414,7 @@
 {"game": "Konami GB Collection Vol.2", "system": "gb", "crc": ["C3B318CD"], "english": "none", "patches": [], "note": "European Vol. 3 has the four games but omits the Japanese Tokimeki Memorial guide.", "note_ja": "欧州版Vol.3には同じ4作品が収録されていますが、日本版の『ときめきメモリアル』の案内役は登場しません。"},
 {"game": "Konami GB Collection Vol.3", "system": "gb", "crc": ["1DE9CAF9"], "english": "none", "patches": [], "note": "European Vol. 4 has the four games but omits the Japanese Tokimeki Memorial guide.", "note_ja": "欧州版Vol.4には同じ4作品が収録されていますが、日本版の『ときめきメモリアル』の案内役は登場しません。"},
 {"game": "Konami GB Collection Vol.4", "system": "gb", "crc": ["3A43EA33"], "english": "none", "patches": [], "note": "European Vol. 2 has the four games but omits the Japanese Tokimeki Memorial guide.", "note_ja": "欧州版Vol.2には同じ4作品が収録されていますが、日本版の『ときめきメモリアル』の案内役は登場しません。"},
-{"game": "Konchuu Fighters", "system": "gbc", "crc": ["C6758B0B"], "english": "none", "patches": []},
+{"game": "Konchuu Fighters", "system": "gbc", "crc": ["C6758B0B"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/konchuu-fighters/"}]},
 {"game": "Konchuu Hakase", "system": "gb", "crc": ["05753790", "F6B3E291"], "english": "none", "patches": []},
 {"game": "Konchuu Hakase 2", "system": "gbc", "crc": ["B6381744", "D390430E"], "english": "none", "patches": []},
 {"game": "Konchuu Hakase 3", "system": "gbc", "crc": ["380F19ED"], "english": "none", "patches": []},
