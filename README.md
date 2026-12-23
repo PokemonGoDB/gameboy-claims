@@ -39,7 +39,6 @@ there within ten minutes.
 | **Ou Dorobou Jing - Angel Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Ou Dorobou Jing - Devil Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Rokumon Tengai Mon-Colle-Knight GB** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
-| **SD Gundam Gaiden - Lacroan' Heroes** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-22 | 2026-12-22 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SDGundamLacroanHeroesGB_0.9) |  |
 | **Seme COM Dungeon - Drururuaga** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Space-Net - Cosmo Blue** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Space-Net - Cosmo Red** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
@@ -49,7 +48,7 @@ there within ten minutes.
 | **Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Zok Zok Heroes** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 
-35 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+34 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 539 have no English patch, 23 only an unfinished one, 267 a complete English patch, and 39 are already in English.
 <!-- board:end -->
