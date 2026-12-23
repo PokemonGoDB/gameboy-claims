@@ -217,7 +217,7 @@
 {"game": "Ganso!! Yancha Maru", "system": "gb", "crc": ["004443E6"], "english": "none", "patches": []},
 {"game": "GB Genjin Land - Viva! Chikkun Oukoku", "system": "gb", "crc": ["B08BB116"], "english": "none", "patches": []},
 {"game": "GB Harobots", "system": "gbc", "crc": ["1C0368FA"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9"}]},
-{"game": "GB Karan Koron Gakuen - Hanafuda Mahjong", "system": "gbc", "crc": ["AABA1EA4"], "english": "none", "patches": []},
+{"game": "GB Karan Koron Gakuen - Hanafuda Mahjong", "system": "gbc", "crc": ["AABA1EA4"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9"}]},
 {"game": "GB Pachi-Slot Hisshouhou! Jr.", "system": "gb", "crc": ["A2E210E9"], "english": "none", "patches": []},
 {"game": "GB-Memory Multi Menu", "system": "gbc", "crc": ["EC823CC1"], "english": "patch", "patches": [{"by": "Orangeglo", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "GBKiss Mini Games", "system": "gb", "crc": ["92A03FC3"], "english": "none", "patches": []},
