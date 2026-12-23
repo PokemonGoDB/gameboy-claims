@@ -19,6 +19,7 @@ there within ten minutes.
 | **Game de Hakken!! Tamagotchi 2** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Hello Kitty no Beads Factory** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Kaseki Sousei Reborn** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Legend - Ashita e no Tsubasa** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Luca no Puzzle de Daibouken!** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Medarot 4 - Kabuto Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | Cash Medal Chameleon v20250205 (unfinished) | Full retranslation of both versions, started 2026-12-22 (the Cash Medal Chameleon patch is unfinished) |
 | **Medarot 4 - Kuwagata Version** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | Cash Medal Chameleon v20250205 (unfinished) | Full retranslation of both versions, started 2026-12-22 (the Cash Medal Chameleon patch is unfinished) |
@@ -29,7 +30,7 @@ there within ten minutes.
 | **Shutokou Racing, The** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-15 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+16 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 544 have no English patch, 23 only an unfinished one, 262 a complete English patch, and 39 are already in English.
 <!-- board:end -->
