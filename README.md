@@ -50,15 +50,14 @@ there within ten minutes.
 | **Ranma 1-2 - Kakugeki Mondou!!** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Shounen Ashibe - Yuuenchi Panic** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
-| **Soul Getter - Houkago Bouken RPG** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | [Magecraft Translations v0.10 (unfinished)](https://www.romhacking.net/) |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Super Chinese Land 3** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 | **Zoids - Jashin Fukkatsu! Genobreaker Hen** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 
-42 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+41 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 499 have no English patch, 20 only an unfinished one, 310 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 499 have no English patch, 19 only an unfinished one, 311 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
