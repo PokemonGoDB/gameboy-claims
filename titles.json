@@ -281,7 +281,7 @@
 {"game": "Great Battle Pocket, The", "system": "gbc", "crc": ["B471C095"], "english": "none", "patches": []},
 {"game": "Guruguru Garakutas", "system": "gbc", "crc": ["7EAEEEAC"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0"}]},
 {"game": "Guruguru Town Hanamaru-kun", "system": "gbc", "crc": ["03FBFC9E"], "english": "none", "patches": []},
-{"game": "Gyouten Ningen Batseelor - Doctor Guy no Yabou", "system": "gbc", "crc": ["B17DC263"], "english": "none", "patches": []},
+{"game": "Gyouten Ningen Batseelor - Doctor Guy no Yabou", "system": "gbc", "crc": ["B17DC263"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/gyouten-ningen-batseelor-doctor-guy-no-yabou/"}]},
 {"game": "Hajimari no Mori", "system": "gbc", "crc": ["FECC8EE8"], "english": "none", "patches": [], "prototype": true, "japaneseTitle": "はじまりの森", "aka": ["Famicom Bunko: Hajimari no Mori"]},
 {"game": "Hamster Club", "system": "gbc", "crc": ["8A4D86A0"], "english": "none", "patches": []},
 {"game": "Hamster Club - Awasete Chuu", "system": "gbc", "crc": ["D56D68FF"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9"}]},
