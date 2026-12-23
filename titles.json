@@ -870,6 +870,6 @@
 {"game": "Zoids - Jashin Fukkatsu! Genobreaker Hen", "system": "gbc", "crc": ["96461918", "F36C874D"], "english": "none", "patches": []},
 {"game": "Zoids - Shirogane no Juukishin Liger Zero", "system": "gbc", "crc": ["530705A1"], "english": "patch", "patches": [{"by": "Jazz", "version": "1.0", "status": "complete", "url": "https://github.com/JazzTranslation/Zoids-LigerZero-GBC"}, {"by": "Tsukuru", "version": "0.2", "status": "partial", "url": "https://www.romhacking.net/translations/562/"}]},
 {"game": "Zoids Densetsu", "system": "gb", "crc": ["C32DCA06"], "english": "patch", "patches": [{"by": "MrRichard999", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/2488/"}]},
-{"game": "Zok Zok Heroes", "system": "gbc", "crc": ["C09F9E1B"], "english": "none", "patches": []}
+{"game": "Zok Zok Heroes", "system": "gbc", "crc": ["C09F9E1B"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zok-zok-heroes-v1.0"}]}
 ]
 }
