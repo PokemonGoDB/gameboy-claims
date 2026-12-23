@@ -399,7 +399,7 @@
 {"game": "Kingyo Chuuihou! 2 - Gyopi-chan o Sagase!", "system": "gb", "crc": ["F3CCADC3"], "english": "none", "patches": []},
 {"game": "Kinin Koumaroku Oni", "system": "gb", "crc": ["AAF6366C", "B7F48649"], "english": "patch", "patches": [{"by": "Aishsha & Stardust Crusaders", "version": "1.01", "status": "complete", "url": "https://www.romhacking.net/"}, {"by": "Stardust Crusaders", "version": "1.01", "status": "complete", "url": "https://www.romhacking.net/translations/2295/"}]},
 {"game": "Kinniku Banzuke GB - Chousensha wa Kimida!", "system": "gbc", "crc": ["E2E4328B"], "english": "none", "patches": []},
-{"game": "Kinniku Banzuke GB 2 - Mezase! Muscle Champion", "system": "gbc", "crc": ["42DE9092"], "english": "none", "patches": []},
+{"game": "Kinniku Banzuke GB 2 - Mezase! Muscle Champion", "system": "gbc", "crc": ["42DE9092"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9"}]},
 {"game": "Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden!", "system": "gbc", "crc": ["E2F6253E"], "english": "none", "patches": []},
 {"game": "Kinnikuman - The Dream Match", "system": "gb", "crc": ["48C2CD38"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1"}]},
 {"game": "Kisekae Series 2 - Oshare Nikki", "system": "gbc", "crc": ["948F4A96", "E915337C"], "english": "none", "patches": []},
