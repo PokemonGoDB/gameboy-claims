@@ -224,7 +224,7 @@
 {"game": "Gegege no Kitarou - Youkai Souzoushu Arawaru!", "system": "gb", "crc": ["28E507B0"], "english": "none", "patches": []},
 {"game": "Gekisou Dangun Racer - Onsoku Buster Dangun Dan", "system": "gbc", "crc": ["06FCCEFC"], "english": "none", "patches": []},
 {"game": "Gekitou Power Modeller", "system": "gb", "crc": ["48C1EE22"], "english": "none", "patches": []},
-{"game": "Gem Gem", "system": "gb", "crc": ["A64A8710"], "english": "none", "patches": []},
+{"game": "Gem Gem", "system": "gb", "crc": ["A64A8710"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0"}]},
 {"game": "Genjin Collection", "system": "gb", "crc": ["B2EEDD36"], "english": "none", "patches": []},
 {"game": "Genjin Cottsu", "system": "gb", "crc": ["95E8FCB1"], "english": "none", "patches": []},
 {"game": "Genki Bakuhatsu Gambaruger", "system": "gb", "crc": ["6226D280"], "english": "none", "patches": []},
