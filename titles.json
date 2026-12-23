@@ -221,7 +221,7 @@
 {"game": "GB Pachi-Slot Hisshouhou! Jr.", "system": "gb", "crc": ["A2E210E9"], "english": "none", "patches": []},
 {"game": "GB-Memory Multi Menu", "system": "gbc", "crc": ["EC823CC1"], "english": "patch", "patches": [{"by": "Orangeglo", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "GBKiss Mini Games", "system": "gb", "crc": ["92A03FC3"], "english": "none", "patches": []},
-{"game": "Gegege no Kitarou - Youkai Souzoushu Arawaru!", "system": "gb", "crc": ["28E507B0"], "english": "none", "patches": []},
+{"game": "Gegege no Kitarou - Youkai Souzoushu Arawaru!", "system": "gb", "crc": ["28E507B0"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0"}]},
 {"game": "Gekisou Dangun Racer - Onsoku Buster Dangun Dan", "system": "gbc", "crc": ["06FCCEFC"], "english": "none", "patches": []},
 {"game": "Gekitou Power Modeller", "system": "gb", "crc": ["48C1EE22"], "english": "none", "patches": []},
 {"game": "Gem Gem", "system": "gb", "crc": ["A64A8710"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0"}]},
