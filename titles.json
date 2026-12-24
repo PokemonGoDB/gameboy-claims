@@ -618,7 +618,7 @@
 {"game": "Pocket Color Trump", "system": "gbc", "crc": ["C73EB10E"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0"}]},
 {"game": "Pocket Cooking", "system": "gbc", "crc": ["F5AB554D"], "english": "none", "patches": []},
 {"game": "Pocket Densha", "system": "gb", "crc": ["845BB677"], "english": "none", "patches": []},
-{"game": "Pocket Densha 2", "system": "gbc", "crc": ["4D26E880"], "english": "none", "patches": []},
+{"game": "Pocket Densha 2", "system": "gbc", "crc": ["4D26E880"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9"}]},
 {"game": "Pocket Family GB", "system": "gb", "crc": ["48993D4F"], "english": "none", "patches": []},
 {"game": "Pocket Family GB 2", "system": "gbc", "crc": ["2A273244"], "english": "none", "patches": []},
 {"game": "Pocket GI Stable", "system": "gbc", "crc": ["C424874E"], "english": "none", "patches": []},
