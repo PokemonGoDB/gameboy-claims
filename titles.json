@@ -481,7 +481,7 @@
 {"game": "Meitantei Conan - Giwaku no Gouka Ressha", "system": "gb", "crc": ["1DC5C31A"], "english": "none", "patches": []},
 {"game": "Meitantei Conan - Karakuri Jiin Satsujin Jiken", "system": "gbc", "crc": ["3B5F24FC"], "english": "patch", "patches": [{"by": "Psyklax", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/2151/"}]},
 {"game": "Meitantei Conan - Kigantou Hihou Densetsu", "system": "gbc", "crc": ["E620FAE2"], "english": "patch", "patches": [{"by": "mz", "version": "0.04", "status": "complete", "url": "https://www.romhacking.net/translations/2880/"}]},
-{"game": "Meitantei Conan - Norowareta Kouro", "system": "gbc", "crc": ["CABDD802"], "english": "none", "patches": []},
+{"game": "Meitantei Conan - Norowareta Kouro", "system": "gbc", "crc": ["CABDD802"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9"}]},
 {"game": "Metamode", "system": "gbc", "crc": ["A76EED5B"], "english": "none", "patches": []},
 {"game": "Midori no Makibaou", "system": "gb", "crc": ["1DD93D95"], "english": "none", "patches": []},
 {"game": "Mikeneko Holmes no Kishidou", "system": "gb", "crc": ["73B80B16"], "english": "none", "patches": []},
