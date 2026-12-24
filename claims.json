@@ -72,6 +72,16 @@
       "note": ""
     },
     {
+      "game": "DX Jinsei Game",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
       "game": "Gakkyuu Ou Yamazaki",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
@@ -92,12 +102,42 @@
       "note": ""
     },
     {
+      "game": "Hero Hero-kun",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
       "game": "Hitori de Dekirumon! - Cooking Densetsu",
       "system": "Game Boy",
       "who": "PokemonGoDB",
       "language": "English",
       "status": "working",
       "since": "2026-12-23",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "Jaguar Mishin Sashi Senyou Soft - Mario Family",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "Kanzume Monsters Parfait",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
       "updated": "2026-12-24",
       "note": ""
     },
@@ -130,6 +170,16 @@
       "since": "2026-12-14",
       "updated": "2026-12-14",
       "note": "0.9.5 beta released, working toward 1.0"
+    },
+    {
+      "game": "Pocket Densha 2",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
     },
     {
       "game": "Pocket Lure Boy",
