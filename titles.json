@@ -363,7 +363,7 @@
 {"game": "Kaijuu Ou Gojira", "system": "gb", "crc": ["C529A96A"], "english": "none", "patches": []},
 {"game": "Kaisen Game - Navyblue 90", "system": "gb", "crc": ["8CFEB2E2"], "english": "none", "patches": []},
 {"game": "Kaitei Densetsu!! Treasure World", "system": "gbc", "crc": ["4C7258D9"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9"}]},
-{"game": "Kakurenbo Battle - Monster Tactics", "system": "gbc", "crc": ["9CFA76C3"], "english": "none", "patches": []},
+{"game": "Kakurenbo Battle - Monster Tactics", "system": "gbc", "crc": ["9CFA76C3"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kakurenbo-battle-monster-tactics-v1.0"}]},
 {"game": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen", "system": "gbc", "crc": ["459A126B"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.5", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9"}]},
 {"game": "Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen", "system": "gbc", "crc": ["4FBEC464"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9"}]},
 {"game": "Kamen Rider SD - Hashire! Mighty Riders", "system": "gb", "crc": ["71C804B3"], "english": "none", "patches": []},
