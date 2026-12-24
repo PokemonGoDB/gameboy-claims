@@ -420,7 +420,7 @@
 {"game": "Konchuu Hakase 3", "system": "gbc", "crc": ["380F19ED"], "english": "none", "patches": []},
 {"game": "Koro Dice", "system": "gb", "crc": ["39608C31"], "english": "native", "patches": []},
 {"game": "Koto Battle - Tengai no Moribito", "system": "gbc", "crc": ["430EB1E1"], "english": "patch", "patches": [{"by": "pzapzap", "version": "", "status": "complete", "url": "https://cdromance.com/translations/koto-battle-tengai-no-moribito-english-translation"}]},
-{"game": "Koukiatsu Boy", "system": "gb", "crc": ["53FF8041"], "english": "none", "patches": []},
+{"game": "Koukiatsu Boy", "system": "gb", "crc": ["53FF8041"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.0"}]},
 {"game": "Koushien Pocket", "system": "gbc", "crc": ["6910FF3A"], "english": "none", "patches": []},
 {"game": "Kuma no Puutarou - Takara Sagashi da Ooiri Game Battle!", "system": "gb", "crc": ["F01D0B87"], "english": "none", "patches": []},
 {"game": "Kuusou Kagaku Sekai Gulliver Boy - Kuusou Kagaku Puzzle Purittopon!!", "system": "gb", "crc": ["FB291E78"], "english": "none", "patches": []},
