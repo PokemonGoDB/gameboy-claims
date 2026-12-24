@@ -416,7 +416,7 @@
 {"game": "Konami GB Collection Vol.4", "system": "gb", "crc": ["3A43EA33"], "english": "none", "patches": [], "note": "European Vol. 2 has the four games but omits the Japanese Tokimeki Memorial guide.", "note_ja": "欧州版Vol.2には同じ4作品が収録されていますが、日本版の『ときめきメモリアル』の案内役は登場しません。"},
 {"game": "Konchuu Fighters", "system": "gbc", "crc": ["C6758B0B"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/konchuu-fighters/"}]},
 {"game": "Konchuu Hakase", "system": "gb", "crc": ["05753790", "F6B3E291"], "english": "none", "patches": []},
-{"game": "Konchuu Hakase 2", "system": "gbc", "crc": ["B6381744", "D390430E"], "english": "none", "patches": []},
+{"game": "Konchuu Hakase 2", "system": "gbc", "crc": ["B6381744", "D390430E"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0"}]},
 {"game": "Konchuu Hakase 3", "system": "gbc", "crc": ["380F19ED"], "english": "none", "patches": []},
 {"game": "Koro Dice", "system": "gb", "crc": ["39608C31"], "english": "native", "patches": []},
 {"game": "Koto Battle - Tengai no Moribito", "system": "gbc", "crc": ["430EB1E1"], "english": "patch", "patches": [{"by": "pzapzap", "version": "", "status": "complete", "url": "https://cdromance.com/translations/koto-battle-tengai-no-moribito-english-translation"}]},
