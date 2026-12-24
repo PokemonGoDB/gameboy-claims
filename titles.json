@@ -373,7 +373,7 @@
 {"game": "Kanji Boy 3", "system": "gbc", "crc": ["2D4D8597"], "english": "none", "patches": []},
 {"game": "Kanji de Puzzle", "system": "gbc", "crc": ["25EFA1D7"], "english": "none", "patches": []},
 {"game": "Kanji Shishuu", "system": "gbc", "crc": ["29A1932F"], "english": "none", "patches": [], "prototype": true, "japaneseTitle": "漢字刺しゅう", "aka": ["Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu"]},
-{"game": "Kanzume Monsters Parfait", "system": "gbc", "crc": ["6D5B59C0"], "english": "none", "patches": []},
+{"game": "Kanzume Monsters Parfait", "system": "gbc", "crc": ["6D5B59C0"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9"}]},
 {"game": "Karakuri Kengou Den Musashi Lord", "system": "gb", "crc": ["01AEE24B"], "english": "patch", "patches": [{"by": "Aishsha & Stardust Crusaders", "version": "1.00", "status": "complete", "url": "https://www.romhacking.net/"}, {"by": "Stardust Crusaders", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/2055/"}]},
 {"game": "Karamuchou no Daijiken", "system": "gb", "crc": ["FA7EA8A0"], "english": "none", "patches": []},
 {"game": "Karamuchou wa Oosawagi! - Okawari!", "system": "gbc", "crc": ["6C568E06"], "english": "none", "patches": []},
