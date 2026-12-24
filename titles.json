@@ -362,7 +362,7 @@
 {"game": "Kaeru no Tame ni Kane wa Naru", "system": "gb", "crc": ["C18CD57A"], "english": "patch", "patches": [{"by": "Hamikon", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/6517/"}, {"by": "ryanbgstl", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/1623/"}]},
 {"game": "Kaijuu Ou Gojira", "system": "gb", "crc": ["C529A96A"], "english": "none", "patches": []},
 {"game": "Kaisen Game - Navyblue 90", "system": "gb", "crc": ["8CFEB2E2"], "english": "none", "patches": []},
-{"game": "Kaitei Densetsu!! Treasure World", "system": "gbc", "crc": ["4C7258D9"], "english": "none", "patches": []},
+{"game": "Kaitei Densetsu!! Treasure World", "system": "gbc", "crc": ["4C7258D9"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9"}]},
 {"game": "Kakurenbo Battle - Monster Tactics", "system": "gbc", "crc": ["9CFA76C3"], "english": "none", "patches": []},
 {"game": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen", "system": "gbc", "crc": ["459A126B"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.5", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9"}]},
 {"game": "Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen", "system": "gbc", "crc": ["4FBEC464"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9"}]},
