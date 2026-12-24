@@ -303,7 +303,7 @@
 {"game": "Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai", "system": "gbc", "crc": ["45F4159B"], "english": "none", "patches": []},
 {"game": "Hello Kitty to Dear Daniel no Dream Adventure", "system": "gbc", "crc": ["018EED29"], "english": "none", "patches": []},
 {"game": "Heracles no Eikou - Ugokidashita Kamigami", "system": "gb", "crc": ["4F8A61BF"], "english": "patch", "patches": [{"by": "Aishsha & Stardust Crusaders", "version": "1.01", "status": "complete", "url": "https://retrogametalk.com/repo/gameboy-roms/the-glory-of-heracles-snap-story-english-patched/"}, {"by": "HTI", "version": "1.01", "status": "complete", "url": "https://www.romhacking.net/translations/1683/"}, {"by": "Stardust Crusaders, aishsha", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/3365/"}]},
-{"game": "Hero Hero-kun", "system": "gbc", "crc": ["8CABDCA4"], "english": "none", "patches": []},
+{"game": "Hero Hero-kun", "system": "gbc", "crc": ["8CABDCA4"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HeroHeroKunGBC_0.9"}]},
 {"game": "Hero Shuugou!! Pinball Party", "system": "gb", "crc": ["740552ED"], "english": "none", "patches": []},
 {"game": "Hiden Inyou Kikouhou - Ca Da", "system": "gb", "crc": ["9234EEAB"], "english": "none", "patches": []},
 {"game": "Higashio Osamu Kanshuu Pro Yakyuu Stadium '91", "system": "gb", "crc": ["420881AE"], "english": "none", "patches": []},
