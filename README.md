@@ -14,7 +14,7 @@ there within ten minutes.
 | Game | System | Who | Language | Status | Since | Last update | English patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Animastar GB** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
-| **Bad Badtz-Maru Robo Battle** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
+| **Bad Badtz-Maru Robo Battle** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9) |  |
 | **Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!!** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Barcode Taisen Bardigun** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
@@ -47,7 +47,7 @@ there within ten minutes.
 
 31 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 479 have no English patch, 19 only an unfinished one, 331 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 478 have no English patch, 19 only an unfinished one, 332 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
