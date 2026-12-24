@@ -814,7 +814,7 @@
 {"game": "Tsumeshougi - Mondai Teikyou Shougi Sekai", "system": "gb", "crc": ["6403AF06"], "english": "none", "patches": []},
 {"game": "Tsuri Sensei", "system": "gb", "crc": ["DC324100"], "english": "none", "patches": []},
 {"game": "Tsuri Sensei 2", "system": "gbc", "crc": ["1BE00A6E"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/tsuri-sensei-2/"}]},
-{"game": "Tsuriiko!!", "system": "gbc", "crc": ["6F2CBD1D"], "english": "none", "patches": []},
+{"game": "Tsuriiko!!", "system": "gbc", "crc": ["6F2CBD1D"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoneFishinGBC_0.9"}]},
 {"game": "TV Champion", "system": "gb", "crc": ["18F64779"], "english": "none", "patches": []},
 {"game": "Twin", "system": "gb", "crc": ["2413ACAA"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/twin-v1.0"}]},
 {"game": "Uchuu no Kishi Tekkaman Blade", "system": "gb", "crc": ["22D8889E"], "english": "partial", "patches": [{"by": "Strag0", "version": "0.99", "status": "partial", "url": "https://www.romhacking.net/"}]},
