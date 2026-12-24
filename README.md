@@ -18,7 +18,6 @@ there within ten minutes.
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Daiku no Gen-san - Robot Teikoku no Yabou** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **From TV Animation Slam Dunk - Gakeppuchi no Kesshou League** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
-| **Gakkyuu Ou Yamazaki** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Jungle no Ouja Tar-chan** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Kikou Keisatsu Metal Jack** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Love Hina Pocket** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-24 | 2026-12-24 | none |  |
@@ -37,9 +36,9 @@ there within ten minutes.
 | **Tsuri Sensei** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Welcome Nakayoshi Park** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 
-23 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+22 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 443 have no English patch, 19 only an unfinished one, 367 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 442 have no English patch, 19 only an unfinished one, 368 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
