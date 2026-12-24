@@ -198,7 +198,7 @@
 {"game": "Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou", "system": "gbc", "crc": ["2C97E90F", "F3C20FBE"], "english": "patch", "patches": [{"by": "joey-astrologo", "version": "1.04", "status": "complete", "url": "https://github.com/joey-astrologo/Shiren-GB2-Magic-Castle-of-the-Desert"}]},
 {"game": "G Arms - Operation Gundam", "system": "gb", "crc": ["39058153"], "english": "none", "patches": []},
 {"game": "Gaiamaster Duel - Card Attackers", "system": "gbc", "crc": ["78206460"], "english": "patch", "patches": [{"by": "Ashnard", "version": "1.0-rc2", "status": "complete", "url": "https://github.com/Ashnard/gaia-master-duel-en/releases/tag/v1.0-rc2"}, {"by": "PokemonGoDB", "version": "1.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.1"}]},
-{"game": "Gakkyuu Ou Yamazaki", "system": "gbc", "crc": ["EF2CFD99"], "english": "none", "patches": []},
+{"game": "Gakkyuu Ou Yamazaki", "system": "gbc", "crc": ["EF2CFD99"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gakkyuu-yamazaki-v1.0"}]},
 {"game": "Gambler Densetsu Tetsuya - Shinjuku Tenun Hen", "system": "gbc", "crc": ["28356950", "91739DEF"], "english": "none", "patches": []},
 {"game": "Game Boy Controller Kensa Cartridge", "system": "gb", "crc": ["F5657FCE"], "english": "none", "patches": []},
 {"game": "Game Boy Wars", "system": "gb", "crc": ["F5D364DB"], "english": "patch", "patches": [{"by": "Nezz", "version": "1.01", "status": "complete", "url": "https://www.romhacking.net/translations/7250/"}]},
