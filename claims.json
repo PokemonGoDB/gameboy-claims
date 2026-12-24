@@ -22,6 +22,16 @@
       "note": ""
     },
     {
+      "game": "Beyblade - Fighting Tournament",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
       "game": "Bikkuriman 2000 - Charging Card GB",
       "system": "Game Boy Color",
       "who": "AdamIssa1995",
@@ -30,6 +40,26 @@
       "since": "2026-12-14",
       "updated": "2026-12-14",
       "note": "0.9 beta released, working toward 1.0"
+    },
+    {
+      "game": "Boku no Camp-jou",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "Bomberman Max - Ain Version",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
     },
     {
       "game": "Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai",
@@ -102,6 +132,16 @@
       "note": ""
     },
     {
+      "game": "McDonald's Monogatari - Honobono Tenchou Ikusei Game",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
       "game": "Medarot Cardrobottle - Kabuto Version",
       "system": "Game Boy Color",
       "who": "AdamIssa1995",
@@ -149,6 +189,16 @@
       "status": "working",
       "since": "2026-12-15",
       "updated": "2026-12-15",
+      "note": ""
+    },
+    {
+      "game": "Tsuriiko!!",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
       "note": ""
     }
   ]
