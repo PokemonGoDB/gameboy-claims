@@ -18,7 +18,7 @@ there within ten minutes.
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **DX Jinsei Game** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Gakkyuu Ou Yamazaki** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
-| **Gensou Maden Saiyuuki - Sabaku no Shijin** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
+| **Gensou Maden Saiyuuki - Sabaku no Shijin** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Hero Hero-kun** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Jaguar Mishin Sashi Senyou Soft - Mario Family** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Kanzume Monsters Parfait** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
