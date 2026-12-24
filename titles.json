@@ -228,7 +228,7 @@
 {"game": "Genjin Collection", "system": "gb", "crc": ["B2EEDD36"], "english": "none", "patches": []},
 {"game": "Genjin Cottsu", "system": "gb", "crc": ["95E8FCB1"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0"}]},
 {"game": "Genki Bakuhatsu Gambaruger", "system": "gb", "crc": ["6226D280"], "english": "none", "patches": []},
-{"game": "Gensou Maden Saiyuuki - Sabaku no Shijin", "system": "gbc", "crc": ["918A40E7"], "english": "none", "patches": []},
+{"game": "Gensou Maden Saiyuuki - Sabaku no Shijin", "system": "gbc", "crc": ["918A40E7"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0"}]},
 {"game": "Gerry Anderson's Thunderbirds", "system": "gb", "crc": ["149E9393"], "english": "none", "patches": []},
 {"game": "Get Chuu Club - Minna no Konchuu Daizukan", "system": "gbc", "crc": ["9EBDB6C6"], "english": "none", "patches": []},
 {"game": "Get!! Loto Club", "system": "gbc", "crc": ["910E6FDE"], "english": "none", "patches": [], "prototype": true, "japaneseTitle": "ゲット!!ロトクラブ"},
