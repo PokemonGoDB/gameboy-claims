@@ -31,7 +31,7 @@
 {"game": "Azarashi Sentai Inazuma - Dokidoki Daisakusen!", "system": "gbc", "crc": ["98F63BD4"], "english": "none", "patches": []},
 {"game": "B-Daman Bakugaiden - Victory e no Michi", "system": "gbc", "crc": ["DDCE76D6"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0"}]},
 {"game": "B-Daman Bakugaiden V - Final Mega Tune", "system": "gbc", "crc": ["547A9A69"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9"}]},
-{"game": "Bad Badtz-Maru Robo Battle", "system": "gbc", "crc": ["4DD29B09"], "english": "none", "patches": []},
+{"game": "Bad Badtz-Maru Robo Battle", "system": "gbc", "crc": ["4DD29B09"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9"}]},
 {"game": "Bakenou TV '94", "system": "gb", "crc": ["D1C3F371"], "english": "none", "patches": []},
 {"game": "Bakenou V3", "system": "gb", "crc": ["4E2FFFE5"], "english": "none", "patches": []},
 {"game": "Bakuchou Retrieve Master", "system": "gb", "crc": ["8A546DEC"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9"}]},
