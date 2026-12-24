@@ -337,7 +337,7 @@
 {"game": "J.League Winning Goal", "system": "gb", "crc": ["ADB46F9C"], "english": "none", "patches": []},
 {"game": "Jagainu-kun", "system": "gbc", "crc": ["AEB634C5"], "english": "none", "patches": []},
 {"game": "Jaguar Mishin Sashi Senyou Soft - Kirby Family", "system": "gbc", "crc": ["BD65B109"], "english": "none", "patches": [], "prototype": true, "japaneseTitle": "ジャガーミシン刺しゅう専用ソフト カービィファミリー", "aka": ["Kirby Family"]},
-{"game": "Jaguar Mishin Sashi Senyou Soft - Mario Family", "system": "gbc", "crc": ["AB3F3CEF"], "english": "none", "patches": []},
+{"game": "Jaguar Mishin Sashi Senyou Soft - Mario Family", "system": "gbc", "crc": ["AB3F3CEF"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9"}]},
 {"game": "Jankenman", "system": "gb", "crc": ["37B3D081"], "english": "none", "patches": []},
 {"game": "Jankyuusei - Cosplay Paradise", "system": "gbc", "crc": ["D60E1C0A"], "english": "none", "patches": []},
 {"game": "Janshirou", "system": "gb", "crc": ["0530E1CC"], "english": "none", "patches": []},
