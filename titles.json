@@ -503,7 +503,7 @@
 {"game": "Momotarou Collection", "system": "gb", "crc": ["AD376905"], "english": "none", "patches": []},
 {"game": "Momotarou Collection 2", "system": "gb", "crc": ["562C8F7F"], "english": "none", "patches": []},
 {"game": "Momotarou Dengeki", "system": "gb", "crc": ["F09B34AB"], "english": "patch", "patches": [{"by": "The Spoony Bard", "version": "0.91", "status": "complete", "url": "https://www.romhacking.net/translations/33/"}]},
-{"game": "Momotarou Dengeki 2", "system": "gb", "crc": ["3C1C5EB4"], "english": "none", "patches": []},
+{"game": "Momotarou Dengeki 2", "system": "gb", "crc": ["3C1C5EB4"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDengeki2GB_0.9"}]},
 {"game": "Momotarou Densetsu 1-2", "system": "gbc", "crc": ["DA7FB08F"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.2", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.2"}]},
 {"game": "Momotarou Densetsu Gaiden", "system": "gb", "crc": ["BA5611EF"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-gaiden-v1.0"}]},
 {"game": "Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki", "system": "gb", "crc": ["218265B3"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDentetsuJrGB_0.9"}]},
