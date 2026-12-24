@@ -86,7 +86,7 @@
 {"game": "Chi to Ase to Namida no Koukou Yakyuu", "system": "gbc", "crc": ["3C39BCAB"], "english": "none", "patches": []},
 {"game": "Chibi Maruko-chan - Go Chounai Minna de Game Da yo!", "system": "gbc", "crc": ["20FAA0D1"], "english": "none", "patches": []},
 {"game": "Chibi Maruko-chan - Maruko Deluxe Theater", "system": "gb", "crc": ["886049F9"], "english": "none", "patches": []},
-{"game": "Chibi Maruko-chan - Okozukai Daisakusen!", "system": "gb", "crc": ["EAB175FF"], "english": "none", "patches": []},
+{"game": "Chibi Maruko-chan - Okozukai Daisakusen!", "system": "gb", "crc": ["EAB175FF"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chibi-maruko-okozukai-v1.0"}]},
 {"game": "Chibi Maruko-chan 2 - Deluxe Maruko World", "system": "gb", "crc": ["ABFF3314"], "english": "none", "patches": []},
 {"game": "Chibi Maruko-chan 3 - Mezase! Game Taishou no Maki", "system": "gb", "crc": ["44E933C8"], "english": "none", "patches": []},
 {"game": "Chibi Maruko-chan 4 - Kore ga Nihon Da yo! Ouji-sama", "system": "gb", "crc": ["E55138BE"], "english": "none", "patches": []},
