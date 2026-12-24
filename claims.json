@@ -2,6 +2,16 @@
   "schema": 1,
   "claims": [
     {
+      "game": "Animal Breeder",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
       "game": "Bikkuriman 2000 - Charging Card GB",
       "system": "Game Boy Color",
       "who": "AdamIssa1995",
@@ -19,6 +29,26 @@
       "status": "working",
       "since": "2026-12-22",
       "updated": "2026-12-22",
+      "note": ""
+    },
+    {
+      "game": "Daiku no Gen-san - Robot Teikoku no Yabou",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "From TV Animation Slam Dunk - Gakeppuchi no Kesshou League",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
       "note": ""
     },
     {
@@ -62,6 +92,16 @@
       "note": ""
     },
     {
+      "game": "Magical Taruruuto-kun",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
       "game": "Mahjong Joou",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
@@ -80,6 +120,46 @@
       "since": "2026-12-14",
       "updated": "2026-12-14",
       "note": "0.9.5 beta released, working toward 1.0"
+    },
+    {
+      "game": "Mini 4 Boy II",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "Momotarou Dengeki 2",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "Pocket Densha",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
     },
     {
       "game": "Sakigake!! Otoko Juku - Meioutou Kessen",
@@ -129,6 +209,26 @@
       "status": "working",
       "since": "2026-12-15",
       "updated": "2026-12-15",
+      "note": ""
+    },
+    {
+      "game": "Tsuri Sensei",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "game": "Welcome Nakayoshi Park",
+      "system": "Game Boy",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-24",
+      "updated": "2026-12-24",
       "note": ""
     }
   ]
