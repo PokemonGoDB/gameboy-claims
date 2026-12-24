@@ -53,7 +53,7 @@
 {"game": "Beatmania GB", "system": "gbc", "crc": ["0D9CB195"], "english": "none", "patches": []},
 {"game": "Beatmania GB - Gotcha Mix 2", "system": "gbc", "crc": ["B92A6D16"], "english": "none", "patches": []},
 {"game": "Beatmania GB 2 - Gotcha Mix", "system": "gbc", "crc": ["59BEB372"], "english": "none", "patches": []},
-{"game": "Beyblade - Fighting Tournament", "system": "gbc", "crc": ["1EC9DB95"], "english": "none", "patches": []},
+{"game": "Beyblade - Fighting Tournament", "system": "gbc", "crc": ["1EC9DB95"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeFightingTournamentGBC_0.9"}]},
 {"game": "Bikkuri Nekketsu Shin Kiroku! - Dokodemo Kin Medal", "system": "gb", "crc": ["86D11D10"], "english": "none", "patches": []},
 {"game": "Bikkuriman 2000 - Charging Card GB", "system": "gbc", "crc": ["5BE2517C"], "english": "partial", "patches": [{"by": "AdamIssa1995", "version": "0.9 beta", "status": "partial", "url": "https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta"}]},
 {"game": "Billiard Club", "system": "gbc", "crc": ["210C4137"], "english": "none", "patches": [], "prototype": true, "japaneseTitle": "ビリヤードクラブ"},
