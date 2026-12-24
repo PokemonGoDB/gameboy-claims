@@ -25,7 +25,6 @@ there within ten minutes.
 | **Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Daikaijuu Monogatari - Poyon no Dungeon Room** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Daikaijuu Monogatari - Poyon no Dungeon Room 2** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
-| **Dino Breeder 4** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder4GBC_0.9) |  |
 | **Doraemon - Kimi to Pet no Monogatari** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Gakkyuu Ou Yamazaki** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Gensou Maden Saiyuuki - Sabaku no Shijin** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
@@ -50,7 +49,7 @@ there within ten minutes.
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 | **Zoids - Jashin Fukkatsu! Genobreaker Hen** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 
-36 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+35 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 488 have no English patch, 19 only an unfinished one, 322 a complete English patch, and 39 are already in English.
 <!-- board:end -->
