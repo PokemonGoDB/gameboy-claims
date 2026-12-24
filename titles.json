@@ -134,7 +134,7 @@
 {"game": "Dino Breeder", "system": "gb", "crc": ["3F0AAFEC", "5B289AB4"], "english": "none", "patches": []},
 {"game": "Dino Breeder 2", "system": "gb", "crc": ["05A3AB7A"], "english": "partial", "patches": [{"by": "TimTheEnchanter", "version": "0.6", "status": "partial", "url": "https://github.com/TimTheEnchanter/Gameboy---Dino-Breeder-2-English-Translation"}]},
 {"game": "Dino Breeder 3 - Gaia Fukkatsu", "system": "gbc", "crc": ["D9F071BB"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9"}]},
-{"game": "Dino Breeder 4", "system": "gbc", "crc": ["B0106777"], "english": "none", "patches": []},
+{"game": "Dino Breeder 4", "system": "gbc", "crc": ["B0106777"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder4GBC_0.9"}]},
 {"game": "Dirty Racing", "system": "gb", "crc": ["43AF45B1"], "english": "none", "patches": []},
 {"game": "Dodge Boy", "system": "gb", "crc": ["F58DC358"], "english": "none", "patches": []},
 {"game": "Dokapon! - Millennium Quest", "system": "gbc", "crc": ["4FE9E966"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9"}]},
