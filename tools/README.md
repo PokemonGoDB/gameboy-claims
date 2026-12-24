@@ -74,7 +74,7 @@ Gaiden II and III translations are reported weak, so they are retranslation cand
 unfinished, so both versions are partial.
 
 **Links:** a patch with no page of its own links the game's RetroGameTalk page, or Romhacking.net when that's where it
-was found. Nine found only in the T-En ROM collection have no link.
+was found. Patches found only in the T-En ROM collection may have no link.
 
 **What it may have missed:** translations released only on personal sites, Discord or GitHub that no search
 turned up, and Japanese games released in English under a name neither No-Intro nor Retool links. Fix the line

@@ -1,4 +1,5 @@
 import re,json,collections
+from pathlib import Path
 W=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'work/'); D=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'dl/')
 J=json.load(open(W+'jponly.json'))
 def loose(t):
@@ -17,7 +18,7 @@ for sysn,f in (('gb','myr-gb.html.txt'),('gbc','myr-gbc.html.txt')):
         trans.append(dict(src='T-En',sys=sysn,title=key(n),by=m.group(1),ver=m.group(2) or '',status='',raw=n))
 for r in json.load(open(D+'rhdn-en.json')):
     trans.append(dict(src='RHDN',sys='',title=r['title'].replace(': ',' - '),by=r['by'],ver=r['ver'],status=r['status'],id=r['id'],date=r['date'],raw=r['title']))
-manual=json.load(open(W+'manual-map.json')) if __import__('os').path.exists(W+'manual-map.json') else {}
+manual=json.loads(Path(__file__).with_name('manual-map.json').read_text(encoding='utf-8'))
 unmatched=[]
 for t in trans:
     tgt=manual.get(t['title'])
