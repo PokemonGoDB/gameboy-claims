@@ -278,7 +278,7 @@
 {"game": "Grander Musashi RV", "system": "gb", "crc": ["E97F2E9A"], "english": "none", "patches": []},
 {"game": "Grandia - Parallel Trippers", "system": "gbc", "crc": ["23223670"], "english": "patch", "patches": [{"by": "Adventurous Translations", "version": "1.03", "status": "complete", "url": "https://www.romhacking.net/translations/1649/"}]},
 {"game": "Granduel - Shinki Dungeon no Hihou", "system": "gbc", "crc": ["D589C501"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/granduel-v1.0"}]},
-{"game": "Great Battle Pocket, The", "system": "gbc", "crc": ["B471C095"], "english": "none", "patches": []},
+{"game": "Great Battle Pocket, The", "system": "gbc", "crc": ["B471C095"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9"}]},
 {"game": "Guruguru Garakutas", "system": "gbc", "crc": ["7EAEEEAC"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0"}]},
 {"game": "Guruguru Town Hanamaru-kun", "system": "gbc", "crc": ["03FBFC9E"], "english": "none", "patches": []},
 {"game": "Gyouten Ningen Batseelor - Doctor Guy no Yabou", "system": "gbc", "crc": ["B17DC263"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/gyouten-ningen-batseelor-doctor-guy-no-yabou/"}]},
