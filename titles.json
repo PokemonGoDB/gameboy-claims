@@ -349,7 +349,7 @@
 {"game": "Jinsei Game", "system": "gb", "crc": ["09F53D55"], "english": "none", "patches": []},
 {"game": "Jinsei Game - Tomodachi Takusan Tsukurou yo!", "system": "gbc", "crc": ["C8D46E99"], "english": "none", "patches": []},
 {"game": "Jinsei Game Densetsu", "system": "gb", "crc": ["590F4AFC"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0.1"}]},
-{"game": "Jisedai Begoma Battle Beyblade", "system": "gbc", "crc": ["9C56977E"], "english": "none", "patches": []},
+{"game": "Jisedai Begoma Battle Beyblade", "system": "gbc", "crc": ["9C56977E"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0"}]},
 {"game": "Jissen ni Yakudatsu Tsumego", "system": "gbc", "crc": ["55EFA05E"], "english": "none", "patches": []},
 {"game": "Joryuu Janshi ni Chousen GB - Watashi-tachi ni Chousen Shitene!", "system": "gbc", "crc": ["9FA5CDB5"], "english": "none", "patches": []},
 {"game": "Jungle no Ouja Tar-chan", "system": "gb", "crc": ["96555E9A"], "english": "none", "patches": []},
