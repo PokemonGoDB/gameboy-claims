@@ -21,7 +21,6 @@ there within ten minutes.
 | **Chachamaru Boukenki 3 - Abyss no Tou** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Chibi Maruko-chan - Okozukai Daisakusen!** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Chiki Chiki Tengoku** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
-| **Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Daikaijuu Monogatari - Poyon no Dungeon Room** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Daikaijuu Monogatari - Poyon no Dungeon Room 2** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Doraemon - Kimi to Pet no Monogatari** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
@@ -44,9 +43,9 @@ there within ten minutes.
 | **Sutte Hakkun** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-30 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+29 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 478 have no English patch, 19 only an unfinished one, 332 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 477 have no English patch, 19 only an unfinished one, 333 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
