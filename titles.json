@@ -78,7 +78,7 @@
 {"game": "Cardcaptor Sakura - Itsumo Sakura-chan to Issho", "system": "gbc", "crc": ["43F28E22", "7243E258", "89BA58ED"], "english": "patch", "patches": [{"by": "pacocyborg", "version": "", "status": "complete", "url": "https://github.com/pacocyborg/cardcaptor-sakura-gbc-english"}]},
 {"game": "Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai", "system": "gbc", "crc": ["F78F7998"], "english": "none", "patches": []},
 {"game": "Cave Noire", "system": "gb", "crc": ["44256A2F"], "english": "patch", "patches": [{"by": "Aeon Genesis", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/1707/"}]},
-{"game": "Chachamaru Boukenki 3 - Abyss no Tou", "system": "gb", "crc": ["9DFD4BC0"], "english": "none", "patches": []},
+{"game": "Chachamaru Boukenki 3 - Abyss no Tou", "system": "gb", "crc": ["9DFD4BC0"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chachamaru-3-v1.0"}]},
 {"game": "Chachamaru Panic", "system": "gb", "crc": ["AA920298"], "english": "none", "patches": []},
 {"game": "Chalvo 55 - Super Puzzle Action", "system": "gb", "crc": ["74D50B47"], "english": "patch", "patches": [{"by": "Lame Boy", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/1101/"}]},
 {"game": "Checkmate", "system": "gbc", "crc": ["1AAB415D"], "english": "native", "patches": []},
