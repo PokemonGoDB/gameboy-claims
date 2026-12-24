@@ -5,7 +5,7 @@ weeks (and a lot of AI usage) on the same game. Check here before starting a gam
 start; record your patch when you release it, or take your name off if you give up.
 
 The same list, with filters and every game's English status, is at
-[swanrevival.com/gameboy](https://swanrevival.com/gameboy/). It reads this repository, so a change here shows
+[retroretold.com/gameboy](https://retroretold.com/gameboy/). It reads this repository, so a change here shows
 there within ten minutes.
 
 ## In progress
