@@ -41,7 +41,7 @@
 {"game": "Bakuten Shoot Beyblade", "system": "gbc", "crc": ["BC306EA4"], "english": "none", "patches": []},
 {"game": "Balloon Fight GB", "system": "gbc", "crc": ["D2AF64CE"], "english": "patch", "patches": [{"by": "dACE", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/2573/"}]},
 {"game": "Banishing Racer", "system": "gb", "crc": ["3D13EC6A"], "english": "patch", "patches": [{"by": "Stardust Crusaders", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/3378/"}]},
-{"game": "Barcode Taisen Bardigun", "system": "gbc", "crc": ["DDFCF4B7", "F6D291A9"], "english": "none", "patches": []},
+{"game": "Barcode Taisen Bardigun", "system": "gbc", "crc": ["DDFCF4B7", "F6D291A9"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.0"}]},
 {"game": "Bass Fishing Tatsujin Techou", "system": "gb", "crc": ["7625E5A5"], "english": "none", "patches": []},
 {"game": "Battle Crusher", "system": "gb", "crc": ["EA4EB1A1"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0"}]},
 {"game": "Battle Dodge Ball", "system": "gb", "crc": ["A99242C0"], "english": "none", "patches": []},
