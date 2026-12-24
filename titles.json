@@ -776,7 +776,7 @@
 {"game": "Super Street Basketball", "system": "gb", "crc": ["A269559F"], "english": "native", "patches": []},
 {"game": "Super Street Basketball 2", "system": "gb", "crc": ["8090C9CC"], "english": "native", "patches": []},
 {"game": "Survival Kids 2 - Dasshutsu!! Futago-jima!", "system": "gbc", "crc": ["AB8B25D8"], "english": "patch", "patches": [{"by": "USC", "version": "0.9", "status": "complete", "url": "https://www.romhacking.net/translations/2330/"}, {"by": "Hattontown & NikcDC", "version": "0.9", "status": "partial", "url": "https://retrogametalk.com/repo/gameboy-color-roms/survival-kids-2-dasshutsu-futago-shima-japan/"}]},
-{"game": "Sutte Hakkun", "system": "gb", "crc": ["BEE3A291"], "english": "none", "patches": [], "prototype": true, "japaneseTitle": "すってはっくん"},
+{"game": "Sutte Hakkun", "system": "gb", "crc": ["BEE3A291"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SutteHakkunGB_0.9"}], "prototype": true, "japaneseTitle": "すってはっくん"},
 {"game": "Sutte Hakkun GB", "system": "gbc", "crc": ["E0386F84"], "english": "patch", "patches": [{"by": "Raccoon Sam", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/7735/"}], "prototype": true, "japaneseTitle": "すってはっくんGB"},
 {"game": "Suzuki Aguri no F-1 Super Driving", "system": "gb", "crc": ["E82692D9"], "english": "none", "patches": []},
 {"game": "Sweet Ange", "system": "gbc", "crc": ["4BE9B159"], "english": "none", "patches": []},
