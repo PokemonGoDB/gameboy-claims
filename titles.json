@@ -93,7 +93,7 @@
 {"game": "Chiki Chiki Machine Mou Race", "system": "gb", "crc": ["7E40044A"], "english": "none", "patches": [], "note": "The 1992 Atlus game. Wacky Races on Game Boy Color is a separate game.", "note_ja": "1992年にアトラスが発売した作品です。ゲームボーイカラー版の同名作品とは別のゲームです。"},
 {"game": "Chiki Chiki Tengoku", "system": "gb", "crc": ["EB33F601"], "english": "none", "patches": []},
 {"game": "Choro Q - Hyper Customable GB", "system": "gbc", "crc": ["65610CA4"], "english": "partial", "patches": [{"by": "Beboobeep", "version": "v0", "status": "partial", "url": "https://github.com/Beboobeep/ChoroQ-Hyper-Customable-GBC-English-Translation"}]},
-{"game": "Chou Mashin Eiyuu Den Wataru - Mazekko Monster", "system": "gb", "crc": ["B3E8028D"], "english": "none", "patches": []},
+{"game": "Chou Mashin Eiyuu Den Wataru - Mazekko Monster", "system": "gb", "crc": ["B3E8028D"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-v1.0"}]},
 {"game": "Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2", "system": "gb", "crc": ["E5520693"], "english": "none", "patches": []},
 {"game": "Chousoku Spinner", "system": "gb", "crc": ["B4FA9CF2"], "english": "partial", "patches": [{"by": "ALTAMON", "version": "0.5", "status": "partial", "url": "https://cdromance.com/translations/chousoku-spinner-english-translation"}]},
 {"game": "Collection Pocket", "system": "gb", "crc": ["34E62C8B"], "english": "none", "patches": []},
