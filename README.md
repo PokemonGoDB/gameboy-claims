@@ -15,7 +15,7 @@ there within ten minutes.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
-| **J.League Excite Stage Tactics** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
+| **J.League Excite Stage Tactics** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9) |  |
 | **Jinsei Game - Tomodachi Takusan Tsukurou yo!** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Kawaii Pet Shop Monogatari 2** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Koguru Guruguru - Guruguru to Nakayoshi** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
@@ -33,7 +33,7 @@ there within ten minutes.
 
 17 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 420 have no English patch, 20 only an unfinished one, 389 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 419 have no English patch, 20 only an unfinished one, 390 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
