@@ -26,13 +26,13 @@ there within ten minutes.
 | **Muteki Ou Tri-Zenon** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Phantom Zona** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
-| **Super Doll Licca-chan - Kisekae Daisakusen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
+| **Super Doll Licca-chan - Kisekae Daisakusen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperDollLiccaGBC_0.9) |  |
 | **Super Me-Mail GB - Me-Mail Bear no Happy Mail Town** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
 16 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 416 have no English patch, 20 only an unfinished one, 393 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 415 have no English patch, 20 only an unfinished one, 394 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
