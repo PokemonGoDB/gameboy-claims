@@ -240,7 +240,7 @@
 {"game": "God Medicine - Fantasy Sekai no Tanjou", "system": "gb", "crc": ["A1B29AB8"], "english": "patch", "patches": [{"by": "Aeon Genesis", "version": "1.00", "status": "complete", "url": "https://www.romhacking.net/translations/600/"}]},
 {"game": "God Medicine - Fukkokuban", "system": "gb", "crc": ["847E0772"], "english": "patch", "patches": [{"by": "Aeon Genesis", "version": "1.00", "status": "complete", "url": ""}]},
 {"game": "Golf Daisuki!", "system": "gbc", "crc": ["80444A86"], "english": "native", "patches": []},
-{"game": "Golf Ou - The King of Golf", "system": "gbc", "crc": ["634B2D43"], "english": "none", "patches": []},
+{"game": "Golf Ou - The King of Golf", "system": "gbc", "crc": ["634B2D43"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9"}]},
 {"game": "Gonta no Okiraku Daibouken", "system": "gbc", "crc": ["E45E99D2"], "english": "patch", "patches": [{"by": "4l3j4ndr0", "version": "", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "Goraku Ou Tango!", "system": "gbc", "crc": ["81FB43E1"], "english": "none", "patches": []},
 {"game": "Goukaku Boy GOLD - Shikakui Atama o Maruku Suru - Joushiki no Sho", "system": "gb", "crc": ["26772E04", "5D43A385"], "english": "none", "patches": []},
