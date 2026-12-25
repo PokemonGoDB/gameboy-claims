@@ -555,7 +555,7 @@
 {"game": "Ninku", "system": "gb", "crc": ["B50119EB"], "english": "none", "patches": []},
 {"game": "Ninku Dai-2-dan - Ninku Sensou Hen", "system": "gb", "crc": ["7F818772"], "english": "none", "patches": []},
 {"game": "Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan", "system": "gbc", "crc": ["4631D8BF"], "english": "none", "patches": []},
-{"game": "Nintama Rantarou GB", "system": "gb", "crc": ["BD223184"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0"}]},
+{"game": "Nintama Rantarou GB", "system": "gb", "crc": ["BD223184"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0.1"}]},
 {"game": "Nintama Rantarou GB - Eawase Challenge Puzzle", "system": "gb", "crc": ["0E37E462"], "english": "none", "patches": []},
 {"game": "Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen!", "system": "gbc", "crc": ["2F7D62F3"], "english": "none", "patches": []},
 {"game": "Nobunaga no Yabou - Game Boy Ban 2", "system": "gbc", "crc": ["233862D0"], "english": "partial", "patches": [{"by": "Opus", "version": "v2 Beta", "status": "partial", "url": "https://www.romhacking.net/"}]},
