@@ -607,7 +607,7 @@
 {"game": "Penta Dragon", "system": "gb", "crc": ["1E2EFAEE"], "english": "patch", "patches": [{"by": "HTI", "version": "1.00", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "Perfect Choro Q", "system": "gbc", "crc": ["AFA1AAC3"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.2", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9"}]},
 {"game": "Phantom Zona", "system": "gbc", "crc": ["3E43F25F"], "english": "none", "patches": []},
-{"game": "Pia Carrot e Youkoso!! 2.2", "system": "gbc", "crc": ["2267360B"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0"}]},
+{"game": "Pia Carrot e Youkoso!! 2.2", "system": "gbc", "crc": ["2267360B"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0.1"}]},
 {"game": "Picross 2", "system": "gb", "crc": ["F5AA5902"], "english": "patch", "patches": [{"by": "Eric (Studio40A)", "version": "3", "status": "complete", "url": "https://eric-studio40a.itch.io/marios-picross-2-english-translation-french-patch"}, {"by": "Zed", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/2303/"}]},
 {"game": "Pingu - Sekai de 1ban Genki na Penguin", "system": "gb", "crc": ["A8DD80C6"], "english": "none", "patches": []},
 {"game": "Pocket Bass Fishing", "system": "gb", "crc": ["2C88F996"], "english": "none", "patches": []},
