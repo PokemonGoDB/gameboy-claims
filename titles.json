@@ -674,7 +674,7 @@
 {"game": "Raku x Raku - Mishin", "system": "gbc", "crc": ["0BA0711B"], "english": "none", "patches": []},
 {"game": "Raku x Raku - Moji", "system": "gbc", "crc": ["ABE58A8B"], "english": "none", "patches": []},
 {"game": "Ranma 1-2", "system": "gb", "crc": ["4E05537E"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RanmaHalfGB_0.9"}]},
-{"game": "Ranma 1-2 - Kakugeki Mondou!!", "system": "gb", "crc": ["613E657A"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0"}]},
+{"game": "Ranma 1-2 - Kakugeki Mondou!!", "system": "gb", "crc": ["613E657A"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0.1"}]},
 {"game": "Ranma 1-2 - Netsuretsu Kakutou Hen", "system": "gb", "crc": ["D9D57151"], "english": "patch", "patches": [{"by": "jusenkyo", "version": "1.17", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "Ray-Thunder", "system": "gb", "crc": ["A00A9468"], "english": "none", "patches": []},
 {"game": "Real Pro Yakyuu! - Central League Hen", "system": "gbc", "crc": ["AFFF6BB9"], "english": "none", "patches": []},
