@@ -700,7 +700,7 @@
 {"game": "Sangokushi - Game Boy Ban 2", "system": "gbc", "crc": ["E787B44C"], "english": "none", "patches": []},
 {"game": "Sanrio Carnival", "system": "gb", "crc": ["48D8AB7A"], "english": "patch", "patches": [{"by": "Six Feet Under", "version": "1.2", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "Sanrio Carnival 2", "system": "gb", "crc": ["758C7B2A"], "english": "none", "patches": []},
-{"game": "Sanrio Timenet - Kako Hen", "system": "gbc", "crc": ["458B579D", "6555B740"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0"}]},
+{"game": "Sanrio Timenet - Kako Hen", "system": "gbc", "crc": ["458B579D", "6555B740"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.1"}]},
 {"game": "Sanrio Timenet - Mirai Hen", "system": "gbc", "crc": ["179DA7F3", "EFE51E17"], "english": "partial", "patches": [{"by": "Katalyst Translations", "version": "0.8", "status": "partial", "url": "https://www.romhacking.net/"}]},
 {"game": "Sanrio Uranai Party", "system": "gb", "crc": ["0D4C02A7", "D0687D9F"], "english": "none", "patches": []},
 {"game": "Scotland Yard", "system": "gb", "crc": ["4A0F5972"], "english": "none", "patches": []},
