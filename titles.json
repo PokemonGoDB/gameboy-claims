@@ -498,7 +498,7 @@
 {"game": "Mobile Golf", "system": "gbc", "crc": ["35FC5B32"], "english": "patch", "patches": [{"by": "marc_max", "version": "1.3", "status": "complete", "url": "https://github.com/marcrobledo/mobile-golf-translation"}]},
 {"game": "Mobile Trainer", "system": "gbc", "crc": ["7226EAD0"], "english": "none", "patches": []},
 {"game": "Mogu Mogu Gombo - Harukanaru Chou Ryouri Densetsu", "system": "gb", "crc": ["85C984F2"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogu-mogu-gombo-v1.0"}]},
-{"game": "Mogura de Pon!", "system": "gb", "crc": ["E1E3629F"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0"}]},
+{"game": "Mogura de Pon!", "system": "gb", "crc": ["E1E3629F"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0.1"}]},
 {"game": "Momoiro Zousan", "system": "gb", "crc": ["312C48A5"], "english": "none", "patches": [], "prototype": true, "japaneseTitle": "ももいろぞうさん"},
 {"game": "Momotarou Collection", "system": "gb", "crc": ["AD376905"], "english": "none", "patches": []},
 {"game": "Momotarou Collection 2", "system": "gb", "crc": ["562C8F7F"], "english": "none", "patches": []},
