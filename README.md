@@ -23,13 +23,12 @@ there within ten minutes.
 | **Mizuki Shigeru no Shin Youkaiden** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Muteki Ou Tri-Zenon** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Phantom Zona** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
-| **Pocket Pro Wrestling - Perfect Wrestler** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9) |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Super Doll Licca-chan - Kisekae Daisakusen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Super Me-Mail GB - Me-Mail Bear no Happy Mail Town** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-15 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+14 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 417 have no English patch, 20 only an unfinished one, 392 a complete English patch, and 39 are already in English.
 <!-- board:end -->
