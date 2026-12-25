@@ -29,7 +29,7 @@ there within ten minutes.
 
 13 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 427 have no English patch, 22 only an unfinished one, 380 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 426 have no English patch, 22 only an unfinished one, 381 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
