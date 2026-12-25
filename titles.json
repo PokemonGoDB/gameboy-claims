@@ -651,7 +651,7 @@
 {"game": "Pop'n Music GB - Disney Tunes", "system": "gbc", "crc": ["48C3C6EF"], "english": "none", "patches": []},
 {"game": "Popeye", "system": "gb", "crc": ["2FB4DA21"], "english": "native", "patches": []},
 {"game": "Power Pro GB", "system": "gb", "crc": ["2E123F5B", "71BEA855"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.1"}]},
-{"game": "Power Pro Kun Pocket", "system": "gbc", "crc": ["145540D8", "894D88F2"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.1"}]},
+{"game": "Power Pro Kun Pocket", "system": "gbc", "crc": ["145540D8", "894D88F2"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.3", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.3"}]},
 {"game": "Power Pro Kun Pocket 2", "system": "gbc", "crc": ["C2A4A3EB"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.2", "status": "complete", "url": "https://swanrevival.com/gameboy/power-pro-kun-pocket-2/"}]},
 {"game": "Pro Mahjong Kiwame GB", "system": "gb", "crc": ["6F5B6748"], "english": "none", "patches": []},
 {"game": "Pro Mahjong Kiwame II GB", "system": "gbc", "crc": ["14F91F86"], "english": "none", "patches": []},
