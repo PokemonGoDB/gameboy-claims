@@ -20,7 +20,7 @@
 {"game": "Animastar GB", "system": "gbc", "crc": ["B14920F0"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0"}]},
 {"game": "Another Bible", "system": "gb", "crc": ["4A486435"], "english": "patch", "patches": [{"by": "Aeon Genesis", "version": "1.01", "status": "complete", "url": "https://www.romhacking.net/translations/530/"}]},
 {"game": "Aoki Densetsu Shoot!", "system": "gb", "crc": ["08727760"], "english": "none", "patches": []},
-{"game": "Aqualife", "system": "gbc", "crc": ["E243FEB4"], "english": "none", "patches": []},
+{"game": "Aqualife", "system": "gbc", "crc": ["E243FEB4"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AqualifeGBC_0.9"}]},
 {"game": "Aretha", "system": "gb", "crc": ["1DB65649"], "english": "none", "patches": []},
 {"game": "Aretha II", "system": "gb", "crc": ["086E4FC5"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1"}]},
 {"game": "Aretha III", "system": "gb", "crc": ["430D3D6B"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.2", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.2"}]},
