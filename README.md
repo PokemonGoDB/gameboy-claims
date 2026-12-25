@@ -15,7 +15,6 @@ there within ten minutes.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
-| **Daiku no Gen-san - Robot Teikoku no Yabou** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaikuNoGensanGB_0.9) |  |
 | **Downtown - Nekketsu Koushinkyoku - Dokodemo Daiundoukai** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **From TV Animation Slam Dunk - Gakeppuchi no Kesshou League** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Jungle no Ouja Tar-chan** | Game Boy | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-24 | 2026-12-24 | none |  |
@@ -31,7 +30,7 @@ there within ten minutes.
 | **Super Gals! Kotobuki Ran 2 - Miracle Getting** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-24 | 2026-12-24 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-17 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+16 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 436 have no English patch, 19 only an unfinished one, 374 a complete English patch, and 39 are already in English.
 <!-- board:end -->
