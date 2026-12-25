@@ -576,7 +576,7 @@
 {"game": "Othello World", "system": "gb", "crc": ["64D13A6D"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1"}]},
 {"game": "Otogibanashi Taisen", "system": "gb", "crc": ["98500521"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://retroretold.com/gameboy/otogibanashi-taisen/"}]},
 {"game": "Ou Dorobou Jing - Angel Version", "system": "gbc", "crc": ["D47C0DCF"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.2", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.2"}]},
-{"game": "Ou Dorobou Jing - Devil Version", "system": "gbc", "crc": ["2A39A874"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.1"}]},
+{"game": "Ou Dorobou Jing - Devil Version", "system": "gbc", "crc": ["2A39A874"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.2", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.2"}]},
 {"game": "Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume", "system": "gbc", "crc": ["3F635A4F"], "english": "none", "patches": []},
 {"game": "Oyatsu Quiz Mogu Mogu Q", "system": "gb", "crc": ["79E05789"], "english": "none", "patches": []},
 {"game": "Pachi-Slot Hisshou Guide GB", "system": "gb", "crc": ["6EE0F7B9"], "english": "none", "patches": []},
