@@ -20,7 +20,6 @@ there within ten minutes.
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Kawaii Pet Shop Monogatari 2** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Koguru Guruguru - Guruguru to Nakayoshi** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
-| **Lode Runner - Domudomu Dan no Yabou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9) |  |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
 | **Minnie & Friends - Yume no Kuni o Sagashite** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Mizuki Shigeru no Shin Youkaiden** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
@@ -31,7 +30,7 @@ there within ten minutes.
 | **Super Me-Mail GB - Me-Mail Bear no Happy Mail Town** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-17 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+16 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 416 have no English patch, 20 only an unfinished one, 393 a complete English patch, and 39 are already in English.
 <!-- board:end -->
