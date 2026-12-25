@@ -428,7 +428,7 @@
 {"game": "Little Magic", "system": "gbc", "crc": ["CA38283D"], "english": "patch", "patches": [{"by": "Some Good Shit Translations", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "Little Master - Raikuban no Densetsu", "system": "gb", "crc": ["31CD9670"], "english": "patch", "patches": [{"by": "Zatos Hacks", "version": "1.00", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "Little Master 2 - Raikou no Kishi", "system": "gb", "crc": ["187DE7F8"], "english": "patch", "patches": [{"by": "DrBlackbarn, DeMille", "version": "1.00", "status": "complete", "url": "https://romhack.ing/database/content/entry/jtYLMwBcTZKveaMkt6pa6Q/littlemaster2-english-translation"}]},
-{"game": "Lode Runner - Domudomu Dan no Yabou", "system": "gbc", "crc": ["ECEAB84E"], "english": "none", "patches": []},
+{"game": "Lode Runner - Domudomu Dan no Yabou", "system": "gbc", "crc": ["ECEAB84E"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9"}]},
 {"game": "Lodoss-tou Senki - Eiyuu Kishiden GB", "system": "gbc", "crc": ["66E166BB"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0.1"}]},
 {"game": "Loppi Puzzle Magazine - Hirameku Puzzle Dai-2-gou", "system": "gbc", "crc": ["29E193C5", "D54D5836"], "english": "none", "patches": []},
 {"game": "Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou", "system": "gbc", "crc": ["065A3BF5", "E078D9F8"], "english": "none", "patches": []},
