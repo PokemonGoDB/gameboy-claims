@@ -71,7 +71,7 @@ complete.
 machine translation added in step 6 is for a different game); all three Yu-Gi-Oh! Duel Monsters 4 versions got
 nyuutsu's translation (Romhacking.net 7700); and the Wizardry Gaiden games got notes (recoloring patch wanted; the
 Gaiden II and III translations are reported weak, so they are retranslation candidates). Medarot 4's Cash Medal Chameleon patch (a dated build, 20250205) is
-unfinished, so both versions are partial. Jungle Wars's Bastien Gorissen (Grungi) patch (previously imported as a dated 20250110 build) is also unfinished (v0.2.1 on GitHub covers the intro, menus, and early game through recruiting Sasuke), so it is marked partial.
+unfinished, so both versions are partial. Jungle Wars's Bastien Gorissen (Grungi) patch (previously imported as a dated 20250110 build) is also unfinished (v0.2.1 on GitHub covers the intro, menus, and early game through recruiting Sasuke), so it is marked partial. Pocket Love's jgensler8 v1.1.0 patch is kept listed and marked partial with a note so it stays open for a retranslation or script re-edit following player reports of stiff dialogue, minor typos, and formatting quirks.
 
 **Links:** a patch with no page of its own links the game's RetroGameTalk page, or Romhacking.net when that's where it
 was found. Patches found only in the T-En ROM collection may have no link.
