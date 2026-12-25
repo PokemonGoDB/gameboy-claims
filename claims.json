@@ -2,16 +2,6 @@
   "schema": 1,
   "claims": [
     {
-      "game": "Animal Breeder",
-      "system": "Game Boy",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-24",
-      "updated": "2026-12-24",
-      "note": ""
-    },
-    {
       "game": "Bikkuriman 2000 - Charging Card GB",
       "system": "Game Boy Color",
       "who": "AdamIssa1995",
@@ -92,16 +82,6 @@
       "note": ""
     },
     {
-      "game": "Magical Taruruuto-kun",
-      "system": "Game Boy",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-24",
-      "updated": "2026-12-24",
-      "note": ""
-    },
-    {
       "game": "Medarot 3 - Kabuto Version",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
@@ -133,16 +113,6 @@
     },
     {
       "game": "Mini 4 Boy II",
-      "system": "Game Boy",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-24",
-      "updated": "2026-12-24",
-      "note": ""
-    },
-    {
-      "game": "Pocket Densha",
       "system": "Game Boy",
       "who": "mariovirgili",
       "language": "English",
@@ -199,26 +169,6 @@
       "status": "working",
       "since": "2026-12-15",
       "updated": "2026-12-15",
-      "note": ""
-    },
-    {
-      "game": "Tsuri Sensei",
-      "system": "Game Boy",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-24",
-      "updated": "2026-12-24",
-      "note": ""
-    },
-    {
-      "game": "Welcome Nakayoshi Park",
-      "system": "Game Boy",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-24",
-      "updated": "2026-12-24",
       "note": ""
     }
   ]
