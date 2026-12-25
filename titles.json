@@ -331,7 +331,7 @@
 {"game": "Itsudemo! Nyan to Wonderful", "system": "gb", "crc": ["1C4D3665"], "english": "none", "patches": []},
 {"game": "J.League Big Wave Soccer", "system": "gb", "crc": ["CDD02F22"], "english": "none", "patches": []},
 {"game": "J.League Excite Stage GB", "system": "gbc", "crc": ["B3F38F16"], "english": "none", "patches": []},
-{"game": "J.League Excite Stage Tactics", "system": "gbc", "crc": ["558F4631"], "english": "none", "patches": []},
+{"game": "J.League Excite Stage Tactics", "system": "gbc", "crc": ["558F4631"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9"}]},
 {"game": "J.League Fighting Soccer - The King of Ace Strikers", "system": "gb", "crc": ["17608642"], "english": "none", "patches": []},
 {"game": "J.League Live 95", "system": "gb", "crc": ["F0321342"], "english": "none", "patches": []},
 {"game": "J.League Winning Goal", "system": "gb", "crc": ["ADB46F9C"], "english": "none", "patches": []},
