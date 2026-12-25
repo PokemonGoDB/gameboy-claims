@@ -308,7 +308,7 @@
 {"game": "Hiden Inyou Kikouhou - Ca Da", "system": "gb", "crc": ["9234EEAB"], "english": "none", "patches": []},
 {"game": "Higashio Osamu Kanshuu Pro Yakyuu Stadium '91", "system": "gb", "crc": ["420881AE"], "english": "none", "patches": []},
 {"game": "Higashio Osamu Kanshuu Pro Yakyuu Stadium '92", "system": "gb", "crc": ["71559BA0"], "english": "none", "patches": []},
-{"game": "Hiryuu no Ken - Retsuden GB", "system": "gbc", "crc": ["BDAE91E8"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0"}]},
+{"game": "Hiryuu no Ken - Retsuden GB", "system": "gbc", "crc": ["BDAE91E8"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0.1"}]},
 {"game": "Hissatsu Pachinko Boy - CR Monster House", "system": "gbc", "crc": ["70F10315"], "english": "none", "patches": []},
 {"game": "Hitori de Dekirumon! - Cooking Densetsu", "system": "gb", "crc": ["59DB5E75"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dekirumon-v1.0"}]},
 {"game": "Hon Shougi", "system": "gb", "crc": ["6C407EED"], "english": "none", "patches": []},
