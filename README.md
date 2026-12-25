@@ -17,6 +17,7 @@ there within ten minutes.
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de!** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Doraemon - Aruke Aruke Labyrinth** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
+| **From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou!** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | [Star Trinket v9 (unfinished)](https://retrogametalk.com/repo/gameboy-color-roms/from-tv-animation-one-piece-yume-no-luffy-kaizokudan-tanjou-english-patched/) |  |
 | **Golf Ou - The King of Golf** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **J.League Excite Stage Tactics** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Jinsei Game - Tomodachi Takusan Tsukurou yo!** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
@@ -28,13 +29,14 @@ there within ten minutes.
 | **Mizuki Shigeru no Shin Youkaiden** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Muteki Ou Tri-Zenon** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Phantom Zona** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
+| **Pocket Love** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | [jgensler8 v1.1.0 (unfinished)](https://github.com/jgensler8/pocket-love-tools) |  |
 | **Pocket Pro Wrestling - Perfect Wrestler** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Super Doll Licca-chan - Kisekae Daisakusen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Super Me-Mail GB - Me-Mail Bear no Happy Mail Town** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-25 | 2026-12-25 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-20 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+22 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 423 have no English patch, 22 only an unfinished one, 384 a complete English patch, and 39 are already in English.
 <!-- board:end -->
