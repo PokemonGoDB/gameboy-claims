@@ -697,7 +697,7 @@
 {"game": "Same Game", "system": "gb", "crc": ["70393C0F"], "english": "none", "patches": []},
 {"game": "Samurai Kid", "system": "gbc", "crc": ["44A9DDFB"], "english": "patch", "patches": [{"by": "FlyingClimber & ProstatePunch & Marc_Max", "version": "1.0", "status": "complete", "url": "https://retrogametalk.com/repo/gameboy-color-roms/samurai-kid-japan/"}]},
 {"game": "Sangokushi - Game Boy Ban", "system": "gb", "crc": ["83706E92"], "english": "none", "patches": []},
-{"game": "Sangokushi - Game Boy Ban 2", "system": "gbc", "crc": ["E787B44C"], "english": "none", "patches": []},
+{"game": "Sangokushi - Game Boy Ban 2", "system": "gbc", "crc": ["E787B44C"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Sangokushi2GBC_0.9"}]},
 {"game": "Sanrio Carnival", "system": "gb", "crc": ["48D8AB7A"], "english": "patch", "patches": [{"by": "Six Feet Under", "version": "1.2", "status": "complete", "url": "https://www.romhacking.net/"}]},
 {"game": "Sanrio Carnival 2", "system": "gb", "crc": ["758C7B2A"], "english": "none", "patches": []},
 {"game": "Sanrio Timenet - Kako Hen", "system": "gbc", "crc": ["458B579D", "6555B740"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.1"}]},
