@@ -163,7 +163,7 @@
 {"game": "Double Yakuman", "system": "gb", "crc": ["252C32B5"], "english": "none", "patches": []},
 {"game": "Double Yakuman II", "system": "gb", "crc": ["A3D77A55"], "english": "none", "patches": []},
 {"game": "Double Yakuman Jr.", "system": "gb", "crc": ["34AC7268"], "english": "none", "patches": []},
-{"game": "Downtown - Nekketsu Koushinkyoku - Dokodemo Daiundoukai", "system": "gb", "crc": ["82511A8F"], "english": "none", "patches": []},
+{"game": "Downtown - Nekketsu Koushinkyoku - Dokodemo Daiundoukai", "system": "gb", "crc": ["82511A8F"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/daiundoukai-v1.0"}]},
 {"game": "Downtown Special - Kunio-kun no Jidaigeki Da yo Zenin Shuugou!", "system": "gb", "crc": ["229E9113"], "english": "patch", "patches": [{"by": "Squirrel", "version": "", "status": "complete", "url": "https://www.romhacking.net/"}, {"by": "Lando", "version": "1.0", "status": "partial", "url": "https://www.romhacking.net/translations/1219/"}]},
 {"game": "Dr. Rin ni Kiitemite! - Koi no Rin Fuusui", "system": "gbc", "crc": ["EC168A61"], "english": "none", "patches": []},
 {"game": "Dragon Ball Z - Gokuu Gekitouden", "system": "gb", "crc": ["FF3C027D"], "english": "patch", "patches": [{"by": "Tsathiago", "version": "", "status": "complete", "url": "https://github.com/thiagotsda/dbz-geki-gb"}, {"by": "Spun Web Translations", "version": "0.1", "status": "partial", "url": "https://www.romhacking.net/translations/1740/"}, {"by": "WyndCrosser", "version": "0.05", "status": "partial", "url": "https://www.romhacking.net/translations/1809/"}]},
