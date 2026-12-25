@@ -52,16 +52,6 @@
       "note": ""
     },
     {
-      "game": "Medarot 3 - Kabuto Version",
-      "system": "Game Boy Color",
-      "who": "PokemonGoDB",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-24",
-      "updated": "2026-12-24",
-      "note": "v1.0.2 fix (Drive A/B/C labels)"
-    },
-    {
       "game": "Medarot 3 - Kuwagata Version",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
