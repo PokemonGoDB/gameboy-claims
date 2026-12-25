@@ -393,7 +393,7 @@
 {"game": "Kidou Keisatsu Patlabor - Nerawareta Machi 1990", "system": "gb", "crc": ["C7F7F0AC"], "english": "patch", "patches": [{"by": "JamesClark1989", "version": "1.0", "status": "complete", "url": "https://github.com/JamesClark1989/game_translations/tree/main/patlabor-gb"}]},
 {"game": "Kidou Senkan Nadesico - Ruri Ruri Mahjong", "system": "gbc", "crc": ["6427CD7A"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1"}]},
 {"game": "Kikansha Thomas - Sodor-tou no Nakama-tachi", "system": "gbc", "crc": ["223BB19C"], "english": "patch", "patches": [{"by": "zbesst", "version": "", "status": "complete", "url": "https://www.romhacking.net/"}]},
-{"game": "Kikou Keisatsu Metal Jack", "system": "gb", "crc": ["F3CC5E62"], "english": "none", "patches": []},
+{"game": "Kikou Keisatsu Metal Jack", "system": "gb", "crc": ["F3CC5E62"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/metal-jack-v1.0"}]},
 {"game": "Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou", "system": "gbc", "crc": ["DE52FFDC"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0"}]},
 {"game": "Kingyo Chuuihou! - Wapiko no Wakuwaku Stamp Rally!", "system": "gb", "crc": ["E69A6F0A"], "english": "none", "patches": []},
 {"game": "Kingyo Chuuihou! 2 - Gyopi-chan o Sagase!", "system": "gb", "crc": ["F3CCADC3"], "english": "none", "patches": []},
