@@ -492,7 +492,7 @@
 {"game": "Mini Yonku GB Let's & Go!! - All-Star Battle Max", "system": "gb", "crc": ["97EBD21D"], "english": "none", "patches": []},
 {"game": "Mini-Putt", "system": "gb", "crc": ["33CD7550"], "english": "native", "patches": []},
 {"game": "Minna no Shougi - Shokyuu Hen", "system": "gbc", "crc": ["5CB4FC8A", "F766015A"], "english": "none", "patches": []},
-{"game": "Minnie & Friends - Yume no Kuni o Sagashite", "system": "gbc", "crc": ["D47AE577"], "english": "none", "patches": []},
+{"game": "Minnie & Friends - Yume no Kuni o Sagashite", "system": "gbc", "crc": ["D47AE577"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnieFriendsGBC_0.9"}]},
 {"game": "Miracle Adventure of Esparks - Ushinawareta Seiseki Perivron", "system": "gb", "crc": ["B3AD9B76"], "english": "none", "patches": []},
 {"game": "Mizuki Shigeru no Shin Youkaiden", "system": "gbc", "crc": ["FC1F100F"], "english": "none", "patches": []},
 {"game": "Mobile Golf", "system": "gbc", "crc": ["35FC5B32"], "english": "patch", "patches": [{"by": "marc_max", "version": "1.3", "status": "complete", "url": "https://github.com/marcrobledo/mobile-golf-translation"}]},
