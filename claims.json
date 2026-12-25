@@ -2,16 +2,6 @@
   "schema": 1,
   "claims": [
     {
-      "game": "Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-25",
-      "updated": "2026-12-25",
-      "note": ""
-    },
-    {
       "game": "Bakuten Shoot Beyblade",
       "system": "Game Boy Color",
       "who": "mariovirgili",
