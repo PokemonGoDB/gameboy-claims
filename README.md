@@ -14,7 +14,7 @@ there within ten minutes.
 | Game | System | Who | Language | Status | Since | Last update | English patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
-| **Burger Paradise International** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
+| **Burger Paradise International** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerParadiseGBC_0.9) |  |
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Dr. Rin ni Kiitemite! - Koi no Rin Fuusui** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
 | **Hajimari no Mori** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
@@ -28,7 +28,7 @@ there within ten minutes.
 
 12 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 403 have no English patch, 20 only an unfinished one, 406 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 402 have no English patch, 20 only an unfinished one, 407 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
