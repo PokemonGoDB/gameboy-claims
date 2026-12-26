@@ -517,7 +517,7 @@
 {"game": "Monster Traveler", "system": "gbc", "crc": ["F60A376E"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9"}]},
 {"game": "Monster Truck", "system": "gb", "crc": ["ABF9B517"], "english": "native", "patches": []},
 {"game": "Mr. Go no Baken Tekichuu Jutsu", "system": "gb", "crc": ["EADAF1E7"], "english": "none", "patches": []},
-{"game": "Muteki Ou Tri-Zenon", "system": "gbc", "crc": ["0BAB7A61"], "english": "none", "patches": []},
+{"game": "Muteki Ou Tri-Zenon", "system": "gbc", "crc": ["0BAB7A61"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TriZenonGBC_0.9"}]},
 {"game": "Nada Asatarou & Kojima Takeo no Jissen Mahjong Kyoushitsu", "system": "gb", "crc": ["9D335162"], "english": "none", "patches": []},
 {"game": "Nada Asatarou no Powerful Mahjong - Tsugi no Itte 100 Dai", "system": "gb", "crc": ["B4DD8E6A"], "english": "none", "patches": []},
 {"game": "Nakajima Satoru - F-1 Hero GB - World Championship '91", "system": "gb", "crc": ["E00EBC44"], "english": "none", "patches": []},
