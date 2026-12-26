@@ -2,36 +2,6 @@
   "schema": 1,
   "claims": [
     {
-      "game": "Beatmania GB",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-25",
-      "updated": "2026-12-25",
-      "note": ""
-    },
-    {
-      "game": "Beatmania GB - Gotcha Mix 2",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-25",
-      "updated": "2026-12-25",
-      "note": ""
-    },
-    {
-      "game": "Beatmania GB 2 - Gotcha Mix",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-25",
-      "updated": "2026-12-25",
-      "note": ""
-    },
-    {
       "game": "Bikkuriman 2000 - Charging Card GB",
       "system": "Game Boy Color",
       "who": "AdamIssa1995",
