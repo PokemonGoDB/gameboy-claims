@@ -17,7 +17,6 @@ there within ten minutes.
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Doki x Doki Sasete!!** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
 | **Dr. Rin ni Kiitemite! - Koi no Rin Fuusui** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
-| **Hajimari no Mori** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9) |  |
 | **Hamster Monogatari GB + Magi Ham no Mahou Shoujo** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
 | **Hamster Paradise 3** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
 | **Love Hina Pocket** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
@@ -25,7 +24,7 @@ there within ten minutes.
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-11 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+10 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 395 have no English patch, 20 only an unfinished one, 414 a complete English patch, and 39 are already in English.
 <!-- board:end -->
