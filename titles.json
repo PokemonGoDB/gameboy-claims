@@ -69,7 +69,7 @@
 {"game": "Bouken! Dondoko Shima", "system": "gbc", "crc": ["5FE759C7"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9"}]},
 {"game": "Brave Saga - Shinshou Astaria", "system": "gbc", "crc": ["5D5D294A"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0"}]},
 {"game": "Burger Burger Pocket - Hamburger Simulation", "system": "gbc", "crc": ["1ABCEDBE"], "english": "none", "patches": []},
-{"game": "Burger Paradise International", "system": "gbc", "crc": ["9092B0EB"], "english": "none", "patches": []},
+{"game": "Burger Paradise International", "system": "gbc", "crc": ["9092B0EB"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerParadiseGBC_0.9"}]},
 {"game": "Burning Paper", "system": "gb", "crc": ["88F8C991"], "english": "native", "patches": []},
 {"game": "Capcom Quiz - Hatena no Daibouken", "system": "gb", "crc": ["8042AFC5"], "english": "none", "patches": []},
 {"game": "Captain Tsubasa J - Zenkoku Seiha e no Chousen", "system": "gb", "crc": ["33A1E1CF"], "english": "none", "patches": []},
