@@ -12,6 +12,16 @@
       "note": "0.9 beta released, working toward 1.0"
     },
     {
+      "game": "Burger Paradise International",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-26",
+      "updated": "2026-12-26",
+      "note": ""
+    },
+    {
       "game": "Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai",
       "system": "Game Boy Color",
       "who": "cyboar",
@@ -19,6 +29,46 @@
       "status": "working",
       "since": "2026-12-22",
       "updated": "2026-12-22",
+      "note": ""
+    },
+    {
+      "game": "Dr. Rin ni Kiitemite! - Koi no Rin Fuusui",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-26",
+      "updated": "2026-12-26",
+      "note": ""
+    },
+    {
+      "game": "Hajimari no Mori",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-26",
+      "updated": "2026-12-26",
+      "note": ""
+    },
+    {
+      "game": "Hamster Monogatari GB + Magi Ham no Mahou Shoujo",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-26",
+      "updated": "2026-12-26",
+      "note": ""
+    },
+    {
+      "game": "Hamster Paradise 3",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-26",
+      "updated": "2026-12-26",
       "note": ""
     },
     {
@@ -32,6 +82,26 @@
       "note": "0.9.5 beta released, working toward 1.0"
     },
     {
+      "game": "Metamode",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-26",
+      "updated": "2026-12-26",
+      "note": ""
+    },
+    {
+      "game": "Nakayoshi Cooking Series 2 - Oishii Panya-san",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-26",
+      "updated": "2026-12-26",
+      "note": ""
+    },
+    {
       "game": "Phantom Zona",
       "system": "Game Boy Color",
       "who": "mariovirgili",
@@ -39,6 +109,16 @@
       "status": "working",
       "since": "2026-12-25",
       "updated": "2026-12-25",
+      "note": ""
+    },
+    {
+      "game": "Pocket Puyo Puyo-n",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-26",
+      "updated": "2026-12-26",
       "note": ""
     },
     {
@@ -59,6 +139,26 @@
       "status": "working",
       "since": "2026-12-15",
       "updated": "2026-12-15",
+      "note": ""
+    },
+    {
+      "game": "Watashi no Kitchen",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-26",
+      "updated": "2026-12-26",
+      "note": ""
+    },
+    {
+      "game": "Watashi no Restaurant",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-26",
+      "updated": "2026-12-26",
       "note": ""
     }
   ]
