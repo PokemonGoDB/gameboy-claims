@@ -408,7 +408,7 @@
 {"game": "Kiteretsu Daihyakka - Bouken Ooedo Juraki", "system": "gb", "crc": ["D53548B0"], "english": "none", "patches": []},
 {"game": "Kizuchi da Quiz da Gen-san da!", "system": "gb", "crc": ["74A52399"], "english": "none", "patches": []},
 {"game": "Klax", "system": "gb", "crc": ["B4955889"], "english": "native", "patches": [], "note": "Hudson Soft’s 1990 cartridge has English menus. Mindscape published a different Game Boy port overseas.", "note_ja": "ハドソンの1990年版はメニューが英語です。海外でマインドスケープが発売したゲームボーイ版とは別の移植です。"},
-{"game": "Koguru Guruguru - Guruguru to Nakayoshi", "system": "gbc", "crc": ["D6050F64"], "english": "none", "patches": []},
+{"game": "Koguru Guruguru - Guruguru to Nakayoshi", "system": "gbc", "crc": ["D6050F64"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9"}]},
 {"game": "Koi wa Kakehiki", "system": "gb", "crc": ["F3E1E652"], "english": "none", "patches": []},
 {"game": "Konami GB Collection Vol.1", "system": "gb", "crc": ["992CD78F"], "english": "none", "patches": [], "note": "European Vol. 1 has the four games but omits the Japanese Tokimeki Memorial guide.", "note_ja": "欧州版Vol.1には同じ4作品が収録されていますが、日本版の『ときめきメモリアル』の案内役は登場しません。"},
 {"game": "Konami GB Collection Vol.2", "system": "gb", "crc": ["C3B318CD"], "english": "none", "patches": [], "note": "European Vol. 3 has the four games but omits the Japanese Tokimeki Memorial guide.", "note_ja": "欧州版Vol.3には同じ4作品が収録されていますが、日本版の『ときめきメモリアル』の案内役は登場しません。"},
