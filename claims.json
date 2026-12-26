@@ -130,26 +130,6 @@
       "since": "2026-12-15",
       "updated": "2026-12-15",
       "note": ""
-    },
-    {
-      "game": "Watashi no Kitchen",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-26",
-      "updated": "2026-12-26",
-      "note": ""
-    },
-    {
-      "game": "Watashi no Restaurant",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-26",
-      "updated": "2026-12-26",
-      "note": ""
     }
   ]
 }
