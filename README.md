@@ -25,12 +25,12 @@ there within ten minutes.
 | **Metamode** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
 | **Pocket Puyo Puyo-n** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
-| **Sweet Ange** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
+| **Sweet Ange** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SweetAngeGBC_0.9) |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
 14 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 399 have no English patch, 20 only an unfinished one, 410 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 398 have no English patch, 20 only an unfinished one, 411 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
