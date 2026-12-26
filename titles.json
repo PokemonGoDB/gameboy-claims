@@ -522,7 +522,7 @@
 {"game": "Nada Asatarou no Powerful Mahjong - Tsugi no Itte 100 Dai", "system": "gb", "crc": ["B4DD8E6A"], "english": "none", "patches": []},
 {"game": "Nakajima Satoru - F-1 Hero GB - World Championship '91", "system": "gb", "crc": ["E00EBC44"], "english": "none", "patches": []},
 {"game": "Nakayoshi Cooking Series 1 - Oishii Cake-ya-san", "system": "gbc", "crc": ["E5C9569A"], "english": "none", "patches": []},
-{"game": "Nakayoshi Cooking Series 2 - Oishii Panya-san", "system": "gbc", "crc": ["B9FA3CE4"], "english": "none", "patches": []},
+{"game": "Nakayoshi Cooking Series 2 - Oishii Panya-san", "system": "gbc", "crc": ["B9FA3CE4"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiPanyasanGBC_0.9"}]},
 {"game": "Nakayoshi Cooking Series 3 - Tanoshii Obentou", "system": "gbc", "crc": ["DD7666CE"], "english": "none", "patches": []},
 {"game": "Nakayoshi Cooking Series 4 - Tanoshii Dessert", "system": "gbc", "crc": ["7E5C8542"], "english": "none", "patches": []},
 {"game": "Nakayoshi Cooking Series 5 - Cake o Tsukurou", "system": "gbc", "crc": ["C04539F8"], "english": "none", "patches": []},
