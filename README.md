@@ -18,7 +18,6 @@ there within ten minutes.
 | **Chee-Chai Alien** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-27 | 2026-12-27 | none |  |
 | **Dr. Rin ni Kiitemite! - Koi no Rin Fuusui** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
 | **Hamster Paradise** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-27 | 2026-12-27 | none |  |
-| **Hamster Paradise 4** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-27 | 2026-12-27 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9) |  |
 | **Love Hina Pocket** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
 | **Meitantei Conan - Chika Yuuenchi Satsujin Jiken** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-27 | 2026-12-27 | none |  |
@@ -26,7 +25,7 @@ there within ten minutes.
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-12 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+11 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 390 have no English patch, 20 only an unfinished one, 419 a complete English patch, and 39 are already in English.
 <!-- board:end -->
