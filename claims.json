@@ -22,6 +22,16 @@
       "note": ""
     },
     {
+      "game": "Chee-Chai Alien",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-27",
+      "updated": "2026-12-27",
+      "note": ""
+    },
+    {
       "game": "Dr. Rin ni Kiitemite! - Koi no Rin Fuusui",
       "system": "Game Boy Color",
       "who": "mariovirgili",
@@ -32,6 +42,26 @@
       "note": ""
     },
     {
+      "game": "Hamster Paradise",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-27",
+      "updated": "2026-12-27",
+      "note": ""
+    },
+    {
+      "game": "Hamster Paradise 2",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-27",
+      "updated": "2026-12-27",
+      "note": ""
+    },
+    {
       "game": "Hamster Paradise 3",
       "system": "Game Boy Color",
       "who": "mariovirgili",
@@ -39,6 +69,16 @@
       "status": "working",
       "since": "2026-12-26",
       "updated": "2026-12-26",
+      "note": ""
+    },
+    {
+      "game": "Hamster Paradise 4",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-27",
+      "updated": "2026-12-27",
       "note": ""
     },
     {
@@ -60,6 +100,16 @@
       "since": "2026-12-14",
       "updated": "2026-12-14",
       "note": "0.9.5 beta released, working toward 1.0"
+    },
+    {
+      "game": "Nakayoshi Cooking Series 1 - Oishii Cake-ya-san",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-27",
+      "updated": "2026-12-27",
+      "note": ""
     },
     {
       "game": "Space-Net - Cosmo Neo",
