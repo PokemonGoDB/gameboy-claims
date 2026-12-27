@@ -290,7 +290,7 @@
 {"game": "Hamster Monogatari GB + Magi Ham no Mahou Shoujo", "system": "gbc", "crc": ["ABD59939"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterMonogatariMagiHamGBC_0.9"}]},
 {"game": "Hamster Paradise", "system": "gbc", "crc": ["F520CB19"], "english": "none", "patches": []},
 {"game": "Hamster Paradise 2", "system": "gbc", "crc": ["542C78B6", "B9E1F3B0"], "english": "none", "patches": []},
-{"game": "Hamster Paradise 3", "system": "gbc", "crc": ["14CAC67C"], "english": "none", "patches": []},
+{"game": "Hamster Paradise 3", "system": "gbc", "crc": ["14CAC67C"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9"}]},
 {"game": "Hamster Paradise 4", "system": "gbc", "crc": ["C460DC88"], "english": "none", "patches": []},
 {"game": "Hana Yori Dango - Another Love Story", "system": "gbc", "crc": ["469F0284"], "english": "none", "patches": []},
 {"game": "Hanasaka Tenshi Tenten-kun no Beat Breaker", "system": "gbc", "crc": ["6E988C07"], "english": "none", "patches": []},
