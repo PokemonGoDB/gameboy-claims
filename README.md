@@ -16,14 +16,11 @@ there within ten minutes.
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Dr. Rin ni Kiitemite! - Koi no Rin Fuusui** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-26 | 2026-12-26 | none |  |
-| **Honkaku Shougi - Shougi Ou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-28 | 2026-12-28 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9) |  |
-| **Honkaku Taisen Shougi Ayumu** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-28 | 2026-12-28 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuTaisenShougiAyumuGBC_0.9) |  |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
-| **Sakata Gorou Kudan no Renju Kyoushitsu** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-28 | 2026-12-28 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SakataGorouRenjuGBC_0.9) |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-9 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+6 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 364 have no English patch, 21 only an unfinished one, 444 a complete English patch, and 39 are already in English.
 <!-- board:end -->
