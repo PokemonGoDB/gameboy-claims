@@ -355,7 +355,7 @@
 {"game": "Jungle no Ouja Tar-chan", "system": "gb", "crc": ["96555E9A"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tar-chan-v1.0"}]},
 {"game": "Jungle Wars", "system": "gb", "crc": ["2AD46AC7"], "english": "partial", "patches": [{"by": "Bastien Gorissen", "version": "0.2.1", "status": "partial", "url": "https://github.com/grungi-ankhfire/gbromhack/releases/tag/0.2.1"}], "note": "Bastien Gorissen (Grungi)’s v0.2.1 patch only covers the opening credits, menus, and early game through recruiting Sasuke.", "note_ja": "Bastien Gorissen（Grungi）氏のv0.2.1パッチは、オープニングクレジットやメニュー、サスケが仲間になる序盤までのみの未完成版です。"},
 {"game": "Juukou Senki Bullet Battlers", "system": "gbc", "crc": ["4039C187"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9"}]},
-{"game": "K.O. - The Pro Boxing", "system": "gbc", "crc": ["69F08C89"], "english": "none", "patches": []},
+{"game": "K.O. - The Pro Boxing", "system": "gbc", "crc": ["69F08C89"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KOTheProBoxingGBC_0.9"}]},
 {"game": "Kachiuma Yosou Keiba Kizoku", "system": "gb", "crc": ["A57E1AC1"], "english": "none", "patches": []},
 {"game": "Kachiuma Yosou Keiba Kizoku EX '94", "system": "gb", "crc": ["D4319169"], "english": "none", "patches": []},
 {"game": "Kachiuma Yosou Keiba Kizoku EX '95", "system": "gb", "crc": ["9C6A4918"], "english": "none", "patches": []},
