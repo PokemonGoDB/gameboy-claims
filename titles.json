@@ -646,7 +646,7 @@
 {"game": "Pokemon Picross", "system": "gbc", "crc": ["CF647F4B"], "english": "patch", "patches": [{"by": "LeonarthCG", "version": "1.0", "status": "complete", "url": "https://github.com/LeonarthCG/POKEPICROSS_Translation"}], "prototype": true, "japaneseTitle": "ポケモンピクロス", "aka": ["Pokémon Picross"]},
 {"game": "Pokonyan! - Yume no Daibouken", "system": "gb", "crc": ["61C34232"], "english": "none", "patches": []},
 {"game": "Ponta to Hinako no Chindouchuu - Yuujou Hen", "system": "gb", "crc": ["058B3DAB"], "english": "none", "patches": []},
-{"game": "Pop'n Music GB", "system": "gbc", "crc": ["07E6CA95"], "english": "none", "patches": []},
+{"game": "Pop'n Music GB", "system": "gbc", "crc": ["07E6CA95"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicGBC_0.9"}]},
 {"game": "Pop'n Music GB - Animation Melody", "system": "gbc", "crc": ["9B2429A7"], "english": "none", "patches": []},
 {"game": "Pop'n Music GB - Disney Tunes", "system": "gbc", "crc": ["48C3C6EF"], "english": "none", "patches": []},
 {"game": "Popeye", "system": "gb", "crc": ["2FB4DA21"], "english": "native", "patches": []},
