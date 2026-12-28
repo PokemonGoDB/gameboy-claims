@@ -124,7 +124,7 @@
 {"game": "Dance Dance Revolution GB - Disney Mix", "system": "gbc", "crc": ["B31A59BF"], "english": "none", "patches": []},
 {"game": "Dance Dance Revolution GB 2", "system": "gbc", "crc": ["565FEC36"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB2_0.9"}]},
 {"game": "Dance Dance Revolution GB 3", "system": "gbc", "crc": ["58F26F36"], "english": "none", "patches": []},
-{"game": "Dancing Furby", "system": "gbc", "crc": ["3263F692"], "english": "none", "patches": []},
+{"game": "Dancing Furby", "system": "gbc", "crc": ["3263F692"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DancingFurbyGBC_0.9"}]},
 {"game": "Data-Navi Pro Yakyuu", "system": "gbc", "crc": ["C958AD75"], "english": "none", "patches": []},
 {"game": "Data-Navi Pro Yakyuu 2", "system": "gbc", "crc": ["96071AD0"], "english": "none", "patches": []},
 {"game": "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite", "system": "gbc", "crc": ["0FD34427"], "english": "none", "patches": []},
