@@ -316,7 +316,7 @@
 {"game": "Honkaku Hanafuda GB", "system": "gbc", "crc": ["05DCBD55"], "english": "patch", "patches": [{"by": "nyuutsu", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/8346/"}]},
 {"game": "Honkaku Shougi - Shougi Ou", "system": "gbc", "crc": ["3A96E868"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.1", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9"}]},
 {"game": "Honkaku Taisen Shougi Ayumu", "system": "gbc", "crc": ["89140949"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuTaisenShougiAyumuGBC_0.9"}]},
-{"game": "Honkaku Yonin Uchi Mahjong - Mahjong Ou", "system": "gbc", "crc": ["8ED4BBBA"], "english": "none", "patches": []},
+{"game": "Honkaku Yonin Uchi Mahjong - Mahjong Ou", "system": "gbc", "crc": ["8ED4BBBA"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongOuGBC_0.9"}]},
 {"game": "Honmei Boy", "system": "gb", "crc": ["0D255D59"], "english": "none", "patches": []},
 {"game": "Honoo no Toukyuuji - Dodge Danpei", "system": "gb", "crc": ["BA595897"], "english": "none", "patches": []},
 {"game": "Hunter x Hunter - Hunter no Keifu", "system": "gbc", "crc": ["A1361642"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0"}]},
