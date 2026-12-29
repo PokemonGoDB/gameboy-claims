@@ -293,7 +293,7 @@
 {"game": "Hamster Paradise 3", "system": "gbc", "crc": ["14CAC67C"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.1", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9"}]},
 {"game": "Hamster Paradise 4", "system": "gbc", "crc": ["C460DC88"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9"}]},
 {"game": "Hana Yori Dango - Another Love Story", "system": "gbc", "crc": ["469F0284"], "english": "none", "patches": []},
-{"game": "Hanasaka Tenshi Tenten-kun no Beat Breaker", "system": "gbc", "crc": ["6E988C07"], "english": "none", "patches": []},
+{"game": "Hanasaka Tenshi Tenten-kun no Beat Breaker", "system": "gbc", "crc": ["6E988C07"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TentenBeatBreakerGBC_0.9"}]},
 {"game": "Hayaoshi Quiz - Ouza Ketteisen", "system": "gb", "crc": ["60727BF9"], "english": "none", "patches": []},
 {"game": "Heisei Tensai Bakabon", "system": "gb", "crc": ["AC044E9A"], "english": "none", "patches": []},
 {"game": "Hello Kitty - Pocket Camera", "system": "gb", "crc": ["257AD445"], "english": "none", "patches": [], "prototype": true, "japaneseTitle": "ハローキティ ポケットカメラ", "aka": ["Hello Kitty Game Boy Camera"]},
