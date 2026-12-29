@@ -32,6 +32,26 @@
       "note": "English translation in progress"
     },
     {
+      "game": "Jagainu-kun",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-29",
+      "updated": "2026-12-29",
+      "note": ""
+    },
+    {
+      "game": "Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden!",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-29",
+      "updated": "2026-12-29",
+      "note": ""
+    },
+    {
       "game": "Medarot Cardrobottle - Kabuto Version",
       "system": "Game Boy Color",
       "who": "AdamIssa1995",
@@ -40,6 +60,26 @@
       "since": "2026-12-14",
       "updated": "2026-12-14",
       "note": "0.9.5 beta released, working toward 1.0"
+    },
+    {
+      "game": "Phantom Zona",
+      "system": "Game Boy Color",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-29",
+      "updated": "2026-12-29",
+      "note": ""
+    },
+    {
+      "game": "Puzzle de Shoubuyo! - Wootama-chan",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-29",
+      "updated": "2026-12-29",
+      "note": ""
     },
     {
       "game": "Space-Net - Cosmo Neo",
@@ -59,36 +99,6 @@
       "status": "working",
       "since": "2026-12-15",
       "updated": "2026-12-15",
-      "note": ""
-    },
-    {
-      "game": "Puzzle de Shoubuyo! - Wootama-chan",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-29",
-      "updated": "2026-12-29",
-      "note": ""
-    },
-    {
-      "game": "Jagainu-kun",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-29",
-      "updated": "2026-12-29",
-      "note": ""
-    },
-    {
-      "game": "Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden!",
-      "system": "Game Boy Color",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-29",
-      "updated": "2026-12-29",
       "note": ""
     }
   ]
