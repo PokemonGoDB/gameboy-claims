@@ -25,7 +25,7 @@ there within ten minutes.
 | **Gambler Densetsu Tetsuya - Shinjuku Tenun Hen** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Get Chuu Club - Minna no Konchuu Daizukan** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Goraku Ou Tango!** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
-| **Hana Yori Dango - Another Love Story** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-29 | 2026-12-29 | none | English translation in progress |
+| **Hana Yori Dango - Another Love Story** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-29 | 2026-12-29 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HanaYoriDangoGBC_0.9) | English translation in progress |
 | **Hello Kitty no Happy House** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Hello Kitty to Dear Daniel no Dream Adventure** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Ide Yousuke no Mahjong Kyoushitsu GB** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
@@ -46,7 +46,7 @@ there within ten minutes.
 
 30 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 336 have no English patch, 20 only an unfinished one, 473 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 335 have no English patch, 20 only an unfinished one, 474 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
