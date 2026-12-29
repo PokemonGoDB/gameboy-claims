@@ -122,6 +122,16 @@
       "note": "English translation in progress"
     },
     {
+      "game": "Hello Kitty no Happy House",
+      "system": "Game Boy Color",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-29",
+      "updated": "2026-12-29",
+      "note": ""
+    },
+    {
       "game": "Hello Kitty to Dear Daniel no Dream Adventure",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
