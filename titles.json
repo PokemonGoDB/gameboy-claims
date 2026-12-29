@@ -832,7 +832,7 @@
 {"game": "Vattle Giuce", "system": "gb", "crc": ["956B603C"], "english": "native", "patches": []},
 {"game": "Versus Hero - Kakutou Ou e no Michi", "system": "gb", "crc": ["449CF2E4"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0.1"}]},
 {"game": "Volley Fire", "system": "gb", "crc": ["0D06EA32"], "english": "none", "patches": []},
-{"game": "Warau Inu no Bouken - Silly Go Lucky!", "system": "gbc", "crc": ["E93F1582"], "english": "none", "patches": []},
+{"game": "Warau Inu no Bouken - Silly Go Lucky!", "system": "gbc", "crc": ["E93F1582"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WarauInuNoBoukenGBC_0.9"}]},
 {"game": "Watashi no Kitchen", "system": "gbc", "crc": ["584669E4", "BC767B25"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9"}]},
 {"game": "Watashi no Restaurant", "system": "gbc", "crc": ["395003EF"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9"}]},
 {"game": "Wedding Peach - Jamapii Panic", "system": "gb", "crc": ["9812A6C6"], "english": "none", "patches": []},
