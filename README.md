@@ -16,10 +16,15 @@ there within ten minutes.
 | **Bikkuriman 2000 - Charging Card GB** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9 beta (unfinished)](https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta) | 0.9 beta released, working toward 1.0 |
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
+| **Nakayoshi Cooking Series 3 - Tanoshii Obentou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-29 | 2026-12-29 | none |  |
+| **Nakayoshi Cooking Series 4 - Tanoshii Dessert** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-29 | 2026-12-29 | none |  |
+| **Nakayoshi Cooking Series 5 - Cake o Tsukurou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-29 | 2026-12-29 | none |  |
+| **Ojarumaru - Mangan Jinja no Ennichi de Ojaru!** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-29 | 2026-12-29 | none |  |
+| **Pachipachi Pachisurou - New Pulsar Hen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-5 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+10 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 348 have no English patch, 20 only an unfinished one, 461 a complete English patch, and 39 are already in English.
 <!-- board:end -->
