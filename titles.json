@@ -335,7 +335,7 @@
 {"game": "J.League Fighting Soccer - The King of Ace Strikers", "system": "gb", "crc": ["17608642"], "english": "none", "patches": []},
 {"game": "J.League Live 95", "system": "gb", "crc": ["F0321342"], "english": "none", "patches": []},
 {"game": "J.League Winning Goal", "system": "gb", "crc": ["ADB46F9C"], "english": "none", "patches": []},
-{"game": "Jagainu-kun", "system": "gbc", "crc": ["AEB634C5"], "english": "none", "patches": []},
+{"game": "Jagainu-kun", "system": "gbc", "crc": ["AEB634C5"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9"}]},
 {"game": "Jaguar Mishin Sashi Senyou Soft - Kirby Family", "system": "gbc", "crc": ["BD65B109"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KirbyFamilyGBC_0.9"}], "prototype": true, "japaneseTitle": "ジャガーミシン刺しゅう専用ソフト カービィファミリー", "aka": ["Kirby Family"]},
 {"game": "Jaguar Mishin Sashi Senyou Soft - Mario Family", "system": "gbc", "crc": ["AB3F3CEF"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.1", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9"}]},
 {"game": "Jankenman", "system": "gb", "crc": ["37B3D081"], "english": "none", "patches": []},
