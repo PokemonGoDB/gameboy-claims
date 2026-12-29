@@ -564,7 +564,7 @@
 {"game": "Nushi Tsuri Adventure - Kite no Bouken", "system": "gbc", "crc": ["AC52F6EF"], "english": "patch", "patches": [{"by": "Robert Goodwin", "version": "2.0", "status": "complete", "url": "https://retrogametalk.com/repo/gameboy-color-roms/fishing-king-adventure-kites-adventure-english-translated/"}]},
 {"game": "Ohasuta Dance Dance Revolution GB", "system": "gbc", "crc": ["E338C118"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9"}]},
 {"game": "Ohasuta Yama-chan & Raymond", "system": "gbc", "crc": ["840EF32F"], "english": "none", "patches": []},
-{"game": "Oide Rascal", "system": "gbc", "crc": ["9E0799F4"], "english": "none", "patches": []},
+{"game": "Oide Rascal", "system": "gbc", "crc": ["9E0799F4"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OideRascalGBC_0.9"}]},
 {"game": "Ojarumaru - Mangan Jinja no Ennichi de Ojaru!", "system": "gbc", "crc": ["D86507C9"], "english": "none", "patches": []},
 {"game": "Ojarumaru - Tsukiyo ga Ike no Takaramono", "system": "gbc", "crc": ["ED7461D2"], "english": "none", "patches": []},
 {"game": "Oni II - Oni Densetsu", "system": "gb", "crc": ["2F895DF5"], "english": "none", "patches": []},
