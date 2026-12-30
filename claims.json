@@ -142,6 +142,26 @@
       "note": ""
     },
     {
+      "game": "Kisekae Series 3 - Kisekae Hamster",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-30",
+      "updated": "2026-12-30",
+      "note": ""
+    },
+    {
+      "game": "Koushien Pocket",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-30",
+      "updated": "2026-12-30",
+      "note": ""
+    },
+    {
       "game": "Medarot Cardrobottle - Kabuto Version",
       "system": "Game Boy Color",
       "who": "AdamIssa1995",
@@ -192,6 +212,16 @@
       "note": ""
     },
     {
+      "game": "Super Black Bass - Real Fight",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-30",
+      "updated": "2026-12-30",
+      "note": ""
+    },
+    {
       "game": "Tottoko Hamutarou - Tomodachi Daisakusen Dechu",
       "system": "Game Boy Color",
       "who": "GrouchoGlasses42",
@@ -199,6 +229,16 @@
       "status": "working",
       "since": "2026-12-15",
       "updated": "2026-12-15",
+      "note": ""
+    },
+    {
+      "game": "Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-30",
+      "updated": "2026-12-30",
       "note": ""
     }
   ]
