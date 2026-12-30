@@ -172,6 +172,16 @@
       "note": "0.9.5 beta released, working toward 1.0"
     },
     {
+      "game": "Minna no Shougi - Shokyuu Hen",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-30",
+      "updated": "2026-12-30",
+      "note": ""
+    },
+    {
       "game": "Mobile Trainer",
       "system": "Game Boy Color",
       "who": "PokemonGoDB",
@@ -179,6 +189,36 @@
       "status": "working",
       "since": "2026-12-29",
       "updated": "2026-12-29",
+      "note": ""
+    },
+    {
+      "game": "Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-30",
+      "updated": "2026-12-30",
+      "note": ""
+    },
+    {
+      "game": "Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen!",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-30",
+      "updated": "2026-12-30",
+      "note": ""
+    },
+    {
+      "game": "Ojarumaru - Tsukiyo ga Ike no Takaramono",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-30",
+      "updated": "2026-12-30",
       "note": ""
     },
     {
@@ -209,6 +249,16 @@
       "status": "working",
       "since": "2026-12-29",
       "updated": "2026-12-29",
+      "note": ""
+    },
+    {
+      "game": "Sei Hai Densetsu",
+      "system": "Game Boy Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-30",
+      "updated": "2026-12-30",
       "note": ""
     },
     {
