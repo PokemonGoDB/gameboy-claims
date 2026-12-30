@@ -153,7 +153,7 @@
 {"game": "Doraemon no Quiz Boy 2", "system": "gbc", "crc": ["9E80199A"], "english": "none", "patches": []},
 {"game": "Doraemon no Study Boy - Gakushuu Kanji Game", "system": "gbc", "crc": ["67413F65"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kanji-v1.0"}]},
 {"game": "Doraemon no Study Boy - Kanji Yomikaki Master", "system": "gbc", "crc": ["70156DA7"], "english": "none", "patches": []},
-{"game": "Doraemon no Study Boy - Kuku Game", "system": "gbc", "crc": ["A8A353D8"], "english": "none", "patches": []},
+{"game": "Doraemon no Study Boy - Kuku Game", "system": "gbc", "crc": ["A8A353D8"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kuku-v1.0"}]},
 {"game": "Doraemon no Study Boy 1 - Shou 1 Kokugo Kanji", "system": "gb", "crc": ["652B3CA4"], "english": "none", "patches": []},
 {"game": "Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan", "system": "gb", "crc": ["5333D083"], "english": "none", "patches": []},
 {"game": "Doraemon no Study Boy 3 - Ku Ku Master", "system": "gb", "crc": ["0356A509"], "english": "none", "patches": []},
