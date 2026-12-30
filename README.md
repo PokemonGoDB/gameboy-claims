@@ -24,6 +24,8 @@ there within ten minutes.
 | **Gambler Densetsu Tetsuya - Shinjuku Tenun Hen** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Get Chuu Club - Minna no Konchuu Daizukan** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Goraku Ou Tango!** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
+| **Hamster Club** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | none |  |
+| **Hamster Club 2** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | none |  |
 | **Hello Kitty no Happy House** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Hello Kitty to Dear Daniel no Dream Adventure** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Ide Yousuke no Mahjong Kyoushitsu GB** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
@@ -43,7 +45,7 @@ there within ten minutes.
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
-29 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+31 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 868 games on the list: 320 have no English patch, 20 only an unfinished one, 489 a complete English patch, and 39 are already in English.
 <!-- board:end -->
