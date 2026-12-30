@@ -620,7 +620,7 @@
 {"game": "Pocket Densha", "system": "gb", "crc": ["845BB677"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.1", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9"}]},
 {"game": "Pocket Densha 2", "system": "gbc", "crc": ["4D26E880"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.1", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9"}]},
 {"game": "Pocket Family GB", "system": "gb", "crc": ["48993D4F"], "english": "none", "patches": []},
-{"game": "Pocket Family GB 2", "system": "gbc", "crc": ["2A273244"], "english": "none", "patches": []},
+{"game": "Pocket Family GB 2", "system": "gbc", "crc": ["2A273244"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-family-gb2-v1.0"}]},
 {"game": "Pocket GI Stable", "system": "gbc", "crc": ["C424874E"], "english": "none", "patches": []},
 {"game": "Pocket Golf", "system": "gb", "crc": ["755152BB"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://swanrevival.com/gameboy/pocket-golf/"}]},
 {"game": "Pocket Hanafuda", "system": "gbc", "crc": ["AF0C51B8"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.1"}]},
