@@ -29,14 +29,14 @@ there within ten minutes.
 | **Ide Yousuke no Mahjong Kyoushitsu GB** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Itsudemo Pachinko GB - CR Monster House** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-30 | none |  |
 | **Joryuu Janshi ni Chousen GB - Watashi-tachi ni Chousen Shitene!** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-30 | none |  |
-| **Katou Hifumi Kudan - Shougi Kyoushitsu** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | none |  |
+| **Katou Hifumi Kudan - Shougi Kyoushitsu** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KatoHifumiShogiClassGBC_0.9) |  |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
 | **Mobile Trainer** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
-| **Nakayoshi Cooking Series 3 - Tanoshii Obentou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | none |  |
-| **Nakayoshi Cooking Series 4 - Tanoshii Dessert** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | none |  |
-| **Nakayoshi Cooking Series 5 - Cake o Tsukurou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | none |  |
+| **Nakayoshi Cooking Series 3 - Tanoshii Obentou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking3GBC_0.9) |  |
+| **Nakayoshi Cooking Series 4 - Tanoshii Dessert** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking4GBC_0.9) |  |
+| **Nakayoshi Cooking Series 5 - Cake o Tsukurou** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking5GBC_0.9) |  |
 | **Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
-| **Pachipachi Pachisurou - New Pulsar Hen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | none |  |
+| **Pachipachi Pachisurou - New Pulsar Hen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachiPachiPachisuroGBC_0.9) |  |
 | **Pocket Family GB 2** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Pocket GI Stable** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Soreike! Anpanman - Fushigina Nikoniko Album** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
@@ -45,7 +45,7 @@ there within ten minutes.
 
 29 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 331 have no English patch, 20 only an unfinished one, 478 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 326 have no English patch, 20 only an unfinished one, 483 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
