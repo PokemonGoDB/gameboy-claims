@@ -665,7 +665,7 @@
 {"game": "Puzzle de Shoubuyo! - Wootama-chan", "system": "gbc", "crc": ["73ED3042"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuzzleShowdownWootamachanGBC_0.9"}]},
 {"game": "Puzzle Nintama Rantarou GB", "system": "gb", "crc": ["952920BA"], "english": "none", "patches": []},
 {"game": "Puzznic", "system": "gb", "crc": ["916E638D"], "english": "native", "patches": []},
-{"game": "Qui Qui", "system": "gbc", "crc": ["56D76BA2"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0"}]},
+{"game": "Qui Qui", "system": "gbc", "crc": ["56D76BA2"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0.1"}]},
 {"game": "Quiz Nihon Mukashibanashi - Athena no Hatena", "system": "gb", "crc": ["471C237B"], "english": "none", "patches": []},
 {"game": "Quiz Sekai wa Show by Shoubai!!", "system": "gb", "crc": ["D8C33DCD"], "english": "none", "patches": []},
 {"game": "R-Type DX - Music Encore", "system": "gbc", "crc": ["0F0001F7"], "english": "none", "patches": []},
