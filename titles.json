@@ -83,7 +83,7 @@
 {"game": "Chalvo 55 - Super Puzzle Action", "system": "gb", "crc": ["74D50B47"], "english": "patch", "patches": [{"by": "Lame Boy", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/1101/"}]},
 {"game": "Checkmate", "system": "gbc", "crc": ["1AAB415D"], "english": "native", "patches": []},
 {"game": "Chee-Chai Alien", "system": "gbc", "crc": ["9E988FFE"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CheeChaiAlienGBC_0.9"}]},
-{"game": "Chi to Ase to Namida no Koukou Yakyuu", "system": "gbc", "crc": ["3C39BCAB"], "english": "none", "patches": []},
+{"game": "Chi to Ase to Namida no Koukou Yakyuu", "system": "gbc", "crc": ["3C39BCAB"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ChiToAseToNamidaGBC_0.9"}]},
 {"game": "Chibi Maruko-chan - Go Chounai Minna de Game Da yo!", "system": "gbc", "crc": ["20FAA0D1"], "english": "none", "patches": []},
 {"game": "Chibi Maruko-chan - Maruko Deluxe Theater", "system": "gb", "crc": ["886049F9"], "english": "none", "patches": []},
 {"game": "Chibi Maruko-chan - Okozukai Daisakusen!", "system": "gb", "crc": ["EAB175FF"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chibi-maruko-okozukai-v1.0.1"}]},
