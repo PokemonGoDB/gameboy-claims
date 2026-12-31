@@ -585,7 +585,7 @@
 {"game": "Pachi-Slot Kids 3", "system": "gb", "crc": ["40FC1186"], "english": "none", "patches": []},
 {"game": "Pachi-Slot World Cup '94", "system": "gb", "crc": ["92C9141F"], "english": "none", "patches": []},
 {"game": "Pachinko CR Daiku no Gen-san GB", "system": "gb", "crc": ["69A5E681"], "english": "none", "patches": []},
-{"game": "Pachinko CR Mouretsu Genshijin T", "system": "gbc", "crc": ["F75E269E"], "english": "none", "patches": []},
+{"game": "Pachinko CR Mouretsu Genshijin T", "system": "gbc", "crc": ["F75E269E"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9"}]},
 {"game": "Pachinko Data Card - Chou Ataru-kun", "system": "gb", "crc": ["955B25BA"], "english": "none", "patches": []},
 {"game": "Pachinko Hisshou Guide - Data no Ousama", "system": "gbc", "crc": ["1A631BAB"], "english": "none", "patches": []},
 {"game": "Pachinko Kaguya Hime", "system": "gb", "crc": ["B6D9D6C4"], "english": "none", "patches": []},
