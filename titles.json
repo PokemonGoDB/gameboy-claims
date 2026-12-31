@@ -14,7 +14,7 @@
 {"game": "America Oudan Ultra Quiz Part 4", "system": "gb", "crc": ["A76043C8"], "english": "none", "patches": []},
 {"game": "Amida", "system": "gb", "crc": ["60128AA8"], "english": "native", "patches": []},
 {"game": "Animal Breeder", "system": "gb", "crc": ["C2EEC22F"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreederGB_0.9"}]},
-{"game": "Animal Breeder 2", "system": "gb", "crc": ["8D573F37"], "english": "none", "patches": []},
+{"game": "Animal Breeder 2", "system": "gb", "crc": ["8D573F37"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder2GB_0.9"}]},
 {"game": "Animal Breeder 3", "system": "gbc", "crc": ["C62A4C30"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder3GBC_0.9"}]},
 {"game": "Animal Breeder 4", "system": "gbc", "crc": ["83D838C3"], "english": "patch", "patches": [{"by": "Ashnard", "version": "1.0-rc4", "status": "complete", "url": "https://github.com/Ashnard/animal-breeder-4-english/releases/tag/v1.0-rc4"}]},
 {"game": "Animastar GB", "system": "gbc", "crc": ["B14920F0"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0.1"}]},
