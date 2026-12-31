@@ -32,13 +32,13 @@ there within ten minutes.
 | **Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Pocket GI Stable** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
-| **Super Black Bass - Real Fight** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | none |  |
+| **Super Black Bass - Real Fight** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperBlackBassRealFightGBC_0.9) |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 | **Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | none |  |
 
 22 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 307 have no English patch, 20 only an unfinished one, 502 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 306 have no English patch, 20 only an unfinished one, 503 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
