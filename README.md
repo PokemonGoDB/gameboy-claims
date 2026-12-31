@@ -36,12 +36,12 @@ there within ten minutes.
 | **Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Pocket GI Stable** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
-| **Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-31 | 2026-12-31 | none |  |
+| **Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-31 | 2026-12-31 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DonQuijoteRidesGBC_0.9) |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
 25 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 290 have no English patch, 20 only an unfinished one, 519 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 289 have no English patch, 20 only an unfinished one, 520 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
