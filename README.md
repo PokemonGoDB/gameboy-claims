@@ -34,7 +34,7 @@ there within ten minutes.
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
 | **Mobile Trainer** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
-| **Pachinko CR Mouretsu Genshijin T** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-31 | 2026-12-31 | none |  |
+| **Pachinko CR Mouretsu Genshijin T** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-31 | 2026-12-31 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9) |  |
 | **Pachinko Hisshou Guide - Data no Ousama** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-31 | 2026-12-31 | none |  |
 | **Pocket GI Stable** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
@@ -43,7 +43,7 @@ there within ten minutes.
 
 27 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 292 have no English patch, 20 only an unfinished one, 517 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 291 have no English patch, 20 only an unfinished one, 518 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
