@@ -587,7 +587,7 @@
 {"game": "Pachinko CR Daiku no Gen-san GB", "system": "gb", "crc": ["69A5E681"], "english": "none", "patches": []},
 {"game": "Pachinko CR Mouretsu Genshijin T", "system": "gbc", "crc": ["F75E269E"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9"}]},
 {"game": "Pachinko Data Card - Chou Ataru-kun", "system": "gb", "crc": ["955B25BA"], "english": "none", "patches": []},
-{"game": "Pachinko Hisshou Guide - Data no Ousama", "system": "gbc", "crc": ["1A631BAB"], "english": "none", "patches": []},
+{"game": "Pachinko Hisshou Guide - Data no Ousama", "system": "gbc", "crc": ["1A631BAB"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachinkoGuideDataKingGBC_0.9"}]},
 {"game": "Pachinko Kaguya Hime", "system": "gb", "crc": ["B6D9D6C4"], "english": "none", "patches": []},
 {"game": "Pachinko Monogatari Gaiden", "system": "gb", "crc": ["52ADB7F9"], "english": "none", "patches": []},
 {"game": "Pachinko Saiyuuki", "system": "gb", "crc": ["8F931831"], "english": "none", "patches": []},
