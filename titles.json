@@ -755,7 +755,7 @@
 {"game": "Star Sweep", "system": "gb", "crc": ["D6FD967C"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.1"}]},
 {"game": "Super B-Daman - Fighting Phoenix", "system": "gb", "crc": ["239711EC"], "english": "partial", "patches": [{"by": "MorriganAensland-Hill", "version": "0.1", "status": "partial", "url": "https://github.com/MorriganAensland-Hill/B-DamanENG/releases"}]},
 {"game": "Super Bikkuriman - Densetsu no Sekiban", "system": "gb", "crc": ["C1E1A041"], "english": "patch", "patches": [{"by": "Eien Ni Hen & PentarouZero", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/"}, {"by": "PentarouZero", "version": "1.0", "status": "complete", "url": "https://www.romhacking.net/translations/754/"}]},
-{"game": "Super Black Bass - Real Fight", "system": "gbc", "crc": ["B7F77B6A"], "english": "none", "patches": []},
+{"game": "Super Black Bass - Real Fight", "system": "gbc", "crc": ["B7F77B6A"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperBlackBassRealFightGBC_0.9"}]},
 {"game": "Super Black Bass Pocket 2", "system": "gb", "crc": ["68A553B6"], "english": "none", "patches": []},
 {"game": "Super Bombliss DX", "system": "gbc", "crc": ["34C8A4A5"], "english": "native", "patches": []},
 {"game": "Super Chinese Fighter EX", "system": "gbc", "crc": ["DCDAA333"], "english": "patch", "patches": [{"by": "Some Good Shit Translations", "version": "0.99", "status": "complete", "url": "https://retrogametalk.com/repo/gameboy-color-roms/super-chinese-fighter-ex-japan/"}]},
