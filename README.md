@@ -20,6 +20,7 @@ there within ten minutes.
 | **Fairy Kitty no Kaiun Jiten - Yousei no Kuni no Uranai Shugyou** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Gambler Densetsu Tetsuya - Shinjuku Tenun Hen** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Get Chuu Club - Minna no Konchuu Daizukan** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
+| **Gimmick Land** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | [TomatoAdventure_Fan (unfinished)](https://www.romhacking.net/translations/6662/) |  |
 | **Goraku Ou Tango!** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Hello Kitty no Happy House** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Hello Kitty to Dear Daniel no Dream Adventure** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
@@ -30,7 +31,6 @@ there within ten minutes.
 | **Mobile Trainer** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Pocket GI Stable** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
-| **Sanrio Timenet - Mirai Hen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SanrioTimenetFutureGBC_0.9), [Katalyst Translations v0.8 (unfinished)](https://www.romhacking.net/) |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
