@@ -28,9 +28,9 @@ there within ten minutes.
 | **Kisekae Series 3 - Kisekae Hamster** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-30 | 2026-12-30 | none |  |
 | **Medarot Cardrobottle - Kabuto Version** | Game Boy Color | [AdamIssa1995](https://github.com/AdamIssa1995) | English | working | 2026-12-14 | 2026-12-14 | [AdamIssa1995 v0.9.5 beta (unfinished)](https://github.com/AdamIssa1995/medarot-cardrobottle-kabuto-english/releases/tag/v0.9.5-beta), [GorillaKenobi v0.9.0 (unfinished)](https://github.com/GorillaKenobi/medarot-cardrobottle-en) | 0.9.5 beta released, working toward 1.0 |
 | **Mobile Trainer** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
-| **Nobunaga no Yabou - Game Boy Ban 2** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NobunagasAmbitionGB2GBC_0.9), [Opus vv2 Beta (unfinished)](https://www.romhacking.net/) |  |
 | **Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Pocket GI Stable** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
+| **Sanrio Timenet - Mirai Hen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | [Katalyst Translations v0.8 (unfinished)](https://www.romhacking.net/) |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
