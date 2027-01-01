@@ -20,7 +20,7 @@ there within ten minutes.
 | **Fairy Kitty no Kaiun Jiten - Yousei no Kuni no Uranai Shugyou** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Gambler Densetsu Tetsuya - Shinjuku Tenun Hen** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Get Chuu Club - Minna no Konchuu Daizukan** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
-| **Gimmick Land** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | [TomatoAdventure_Fan (unfinished)](https://www.romhacking.net/translations/6662/) |  |
+| **Gimmick Land** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9), [TomatoAdventure_Fan (unfinished)](https://www.romhacking.net/translations/6662/) |  |
 | **Goraku Ou Tango!** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Hello Kitty no Happy House** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Hello Kitty to Dear Daniel no Dream Adventure** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
@@ -36,7 +36,7 @@ there within ten minutes.
 
 20 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 275 have no English patch, 17 only an unfinished one, 537 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 275 have no English patch, 16 only an unfinished one, 538 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
