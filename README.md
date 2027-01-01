@@ -30,13 +30,13 @@ there within ten minutes.
 | **Mobile Trainer** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Pocket GI Stable** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
-| **Sanrio Timenet - Mirai Hen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | [Katalyst Translations v0.8 (unfinished)](https://www.romhacking.net/) |  |
+| **Sanrio Timenet - Mirai Hen** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SanrioTimenetFutureGBC_0.9), [Katalyst Translations v0.8 (unfinished)](https://www.romhacking.net/) |  |
 | **Space-Net - Cosmo Neo** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-24 | none |  |
 | **Tottoko Hamutarou - Tomodachi Daisakusen Dechu** | Game Boy Color | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-15 | 2026-12-15 | none |  |
 
 20 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 275 have no English patch, 18 only an unfinished one, 536 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 275 have no English patch, 17 only an unfinished one, 537 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
