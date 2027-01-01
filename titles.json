@@ -368,7 +368,7 @@
 {"game": "Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen", "system": "gbc", "crc": ["4FBEC464"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9"}]},
 {"game": "Kamen Rider SD - Hashire! Mighty Riders", "system": "gb", "crc": ["71C804B3"], "english": "none", "patches": []},
 {"game": "Kandume Monsters", "system": "gb", "crc": ["82E03E10"], "english": "none", "patches": []},
-{"game": "Kanji Boy", "system": "gbc", "crc": ["18CAA513"], "english": "none", "patches": []},
+{"game": "Kanji Boy", "system": "gbc", "crc": ["18CAA513"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoyGBC_0.9"}]},
 {"game": "Kanji Boy 2", "system": "gbc", "crc": ["81FD8918"], "english": "none", "patches": []},
 {"game": "Kanji Boy 3", "system": "gbc", "crc": ["2D4D8597"], "english": "none", "patches": []},
 {"game": "Kanji de Puzzle", "system": "gbc", "crc": ["25EFA1D7"], "english": "none", "patches": []},
