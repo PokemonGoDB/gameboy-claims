@@ -28,7 +28,7 @@ there within ten minutes.
 | **Hello Kitty to Dear Daniel no Dream Adventure** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Ide Yousuke no Mahjong Kyoushitsu GB** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Itsudemo Pachinko GB - CR Monster House** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-30 | none |  |
-| **Kanji Boy** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | none |  |
+| **Kanji Boy** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoyGBC_0.9) |  |
 | **Kanji Boy 2** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | none |  |
 | **Kanji Boy 3** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | none |  |
 | **Kanji de Puzzle** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2027-01-01 | 2027-01-01 | none |  |
@@ -42,7 +42,7 @@ there within ten minutes.
 
 26 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 286 have no English patch, 20 only an unfinished one, 523 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 285 have no English patch, 20 only an unfinished one, 524 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
