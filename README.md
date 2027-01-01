@@ -17,7 +17,7 @@ there within ten minutes.
 | **Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai** | Game Boy Color | [cyboar](https://github.com/cyboar) | English | working | 2026-12-22 | 2026-12-22 | none |  |
 | **Chibi Maruko-chan - Go Chounai Minna de Game Da yo!** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
 | **Data-Navi Pro Yakyuu** | Game Boy Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-29 | 2026-12-29 | none |  |
-| **Data-Navi Pro Yakyuu 2** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-31 | 2026-12-31 | none |  |
+| **Data-Navi Pro Yakyuu 2** | Game Boy Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-31 | 2026-12-31 | [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DataNaviBaseball2GBC_0.9) |  |
 | **Doraemon no Study Boy 1 - Shou 1 Kokugo Kanji** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-31 | 2026-12-31 | none |  |
 | **Doraemon no Study Boy 4 - Shou ni Kokugo Kanji** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-31 | 2026-12-31 | none |  |
 | **Doraemon no Study Boy 6 - Gakushuu Kanji Master 1006** | Game Boy | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-31 | 2026-12-31 | none |  |
@@ -44,7 +44,7 @@ there within ten minutes.
 
 28 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 868 games on the list: 288 have no English patch, 20 only an unfinished one, 521 a complete English patch, and 39 are already in English.
+Of the 868 games on the list: 287 have no English patch, 20 only an unfinished one, 522 a complete English patch, and 39 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
