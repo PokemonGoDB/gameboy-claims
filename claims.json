@@ -2,6 +2,16 @@
   "schema": 1,
   "claims": [
     {
+      "game": "Bikkuri Nekketsu Shin Kiroku! - Dokodemo Kin Medal",
+      "system": "Game Boy",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2027-01-02",
+      "updated": "2027-01-02",
+      "note": ""
+    },
+    {
       "game": "Bikkuriman 2000 - Charging Card GB",
       "system": "Game Boy Color",
       "who": "AdamIssa1995",
